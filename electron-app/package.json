@@ -59,7 +59,7 @@
     "target": "electron",
     "frontend": {
       "config": {
-        "applicationName": "Arduino IDE",
+        "applicationName": "Ambed IDE",
         "defaultTheme": {
           "light": "arduino-theme",
           "dark": "arduino-theme-dark"
@@ -68,7 +68,7 @@
         "validatePreferencesSchema": false,
         "electron": {
           "showWindowEarly": true,
-          "uriScheme": "arduino-ide"
+          "uriScheme": "ambed-ide"
         },
         "reloadOnReconnect": true,
         "preferences": {
@@ -92,7 +92,7 @@
     },
     "backend": {
       "config": {
-        "configDirName": ".arduinoIDE",
+        "configDirName": ".ambedIDE",
         "singleInstance": true
       }
     },
@@ -102,11 +102,13 @@
       }
     }
   },
-  "author": "Arduino SA",
-  "description": "Arduino IDE",
+  "author": "Coombs Technologies Limited",
+  "description": "Ambed IDE",
+  "homepage": "https://ambed.cc",
   "build": {
-    "appId": "cc.arduino.IDE2",
-    "productName": "Arduino IDE",
+    "appId": "cc.ambed.IDE",
+    "productName": "Ambed IDE",
+    "copyright": "Copyright © Coombs Technologies Limited",
     "asar": false,
     "detectUpdateChannel": false,
     "generateUpdatesFilesForAllChannels": true,
@@ -134,6 +136,7 @@
       }
     ],
     "win": {
+      "icon": "resources/icon.ico",
       "target": [
         "msi",
         "nsis",
@@ -143,6 +146,7 @@
       "extraFiles": "resources/PATENT_DISCLAIMER"
     },
     "mac": {
+      "icon": "resources/icon.icns",
       "darkModeSupport": true,
       "hardenedRuntime": true,
       "gatekeeperAssess": false,
@@ -195,9 +199,8 @@
     "afterSign": "scripts/notarize.js",
     "publish": [
       {
-        "provider": "s3",
-        "bucket": "arduino-downloads-prod-beagle",
-        "path": "arduino-ide/nightly"
+        "provider": "generic",
+        "url": "https://ambed.cc/ambed-ide"
       }
     ]
   },

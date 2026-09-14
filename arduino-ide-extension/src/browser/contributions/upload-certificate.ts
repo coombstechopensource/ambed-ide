@@ -119,25 +119,25 @@ export namespace UploadCertificate {
         'arduino/certificate/uploadRootCertificates',
         'Upload SSL Root Certificates'
       ),
-      category: 'Arduino',
+      category: 'Ambed',
     };
 
     export const OPEN_CERT_CONTEXT: Command = {
       id: 'arduino-certificate-open-context',
       label: nls.localize('arduino/certificate/openContext', 'Open context'),
-      category: 'Arduino',
+      category: 'Ambed',
     };
 
     export const REMOVE_CERT: Command = {
       id: 'arduino-certificate-remove',
       label: nls.localize('arduino/certificate/remove', 'Remove'),
-      category: 'Arduino',
+      category: 'Ambed',
     };
 
     export const UPLOAD_CERT: Command = {
       id: 'arduino-certificate-upload',
       label: nls.localize('arduino/certificate/upload', 'Upload'),
-      category: 'Arduino',
+      category: 'Ambed',
     };
   }
 }

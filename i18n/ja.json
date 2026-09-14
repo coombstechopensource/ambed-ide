@@ -1,8 +1,9 @@
 {
   "arduino": {
     "about": {
-      "detail": "バージョン：{0}\n日付：{1}{2}\nCLIバージョン：{3}\n\n{4}",
-      "label": "{0}について"
+      "detail": "バージョン：{0}\n日付：{1}{2}\nCLIバージョン：{3}\n\n{4}\nWebsite: https://ambed.cc",
+      "label": "{0}について",
+      "copyright": "Copyright © {0} Coombs Technologies Limited"
     },
     "account": {
       "goToCloudEditor": "クラウドエディターへ移動",
@@ -77,7 +78,7 @@
       "uploadingCertificates": "証明書を書き込み中。"
     },
     "checkForUpdates": {
-      "checkForUpdates": "Arduinoのアップデートを確認",
+      "checkForUpdates": "Check for Board and Library Updates",
       "installAll": "全てをインストール",
       "noUpdates": "最近のアップデートはありません。",
       "promptUpdateBoards": "一部のボードにアップデートがあります。",
@@ -270,24 +271,24 @@
       "reference": "リファレンス",
       "search": "Arduino.ccで検索",
       "troubleshooting": "トラブルシューティング",
-      "visit": "Arduino.ccウェブサイトを開く"
+      "visit": "ambed.ccウェブサイトを開く"
     },
     "ide-updater": {
-      "checkForUpdates": "Arduino IDEのアップデートを確認",
+      "checkForUpdates": "Check for Ambed IDE Updates",
       "closeAndInstallButton": "終了してインストール",
       "closeToInstallNotice": "ソフトウェアを終了してアップデートをインストールする。",
       "downloadButton": "ダウンロード",
-      "downloadingNotice": "Arduino IDEの最新版をダウンロード中です。",
-      "errorCheckingForUpdates": "Arduino IDEの更新を確認中にエラーが発生しました。\n{0}",
+      "downloadingNotice": "Downloading the latest version of Ambed IDE.",
+      "errorCheckingForUpdates": "Error while checking for Ambed IDE updates.\n{0}",
       "goToDownloadButton": "ダウンロードに移動",
-      "goToDownloadPage": "Arduino IDEのアップデートがありますが、自動でダウンロードしてインストールすることはできません。ダウンロードページに移動して、そこから最新版をダウンロードしてください。",
+      "goToDownloadPage": "An update for Ambed IDE is available, but we're not able to download and install it automatically. Please go to the download page and download the latest version from there.",
       "ideUpdaterDialog": "ソフトウェア・アップデート",
-      "newVersionAvailable": "新しいバージョンのArduino IDE（{0}）をダウンロードできます。",
-      "noUpdatesAvailable": "Arduino IDEに最近のアップデートはありません",
+      "newVersionAvailable": "A new version of Ambed IDE ({0}) is available for download.",
+      "noUpdatesAvailable": "There are no recent updates available for Ambed IDE",
       "notNowButton": "今はしない",
       "skipVersionButton": "バージョンをスキップ",
       "updateAvailable": "アップデートがあります",
-      "versionDownloaded": "Arduino IDE {0}がダウンロードされました。"
+      "versionDownloaded": "Ambed IDE {0} has been downloaded."
     },
     "installable": {
       "libraryInstallFailed": "Failed to install library: '{0}{1}'.",
@@ -384,7 +385,7 @@
       "editorQuickSuggestions": "エディターのクイックサジェスト",
       "enterAdditionalURLs": "追加のURLを1行ずつ入力",
       "files.inside.sketches": "スケッチ内のファイルを表示",
-      "ide.updateBaseUrl": "アップデートをダウンロードするためのベースURL。デフォルトは 'https://downloads.arduino.cc/arduino-ide' です。",
+      "ide.updateBaseUrl": "アップデートをダウンロードするためのベースURL。デフォルトは 'https://ambed.cc/ambed-ide' です。",
       "ide.updateChannel": "アップデート元のリリースチャンネル。stableは安定版リリース、nightlyは最新の開発用ビルドです。",
       "interfaceScale": "インターフェイスのスケール",
       "invalid.editorFontSize": "エディターのフォントサイズが無効です。正の整数でなければなりません。",
@@ -489,7 +490,7 @@
       "newSketch": "新規スケッチ"
     },
     "theme": {
-      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Arduino IDE has picked a built-in theme compatible with the missing one.",
+      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Ambed IDE has picked a built-in theme compatible with the missing one.",
       "dark": "Dark",
       "deprecated": "{0} (deprecated)",
       "hc": "Dark High Contrast",
@@ -529,7 +530,7 @@
     "core": {
       "cannotConnectBackend": "バックエンドに接続できません。",
       "cannotConnectDaemon": "CLI daemonに接続できません。",
-      "couldNotSave": "スケッチを保存できませんでした。保存されていない作業内容を好きなテキストエディターにコピーして、IDEを再起動してください。",
+      "couldNotSave": "Could not save the sketch. Please copy your unsaved work into your favorite text editor, and restart the IDE.",
       "daemonOffline": "CLI Daemonはオフラインです",
       "offline": "オフライン",
       "offlineText": "オフライン",

@@ -12,7 +12,7 @@ env:
 
 jobs:
   create-changelog:
-    if: github.repository == 'arduino/arduino-ide'
+    if: github.repository == 'coombstechopensource/ambed-ide'
     runs-on: ubuntu-latest
     permissions:
       id-token: write
@@ -63,4 +63,4 @@ jobs:
 
       - name: Publish Changelog [S3]
         run: |
-          aws s3 sync ${{ env.CHANGELOG_ARTIFACTS }} s3://${{ secrets.DOWNLOADS_BUCKET }}/arduino-ide/changelog
+          aws s3 sync ${{ env.CHANGELOG_ARTIFACTS }} s3://${{ secrets.DOWNLOADS_BUCKET }}/ambed-ide/changelog

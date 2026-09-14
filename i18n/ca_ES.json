@@ -1,8 +1,9 @@
 {
   "arduino": {
     "about": {
-      "detail": "Versió: {0}\nData: {1}{2}\nVersió de CLI: {3}{4} [{5}]\n\n{6}",
-      "label": "Sobre{0}"
+      "detail": "Versió: {0}\nData: {1}{2}\nVersió de CLI: {3}{4} [{5}]\n\n{6}\nWebsite: https://ambed.cc",
+      "label": "Sobre{0}",
+      "copyright": "Copyright © {0} Coombs Technologies Limited"
     },
     "account": {
       "goToCloudEditor": "Ves a l'editor del núvol",
@@ -77,7 +78,7 @@
       "uploadingCertificates": "Càrrega de certificats."
     },
     "checkForUpdates": {
-      "checkForUpdates": "Comprovant actualitzacions d'Arduino",
+      "checkForUpdates": "Check for Board and Library Updates",
       "installAll": "Instal·la-ho tot",
       "noUpdates": "No hi ha actualitzacions disponibles",
       "promptUpdateBoards": "Algunes plaques tenen actualitzacions disponibles.",
@@ -270,24 +271,24 @@
       "reference": "Referència",
       "search": "Cerca a Arduino.cc",
       "troubleshooting": "Resolució de problemes",
-      "visit": "Visiteu Arduino.cc"
+      "visit": "Visiteu ambed.cc"
     },
     "ide-updater": {
-      "checkForUpdates": "Comprova si hi ha actualitzacions de l'IDE d'Arduino",
+      "checkForUpdates": "Check for Ambed IDE Updates",
       "closeAndInstallButton": "Tanca i instal·la",
       "closeToInstallNotice": "Tanqueu el programari i instal·leu l'actualització a la vostra màquina.",
       "downloadButton": "Descarrega",
-      "downloadingNotice": "Descarregant de l'última versió de l'IDE d'Arduino.",
-      "errorCheckingForUpdates": "S'ha produït un error en comprovar si hi ha actualitzacions de l'IDE d'Arduino.\n{0}",
+      "downloadingNotice": "Downloading the latest version of Ambed IDE.",
+      "errorCheckingForUpdates": "Error while checking for Ambed IDE updates.\n{0}",
       "goToDownloadButton": "Ves a descàrregues",
-      "goToDownloadPage": "Hi ha disponible una actualització per a l'IDE d'Arduino, però no podem baixar-la i instal·lar-la automàticament. Si us plau, aneu a la pàgina de descàrrega i descarregueu-ne la darrera versió.",
+      "goToDownloadPage": "An update for Ambed IDE is available, but we're not able to download and install it automatically. Please go to the download page and download the latest version from there.",
       "ideUpdaterDialog": "Actualització de programari",
-      "newVersionAvailable": "Una nova versió de l'IDE d'Arduino ({0}) està disponible per descarregar.",
-      "noUpdatesAvailable": "No hi ha actualitzacions recents disponibles per a l'IDE d'Arduino",
+      "newVersionAvailable": "A new version of Ambed IDE ({0}) is available for download.",
+      "noUpdatesAvailable": "There are no recent updates available for Ambed IDE",
       "notNowButton": "Ara no",
       "skipVersionButton": "Omet la versió",
       "updateAvailable": "Actualització disponible",
-      "versionDownloaded": "L'IDE d'Arduino {0} s'ha descarregat"
+      "versionDownloaded": "Ambed IDE {0} has been downloaded."
     },
     "installable": {
       "libraryInstallFailed": "Instal.lació de llibrería fallida  '{0}{1}'.",
@@ -343,7 +344,7 @@
       "baudRate": "{0}bàudis",
       "connectionFailedError": "No s'ha pogut connectar al port {0} {1}.",
       "connectionFailedErrorWithDetails": "{0}No s'ha pogut connectar al port {1} {2}.",
-      "connectionTimeout": "Temps esgotat. L'IDE no ha rebut el missatge \"correcte\" del monitor després de connectar-se a ell",
+      "connectionTimeout": "Timeout. The IDE has not received the 'success' message from the monitor after successfully connecting to it",
       "missingConfigurationError": "No s'ha pogut connectar al port {0} {1}. Falta la configuració del monitor.",
       "notConnectedError": "No connectat al port {0} {1}. ",
       "unableToCloseWebSocket": "No s'ha pogut tancar la ranura web",
@@ -384,7 +385,7 @@
       "editorQuickSuggestions": "Suggeriments ràpids de l'editor",
       "enterAdditionalURLs": "Introduïu URL addicionals, un per a cada fila",
       "files.inside.sketches": "Mostra fitxers dins dels programes",
-      "ide.updateBaseUrl": "L'URL base des d'on baixar les actualitzacions. El valor per defecte és \"https://downloads.arduino.cc/arduino-ide\"",
+      "ide.updateBaseUrl": "L'URL base des d'on baixar les actualitzacions. El valor per defecte és \"https://ambed.cc/ambed-ide\"",
       "ide.updateChannel": "Canal de novetats per rebre actualitzacions. \"stable\" és la versió estable, \"nightly\" és l'última versió de desenvolupament.",
       "interfaceScale": "Escala de la interfície",
       "invalid.editorFontSize": "Mida del tipus de lletra de l'editor no vàlida. Ha de ser un nombre enter positiu.",
@@ -489,7 +490,7 @@
       "newSketch": "Programa nou"
     },
     "theme": {
-      "currentThemeNotFound": "No s'ha trobat el nom seleccionat: {0}. L'IDE d'Arduino ha agafat un tema compatible amb el que falta.",
+      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Ambed IDE has picked a built-in theme compatible with the missing one.",
       "dark": "Fosc",
       "deprecated": "{0} (obsolet)",
       "hc": "Fosc alt contrast",
@@ -529,7 +530,7 @@
     "core": {
       "cannotConnectBackend": "No es pot connectar amb l'administrador.",
       "cannotConnectDaemon": "No es pot connectar amb el servei del CLI.",
-      "couldNotSave": "No s'ha pogut desar el programa. Copieu el vostre treball no desat al vostre editor de text preferit i reinicieu l'IDE.",
+      "couldNotSave": "Could not save the sketch. Please copy your unsaved work into your favorite text editor, and restart the IDE.",
       "daemonOffline": "El servei CLI està fora de línia",
       "offline": "Fora de línia",
       "offlineText": "Fora de línia",

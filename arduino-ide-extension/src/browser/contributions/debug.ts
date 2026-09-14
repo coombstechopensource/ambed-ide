@@ -50,7 +50,7 @@ interface StartDebugParams {
    */
   readonly launchConfigsDirPath?: string;
   /**
-   * Absolute path to the `arduino-cli.yaml` file. If not specified, it falls back to `~/.arduinoIDE/arduino-cli.yaml`.
+   * Absolute path to the `arduino-cli.yaml` file used by Ambed IDE.
    */
   readonly cliConfigPath?: string;
   /**
@@ -324,16 +324,22 @@ export class Debug
     const ideTempFolderUri = await this.sketchesService.getIdeTempFolderUri(
       sketch
     );
-    const [cliPath, sketchPath, launchConfigsDirPath] = await Promise.all([
-      this.fileService.fsPath(new URI(executables.cliUri)),
-      this.fileService.fsPath(new URI(sketch.uri)),
-      this.fileService.fsPath(new URI(ideTempFolderUri)),
-    ]);
+    const configDirUri = new URI(
+      await this.envVariableServer.getConfigDirUri()
+    );
+    const [cliPath, sketchPath, launchConfigsDirPath, cliConfigPath] =
+      await Promise.all([
+        this.fileService.fsPath(new URI(executables.cliUri)),
+        this.fileService.fsPath(new URI(sketch.uri)),
+        this.fileService.fsPath(new URI(ideTempFolderUri)),
+        this.fileService.fsPath(configDirUri.resolve('arduino-cli.yaml')),
+      ]);
     return {
       board: { fqbn: debugFqbn, name: board.name },
       cliPath,
       sketchPath,
       launchConfigsDirPath,
+      cliConfigPath,
       programmer: boardsData.selectedProgrammer?.id,
       title: nls.localize(
         'arduino/debug/getDebugInfo',
@@ -348,7 +354,7 @@ export namespace Debug {
       {
         id: 'arduino-start-debug',
         label: 'Start Debugging',
-        category: 'Arduino',
+        category: 'Ambed',
       },
       'vscode/debug.contribution/startDebuggingHelp'
     );
@@ -356,7 +362,7 @@ export namespace Debug {
       {
         id: 'arduino-toggle-optimize-for-debug',
         label: 'Optimize for Debugging',
-        category: 'Arduino',
+        category: 'Ambed',
       },
       'arduino/debug/optimizeForDebugging'
     );

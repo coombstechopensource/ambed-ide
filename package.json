@@ -1,9 +1,10 @@
 {
-  "name": "arduino-ide",
+  "name": "ambed-ide",
   "version": "2.3.11",
-  "description": "Arduino IDE",
-  "repository": "https://github.com/arduino/arduino-ide.git",
-  "author": "Arduino SA",
+  "description": "Ambed IDE",
+  "repository": "https://github.com/coombstechopensource/ambed-ide.git",
+  "homepage": "https://ambed.cc",
+  "author": "Coombs Technologies Limited",
   "license": "AGPL-3.0-or-later",
   "private": true,
   "engines": {

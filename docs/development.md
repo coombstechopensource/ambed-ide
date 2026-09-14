@@ -61,7 +61,7 @@ This repository contains the main code, but two more repositories are included d
 ---
 
 If you’re familiar with TypeScript, the [Theia IDE](https://theia-ide.org/), and if you want to contribute to the
-project, you should be able to build the Arduino IDE locally.
+project, you should be able to build Ambed IDE locally.
 Please refer to the [Theia IDE prerequisites](https://github.com/eclipse-theia/theia/blob/master/doc/Developing.md#prerequisites) documentation for the setup instructions.
 
 Once you have all the tools installed, you can build the editor following these steps
@@ -70,14 +70,14 @@ Once you have all the tools installed, you can build the editor following these 
 
 If you want to develop the application, do the following:
 
-1. Clone the project from Git and change directory to the `arduino-ide` folder:
+1. Clone the project from Git and change directory to the `ambed-ide` folder:
 
    ```sh
-   git clone https://github.com/arduino/arduino-ide.git
+   git clone https://github.com/coombstechopensource/ambed-ide.git
    ```
 
    ```sh
-   cd arduino-ide
+   cd ambed-ide
    ```
 
 2. Install the dependencies
@@ -153,7 +153,7 @@ Select "**Desktop development with C++**" from the "**Workloads**" tab during th
 
 ## Running Checks
 
-To run the tests, you must rebuild the native dependencies for the browser target. See [this](https://github.com/arduino/arduino-ide/pull/1823#issuecomment-1400511031) for the technical explanation.
+To run the tests, you must rebuild the native dependencies for the browser target. See [this upstream Arduino IDE discussion](https://github.com/arduino/arduino-ide/pull/1823#issuecomment-1400511031) for the historical technical explanation.
 
 1. Rebuild the native dependencies for the browser
 
@@ -176,7 +176,7 @@ If you want to debug an individual file, open the test module (`*.test.ts` or `*
 
 ### CI
 
-This project is built on [GitHub Actions](https://github.com/arduino/arduino-ide/actions).
+This project is built on [GitHub Actions](https://github.com/coombstechopensource/ambed-ide/actions).
 
 - _Snapshot_ builds run when changes are pushed to the `main` branch, or when a PR is created against the `main` branch. For the sake of the review and verification process, the build artifacts for each operating system can be downloaded from the GitHub Actions page.
 - _Nightly_ builds run every day at 03:00 GMT from the `main` branch.
@@ -200,6 +200,6 @@ This project is built on [GitHub Actions](https://github.com/arduino/arduino-ide
 
   [Get](https://arduino.github.io/arduino-cli/installation) the desired version of `arduino-cli` for your platform and manually replace the one inside the IDE. The CLI can be found inside the IDE at:
 
-  - Windows: `C:\path\to\Arduino IDE\resources\app\lib\backend\resources\arduino-cli.exe`,
-  - macOS: `/path/to/Arduino IDE.app/Contents/Resources/app/lib/backend/resources/arduino-cli`, and
-  - Linux: `/path/to/Arduino IDE/resources/app/lib/backend/resources/arduino-cli`.
+  - Windows: `C:\path\to\Ambed IDE\resources\app\lib\backend\resources\arduino-cli.exe`,
+  - macOS: `/path/to/Ambed IDE.app/Contents/Resources/app/lib/backend/resources/arduino-cli`, and
+  - Linux: `/path/to/Ambed IDE/resources/app/lib/backend/resources/arduino-cli`.

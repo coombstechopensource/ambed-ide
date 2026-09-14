@@ -10,13 +10,13 @@ export namespace ArduinoThemes {
   export const light: Theme = {
     id: 'arduino-theme',
     type: 'light',
-    label: 'Light (Arduino)',
+    label: 'Light (Ambed)',
     editorTheme: 'arduino-theme',
   };
   export const dark: Theme = {
     id: 'arduino-theme-dark',
     type: 'dark',
-    label: 'Dark (Arduino)',
+    label: 'Dark (Ambed)',
     editorTheme: 'arduino-theme-dark',
   };
 }

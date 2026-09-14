@@ -1,4 +1,4 @@
-# The Arduino IDE Linux build workflow job runs in this container.
+# The Ambed IDE Linux build workflow job runs in this container.
 # syntax=docker/dockerfile:1
 
 # See: https://hub.docker.com/_/ubuntu/tags
@@ -30,7 +30,7 @@ RUN \
   git config \
     --add \
     --global \
-    "safe.directory" "/__w/arduino-ide/arduino-ide"
+    "safe.directory" "/__w/ambed-ide/ambed-ide"
 ENV \
   GIT_CONFIG_GLOBAL="/root/.gitconfig"
 

@@ -1,6 +1,6 @@
 ### Building and start the app from the sources on Ubuntu Linux
 
-Tested and verified on Ubuntu 22.04. The source will be checked out to `~/dev/git/arduino-ide`.
+Tested and verified on Ubuntu 22.04. The source will be checked out to `~/dev/git/ambed-ide`.
 
 > ❗ This is an all-in-one script to create production-ready, minified code; you will need ~16GB of RAM to run it. This script will install libraries you might already have on your system and change the default Node.js version you do not want. If you look for documentation on development, please reference [this](../development.md#prerequisites) section instead.
 
@@ -28,10 +28,10 @@ sudo apt update \
 && echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list \
 && sudo apt update && sudo apt install --no-install-recommends yarn \
 && mkdir -p ~/dev/git/ \
-&& rm -rf ~/dev/git/arduino-ide \
-&& git clone --depth 1 https://github.com/arduino/arduino-ide.git ~/dev/git/arduino-ide \
-&& yarn --cwd ~/dev/git/arduino-ide \
-&& yarn --cwd ~/dev/git/arduino-ide/electron-app rebuild \
-&& yarn --cwd ~/dev/git/arduino-ide build \
-&& yarn --cwd ~/dev/git/arduino-ide start
+&& rm -rf ~/dev/git/ambed-ide \
+&& git clone --depth 1 https://github.com/coombstechopensource/ambed-ide.git ~/dev/git/ambed-ide \
+&& yarn --cwd ~/dev/git/ambed-ide \
+&& yarn --cwd ~/dev/git/ambed-ide/electron-app rebuild \
+&& yarn --cwd ~/dev/git/ambed-ide build \
+&& yarn --cwd ~/dev/git/ambed-ide start
 ```

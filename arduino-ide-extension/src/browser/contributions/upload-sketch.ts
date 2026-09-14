@@ -234,7 +234,7 @@ export namespace UploadSketch {
         'arduino/sketch/configureAndUpload',
         'Configure and Upload'
       ),
-      category: 'Arduino',
+      category: 'Ambed',
     };
     export const UPLOAD_SKETCH_USING_PROGRAMMER: Command = {
       id: 'arduino-upload-sketch-using-programmer',

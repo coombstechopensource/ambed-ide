@@ -166,7 +166,7 @@ export class IDEUpdaterDialog extends ReactDialog<UpdateInfo | undefined> {
   }
 
   private openDownloadPage(): void {
-    this.openExternal('https://www.arduino.cc/en/software');
+    this.openExternal('https://ambed.cc');
     this.close();
   }
 

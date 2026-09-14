@@ -1,8 +1,9 @@
 {
   "arduino": {
     "about": {
-      "detail": "Version: {0}\nDate: {1}{2}\nCLI Version: {3}\n\n{4}",
-      "label": "О {0}"
+      "detail": "Version: {0}\nDate: {1}{2}\nCLI Version: {3}\n\n{4}\nWebsite: https://ambed.cc",
+      "label": "О {0}",
+      "copyright": "Copyright © {0} Coombs Technologies Limited"
     },
     "account": {
       "goToCloudEditor": "Go to Cloud Editor",
@@ -77,7 +78,7 @@
       "uploadingCertificates": "Спуштање сертификата."
     },
     "checkForUpdates": {
-      "checkForUpdates": "Check for Arduino Updates",
+      "checkForUpdates": "Check for Board and Library Updates",
       "installAll": "Install All",
       "noUpdates": "There are no recent updates available.",
       "promptUpdateBoards": "Updates are available for some of your boards.",
@@ -270,24 +271,24 @@
       "reference": "Референца",
       "search": "Потражи на Arduino.cc",
       "troubleshooting": "Рјешавање проблема",
-      "visit": "Посјети Arduino.cc"
+      "visit": "Посјети ambed.cc"
     },
     "ide-updater": {
-      "checkForUpdates": "Check for Arduino IDE Updates",
+      "checkForUpdates": "Check for Ambed IDE Updates",
       "closeAndInstallButton": "Затвори и инсталирај",
       "closeToInstallNotice": "Затворите програм и покрените инсталацију надоградње на ваш рачунар.",
       "downloadButton": "Преузимање",
-      "downloadingNotice": "Преузимање последње верзије Arduino IDE.",
-      "errorCheckingForUpdates": "Грешка приликом провере надоградњи за Arduino IDE.\n{0}",
+      "downloadingNotice": "Downloading the latest version of Ambed IDE.",
+      "errorCheckingForUpdates": "Error while checking for Ambed IDE updates.\n{0}",
       "goToDownloadButton": "Пређите на преузимање",
-      "goToDownloadPage": "Ажурирање за Arduine IDE је доступно, али нисмо у могућности да га аутоматски преузмемо и инсталирамо. Идите на страницу за преузимање и преузмите најновију верзију одатле.",
+      "goToDownloadPage": "An update for Ambed IDE is available, but we're not able to download and install it automatically. Please go to the download page and download the latest version from there.",
       "ideUpdaterDialog": "Надоградња програма",
-      "newVersionAvailable": "Нова верзија Arduino IDE ({0}) је доступна за преузимање.",
-      "noUpdatesAvailable": "Нема недавних доступних ажурирања за Arduine IDE",
+      "newVersionAvailable": "A new version of Ambed IDE ({0}) is available for download.",
+      "noUpdatesAvailable": "There are no recent updates available for Ambed IDE",
       "notNowButton": "Не сада",
       "skipVersionButton": "Прескочите ову верзију",
       "updateAvailable": "Доступна је надоградња",
-      "versionDownloaded": "Arduino IDE {0} је преузет."
+      "versionDownloaded": "Ambed IDE {0} has been downloaded."
     },
     "installable": {
       "libraryInstallFailed": "Failed to install library: '{0}{1}'.",
@@ -384,7 +385,7 @@
       "editorQuickSuggestions": "Editor Quick Suggestions",
       "enterAdditionalURLs": "Enter additional URLs, one for each row",
       "files.inside.sketches": "Прикажи датотеке у радовима",
-      "ide.updateBaseUrl": "The base URL where to download updates from. Defaults to 'https://downloads.arduino.cc/arduino-ide'",
+      "ide.updateBaseUrl": "The base URL where to download updates from. Defaults to 'https://ambed.cc/ambed-ide'",
       "ide.updateChannel": "Release channel to get updated from. 'stable' is the stable release, 'nightly' is the latest development build.",
       "interfaceScale": "Величина интерфејса",
       "invalid.editorFontSize": "Неважећа величина текста уређивача. Мора да буде позитиван цијели број.",
@@ -489,7 +490,7 @@
       "newSketch": "New Sketch"
     },
     "theme": {
-      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Arduino IDE has picked a built-in theme compatible with the missing one.",
+      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Ambed IDE has picked a built-in theme compatible with the missing one.",
       "dark": "Dark",
       "deprecated": "{0} (deprecated)",
       "hc": "Dark High Contrast",

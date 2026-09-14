@@ -171,7 +171,7 @@ export namespace UpdateIndexes {
         'arduino/updateIndexes/updateIndexes',
         'Update Indexes'
       ),
-      category: 'Arduino',
+      category: 'Ambed',
     };
     export const UPDATE_PLATFORM_INDEX: Command & { label: string } = {
       id: 'arduino-update-package-index',
@@ -179,7 +179,7 @@ export namespace UpdateIndexes {
         'arduino/updateIndexes/updatePackageIndex',
         'Update Package Index'
       ),
-      category: 'Arduino',
+      category: 'Ambed',
     };
     export const UPDATE_LIBRARY_INDEX: Command & { label: string } = {
       id: 'arduino-update-library-index',
@@ -187,7 +187,7 @@ export namespace UpdateIndexes {
         'arduino/updateIndexes/updateLibraryIndex',
         'Update Library Index'
       ),
-      category: 'Arduino',
+      category: 'Ambed',
     };
   }
 }

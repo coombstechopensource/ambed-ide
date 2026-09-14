@@ -45,14 +45,14 @@ export class About extends Contribution {
     const detail = (showAll: boolean) =>
       nls.localize(
         'arduino/about/detail',
-        'Version: {0}\nDate: {1}{2}\nCLI Version: {3}\n\n{4}',
+        'Version: {0}\nDate: {1}{2}\nCLI Version: {3}\n\n{4}\nWebsite: https://ambed.cc',
         appVersion,
         buildDate ? buildDate : nls.localize('', 'dev build'),
         buildDate && showAll ? ` (${this.ago(buildDate)})` : '',
         cliVersion,
         nls.localize(
           'arduino/about/copyright',
-          'Copyright © {0} Arduino s.r.l. and/or its affiliated companies',
+          'Copyright © {0} Coombs Technologies Limited',
           new Date().getFullYear().toString()
         )
       );

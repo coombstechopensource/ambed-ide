@@ -1,8 +1,9 @@
 {
   "arduino": {
     "about": {
-      "detail": "Versiyon: {0}\nTarih: {1}{2}\nCLI Versiyonu: {3}\n\n{4}",
-      "label": "{0} Hakkında"
+      "detail": "Versiyon: {0}\nTarih: {1}{2}\nCLI Versiyonu: {3}\n\n{4}\nWebsite: https://ambed.cc",
+      "label": "{0} Hakkında",
+      "copyright": "Copyright © {0} Coombs Technologies Limited"
     },
     "account": {
       "goToCloudEditor": "Bulut Düzenleyici'ye Git",
@@ -77,7 +78,7 @@
       "uploadingCertificates": "Sertifikalar yükleniyor."
     },
     "checkForUpdates": {
-      "checkForUpdates": "Arduino Güncellemelerini kontrol et",
+      "checkForUpdates": "Check for Board and Library Updates",
       "installAll": "Tümünü kur",
       "noUpdates": "Yeni bir güncelleme bulunmuyor.",
       "promptUpdateBoards": "Kartlarınızdan bazıları için güncelleme mevcut.",
@@ -270,24 +271,24 @@
       "reference": "Başvuru",
       "search": "Arduino.cc'de Ara",
       "troubleshooting": "Sorun Giderme",
-      "visit": "Arduino.cc'yi Ziyaret Et"
+      "visit": "ambed.cc'yi Ziyaret Et"
     },
     "ide-updater": {
-      "checkForUpdates": "Arduino IDE Güncellemelerini kontrol et",
+      "checkForUpdates": "Check for Ambed IDE Updates",
       "closeAndInstallButton": "Kapat ve Kur",
       "closeToInstallNotice": "Yazılımı kapatın ve güncellemeyi makinanıza yükleyin.",
       "downloadButton": "İndir",
-      "downloadingNotice": "Arduino IDE'nin son sürümü indiriliyor.",
-      "errorCheckingForUpdates": "Arduino IDE güncellemelerini kontrol ederken hata oluştu.{0}",
+      "downloadingNotice": "Downloading the latest version of Ambed IDE.",
+      "errorCheckingForUpdates": "Error while checking for Ambed IDE updates.\n{0}",
       "goToDownloadButton": "İndirmeye Git",
-      "goToDownloadPage": "Arduino IDE için bir güncelleme mevcut, ancak otomatik olarak indirip kuramadık. Lütfen indirme sayfasına gidin ve son sürümü oradan indirin.",
+      "goToDownloadPage": "An update for Ambed IDE is available, but we're not able to download and install it automatically. Please go to the download page and download the latest version from there.",
       "ideUpdaterDialog": "Yazılım Güncelleme",
-      "newVersionAvailable": "Yeni sürüm Arduino IDE ({0}) indirilmeye hazır.",
-      "noUpdatesAvailable": "Arduino IDE için yeni bir güncelleme bulunmuyor",
+      "newVersionAvailable": "A new version of Ambed IDE ({0}) is available for download.",
+      "noUpdatesAvailable": "There are no recent updates available for Ambed IDE",
       "notNowButton": "Şimdi değil",
       "skipVersionButton": "Sürümü Atla",
       "updateAvailable": "Güncelleme Mevcut",
-      "versionDownloaded": "Arduino IDE {0} indirildi."
+      "versionDownloaded": "Ambed IDE {0} has been downloaded."
     },
     "installable": {
       "libraryInstallFailed": "Kütüphane kurulamadı: '{0}{1}'.",
@@ -343,7 +344,7 @@
       "baudRate": "{0} baud",
       "connectionFailedError": "{0} {1} portuna bağlanılamadı.",
       "connectionFailedErrorWithDetails": "{0}  {1} {2} portuna bağlanılamadı.",
-      "connectionTimeout": "Zaman aşımı. IDE başarılı bağlantıdan sonra ekrandan 'başarılı' mesajını almadı",
+      "connectionTimeout": "Timeout. The IDE has not received the 'success' message from the monitor after successfully connecting to it",
       "missingConfigurationError": " {0} {1} portuna bağlanılamadı. Ekran yapılandırması eksik.",
       "notConnectedError": " {0} {1} portuna bağlı değil.",
       "unableToCloseWebSocket": "Websocket kapatılamadı ",
@@ -384,7 +385,7 @@
       "editorQuickSuggestions": "Editör Hızlı Önerileri",
       "enterAdditionalURLs": "Ek URL'leri gir, her satıra bir adet",
       "files.inside.sketches": "Eskizlerin içindeki dosyaları görüntüle",
-      "ide.updateBaseUrl": "Güncellemelerin indirileceği ana link. Varsayılan: 'https://downloads.arduino.cc/arduino-ide'",
+      "ide.updateBaseUrl": "Güncellemelerin indirileceği ana link. Varsayılan: 'https://ambed.cc/ambed-ide'",
       "ide.updateChannel": "Güncelleme yapılacak dağıtım kanalı. 'stable' kararlı sürümdür, 'nightly' ise son geliştirme sürümüdür.",
       "interfaceScale": "Arayüz ölçeği",
       "invalid.editorFontSize": "Hatalı editör yazı tipi boyutu. Pozitif bir tam sayı olmalı.",
@@ -489,7 +490,7 @@
       "newSketch": "Yeni Eskiz"
     },
     "theme": {
-      "currentThemeNotFound": "Mevcut seçili tema bulunamadı: {0}. Arduino IDE kayıp olanın yerine uyumlu dahili bir tane seçti.",
+      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Ambed IDE has picked a built-in theme compatible with the missing one.",
       "dark": "Koyu",
       "deprecated": "{0} (kaldırıldı)",
       "hc": "Koyu Yüksek Karşıtlık",
@@ -529,7 +530,7 @@
     "core": {
       "cannotConnectBackend": "Ana yapıya bağlanılamadı.",
       "cannotConnectDaemon": "CLI daemon'a bağlanılamadı.",
-      "couldNotSave": "Eskiz kaydedilemedi. Lütfen kaydedilmeyen işinizi favori metin düzenleyicinize kopyalayın ve IDE'yi yeniden başlatın.",
+      "couldNotSave": "Could not save the sketch. Please copy your unsaved work into your favorite text editor, and restart the IDE.",
       "daemonOffline": "CLI Daemon Çevrimdışı",
       "offline": "Çevrimdışı",
       "offlineText": "Çevrimdışı",

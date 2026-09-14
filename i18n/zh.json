@@ -1,8 +1,9 @@
 {
   "arduino": {
     "about": {
-      "detail": "版本：{0}\n日期：{1}{2}\nCLI 版本：{3}\n\n{4}",
-      "label": "关于 {0}"
+      "detail": "版本：{0}\n日期：{1}{2}\nCLI 版本：{3}\n\n{4}\nWebsite: https://ambed.cc",
+      "label": "关于 {0}",
+      "copyright": "Copyright © {0} Coombs Technologies Limited"
     },
     "account": {
       "goToCloudEditor": "转到云编辑器",
@@ -77,7 +78,7 @@
       "uploadingCertificates": "上传证书。"
     },
     "checkForUpdates": {
-      "checkForUpdates": "检查 Arduino 更新",
+      "checkForUpdates": "Check for Board and Library Updates",
       "installAll": "全部安装",
       "noUpdates": "没有可用的更新。",
       "promptUpdateBoards": "您的某些开发板有可用更新。",
@@ -270,24 +271,24 @@
       "reference": "参考",
       "search": "在 Arduino.cc 搜索",
       "troubleshooting": "故障排除",
-      "visit": "访问 Arduino.cc"
+      "visit": "访问 ambed.cc"
     },
     "ide-updater": {
-      "checkForUpdates": "检查 Arduino IDE 更新",
+      "checkForUpdates": "Check for Ambed IDE Updates",
       "closeAndInstallButton": "关闭并安装",
       "closeToInstallNotice": "关闭软件并安装更新。",
       "downloadButton": "下载",
-      "downloadingNotice": "正在下载 Arduino IDE 的最新版本。",
-      "errorCheckingForUpdates": "检查 Arduino IDE 更新时出错。{0}",
+      "downloadingNotice": "Downloading the latest version of Ambed IDE.",
+      "errorCheckingForUpdates": "Error while checking for Ambed IDE updates.\n{0}",
       "goToDownloadButton": "去下载",
-      "goToDownloadPage": "Arduino IDE可以更新，但我们无法自动下载和安装。请转到下载页面并下载最新版本手动安装。",
+      "goToDownloadPage": "An update for Ambed IDE is available, but we're not able to download and install it automatically. Please go to the download page and download the latest version from there.",
       "ideUpdaterDialog": "软件更新",
-      "newVersionAvailable": "新版本的 Arduino IDE（{0}）可供下载。",
-      "noUpdatesAvailable": "目前 Arduino IDE 没有可更新的版本。",
+      "newVersionAvailable": "A new version of Ambed IDE ({0}) is available for download.",
+      "noUpdatesAvailable": "There are no recent updates available for Ambed IDE",
       "notNowButton": "不是现在",
       "skipVersionButton": "跳过这次版本更新",
       "updateAvailable": "IDE 可更新。",
-      "versionDownloaded": "Arduino IDE {0} 已经下载。"
+      "versionDownloaded": "Ambed IDE {0} has been downloaded."
     },
     "installable": {
       "libraryInstallFailed": "库文件 '{0}{1}' 安装失败",
@@ -343,7 +344,7 @@
       "baudRate": "波特率 {0}",
       "connectionFailedError": "无法连接至 {0} {1} 端口。",
       "connectionFailedErrorWithDetails": "{0} 无法连接至 {1} {2} 端口。",
-      "connectionTimeout": "超时。IDE 在连接到监视器后，没有收到“成功”消息",
+      "connectionTimeout": "Timeout. The IDE has not received the 'success' message from the monitor after successfully connecting to it",
       "missingConfigurationError": "无法连接至 {0} {1} 端口。监视器配置缺失。",
       "notConnectedError": "没有连接至 {0} {1} 端口。",
       "unableToCloseWebSocket": "无法关闭 websocket",
@@ -384,7 +385,7 @@
       "editorQuickSuggestions": "编辑快速建议",
       "enterAdditionalURLs": "输入补充地址，每行一个。",
       "files.inside.sketches": "显示项目中的文件夹",
-      "ide.updateBaseUrl": "下载更新的网址。默认为 ‘https://downloads.arduino.cc/arduino-ide’",
+      "ide.updateBaseUrl": "下载更新的网址。默认为 ‘https://ambed.cc/ambed-ide’",
       "ide.updateChannel": "在发布频道中获取更新信息。‘stable’ 是稳定的版本，‘nightly’ 是最新的开发版本。",
       "interfaceScale": "界面比例",
       "invalid.editorFontSize": "编辑器字体大小无效。它必须是正整数。",
@@ -489,7 +490,7 @@
       "newSketch": "新建项目"
     },
     "theme": {
-      "currentThemeNotFound": "找不到当前选中的主题：{0}。Arduino IDE 已选择一个与缺失者兼容的内置主题。",
+      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Ambed IDE has picked a built-in theme compatible with the missing one.",
       "dark": "暗黑",
       "deprecated": "{0} （已弃用）",
       "hc": "深色高对比度",
@@ -529,7 +530,7 @@
     "core": {
       "cannotConnectBackend": "无法连接后台。",
       "cannotConnectDaemon": "无法连接 CLI 守护进程。",
-      "couldNotSave": "无法保存项目。请将未保存的工作复制到您喜爱的文本编辑器中，然后重新启动 IDE。",
+      "couldNotSave": "Could not save the sketch. Please copy your unsaved work into your favorite text editor, and restart the IDE.",
       "daemonOffline": "CLI 守护进程离线",
       "offline": "离线",
       "offlineText": "离线",

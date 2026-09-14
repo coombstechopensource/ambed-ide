@@ -1,24 +1,24 @@
 # Release Procedure
 
-The ["trunk-based" development strategy](https://trunkbaseddevelopment.com/) is used for releases of Arduino IDE. A branch named `<major>.<minor>.x` (where `<major>.<minor>` is the major and minor version numbers), is created for each minor version series. Release tags (both pre-release and production) are created from these branches. This allows a release to be created from a select subset of the commits in the `main` branch, [cherry-picked](https://git-scm.com/docs/git-cherry-pick) to the release branch.
+The ["trunk-based" development strategy](https://trunkbaseddevelopment.com/) is used for releases of Ambed IDE. A branch named `<major>.<minor>.x` (where `<major>.<minor>` is the major and minor version numbers), is created for each minor version series. Release tags (both pre-release and production) are created from these branches. This allows a release to be created from a select subset of the commits in the `main` branch, [cherry-picked](https://git-scm.com/docs/git-cherry-pick) to the release branch.
 
 ## Steps
 
-The following are the steps to follow to make a release of Arduino IDE:
+The following are the steps to follow to make a release of Ambed IDE:
 
 ### 1. 🗺️ Merge localization sync PR
 
-A pull request titled "**Update translation files**" is submitted periodically by the "**github-actions**" bot to pull in the localization data from [**Transifex**](https://www.transifex.com/arduino-1/ide2/dashboard/).
+A pull request titled "**Update translation files**" is submitted periodically by the "**github-actions**" bot to pull in localization data from the upstream [**Arduino IDE Transifex project**](https://www.transifex.com/arduino-1/ide2/dashboard/).
 
 If there is an open PR, this must be merged before making the release.
 
 It will be shown in these search results:
 
-https://github.com/arduino/arduino-ide/pulls/app%2Fgithub-actions
+https://github.com/coombstechopensource/ambed-ide/pulls/app%2Fgithub-actions
 
 ### 2. 🛠️ Check bundled tool versions
 
-The Arduino IDE release includes several tool dependencies. Unstable versions of these tools may be pinned provisionally for use with the development version of Arduino IDE, but production releases of Arduino IDE must use production releases of the tool dependencies.
+The Ambed IDE release includes several tool dependencies. Unstable versions of these tools may be pinned provisionally for use with the development version of Ambed IDE, but production releases of Ambed IDE must use production releases of the tool dependencies.
 
 The tool versions are defined in the `arduino` object of [`arduino-ide-extension/package.json`](../../arduino-ide-extension/package.json).
 
@@ -58,7 +58,7 @@ Push all commits that are to be included in the release to the release branch. T
 The checks run by the continuous integration system might provide an indication of a problem that should block the release. Since the code in the release branch doesn't necessarily match to that of the `main` branch, it is essential to check the status of the release branch even when everything is passing in the `main` branch.
 
 1. Open the following URL in your browser:<br />
-   https://github.com/arduino/arduino-ide/actions
+   https://github.com/coombstechopensource/ambed-ide/actions
 1. Type `branch:<release branch>` (where `<release branch>` is the name of the release branch for this release) in the "**Filter workflow runs**" field of the "**Actions**" page.
 1. Press the <kbd>**Enter**</kbd> key.
 1. Wait for all in progress workflow runs to finish.
@@ -68,13 +68,13 @@ The checks run by the continuous integration system might provide an indication 
 
 #### Beta testing
 
-The "**Arduino IDE**" workflow run that was triggered by the branch creation will contain artifacts that can be used for beta testing.
+The "**Ambed IDE**" workflow run that was triggered by the branch creation will contain artifacts that can be used for beta testing.
 
 [More information about beta testing](../contributor-guide/beta-testing.md)
 
 ### 6. 🚢 Create the release on GitHub
 
-Then, you need to **create and push the new tag** and wait for the release to appear on [the "**Releases**" page](https://github.com/arduino/arduino-ide/releases).
+Then, you need to **create and push the new tag** and wait for the release to appear on [the "**Releases**" page](https://github.com/coombstechopensource/ambed-ide/releases).
 
 ⚠ Doing this will create a new release and users who already have the IDE installed will be notified from the automatic updater that a new version is available. Do not push the tag if you don't want that.
 
@@ -86,7 +86,7 @@ Then, you need to **create and push the new tag** and wait for the release to ap
    git push origin <YOUR_VERSION>
    ```
 
-Pushing a tag will trigger a **GitHub Actions** workflow on the `main` branch. Check the "**Arduino IDE**" workflow and see that everything goes right. If the workflow succeeds, a new release will be created automatically and you should see it on the ["**Releases**"](https://github.com/arduino/arduino-ide/releases) page.
+Pushing a tag will trigger a **GitHub Actions** workflow on the `main` branch. Check the "**Ambed IDE**" workflow and see that everything goes right. If the workflow succeeds, a new release will be created automatically and you should see it on the ["**Releases**"](https://github.com/coombstechopensource/ambed-ide/releases) page.
 
 ### 7. ⬆️ Bump version metadata of packages
 
@@ -98,13 +98,13 @@ Follow the instructions for updating the version metadata [**here**](#update-ver
 
 **Create GitHub issues for the known issues** that we haven't solved in the current release:
 
-https://github.com/arduino/arduino-ide/issues
+https://github.com/coombstechopensource/ambed-ide/issues
 
-From the ["**Releases**"](https://github.com/arduino/arduino-ide/releases) page, edit the release notes following the **Keep A Changelog** scheme:
+From the ["**Releases**"](https://github.com/coombstechopensource/ambed-ide/releases) page, edit the release notes following the **Keep A Changelog** scheme:
 
 https://keepachangelog.com/en/1.0.0/#how
 
-Add a list of mentions of GitHub users who contributed to the release in any of the following ways (ask @per1234):
+Add a list of mentions of GitHub users who contributed to the release in any of the following ways:
 
 - Submitted a PR that was merged
 - Made a valuable review of a PR
@@ -113,29 +113,24 @@ Add a list of mentions of GitHub users who contributed to the release in any of 
 
 Add a "**Known Issues**" section at the bottom of the changelog.
 
-### 9. ✎ Update the "**Software**" Page
+### 9. ✎ Update the Ambed website
 
-Open a PR on the [bcmi-labs/wiki-content](https://github.com/bcmi-labs/wiki-content) repository to update the links and texts.
+Update the release links and copy on the [**Ambed website**](https://ambed.cc).
 
-ℹ️ If you don't have access to the repo, ask in the `#team_wedo` **Slack** channel.
+If you don't have access, contact Coombs Technologies Limited.
 
-**❗ Make sure all the links to the new IDE build are working.**<br />
-If they aren't, there has probably been some issue with [the "**Arduino IDE**" workflow run](https://github.com/arduino/arduino-ide/actions/workflows/build.yml) triggered when pushing the tag during the "**Create the release on GitHub**" step of the release procedure.
+**❗ Make sure all links to the new Ambed IDE build are working.**<br />
+If they aren't, inspect [the "**Ambed IDE**" workflow run](https://github.com/coombstechopensource/ambed-ide/actions/workflows/build.yml) triggered when pushing the tag during the "**Create the release on GitHub**" step.
 
-Ask for a review of the PR and merge it.
-
-Follow the ["**Production (subset of https://arduino.cc)**" instructions](https://github.com/bcmi-labs/wiki-content#production-subset-of-httpsarduinocc) in the `bcmi-labs/wiki-content` repository readme to deploy the updated "**Software**" page content.
-
-When the deploy workflow is done, check if links on the "**Software**" page are working:
-
-https://www.arduino.cc/en/software#future-version-of-the-arduino-ide
+When the deployment is complete, verify the links from the [**Ambed website**](https://ambed.cc).
 
 ### 10. 😎 Brag about it
 
-- Ask in the `#product_releases` **Slack** channel to write a post for the social media and, if needed, a blog post.
-- Post a message on the forum (ask @per1234).<br />
-  Example: https://forum.arduino.cc/t/arduino-ide-2-0-0-rc9-3-available-for-download/1028858/4
-- Write a message in the `#general` **Slack** channel:
+- Coordinate release announcements with Coombs Technologies Limited.
+- Publish the release announcement through the [**Ambed website**](https://ambed.cc).
+- For historical reference, see this upstream Arduino IDE release announcement:<br />
+  https://forum.arduino.cc/t/arduino-ide-2-0-0-rc9-3-available-for-download/1028858/4
+
   > Hey **Arduino**s! Updates from the **Tooling Team** :hammer_and_wrench:
   >
   > Arduino IDE 2.0.0 Beta 12 is out! :doge: You can download it from the [Download Page](https://www.arduino.cc/en/software#experimental-software)

@@ -20,12 +20,12 @@ export class ResponseServiceImpl implements ResponseServiceClient {
   readonly onProgressDidChange = this.progressDidChangeEmitter.event;
 
   clearOutput(): void {
-    this.outputChannelManager.getChannel('Arduino').clear();
+    this.outputChannelManager.getChannel('Ambed').clear();
   }
 
   appendToOutput(message: OutputMessage): void {
     const { chunk, severity } = message;
-    const channel = this.outputChannelManager.getChannel('Arduino');
+    const channel = this.outputChannelManager.getChannel('Ambed');
     channel.show({ preserveFocus: true });
     channel.append(chunk, mapSeverity(severity));
   }

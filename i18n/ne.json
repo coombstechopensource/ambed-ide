@@ -1,8 +1,9 @@
 {
   "arduino": {
     "about": {
-      "detail": "संस्करण: {0}\nमिति: {1} {2}\nCLI संस्करण: {3}\n\n{4} ",
-      "label": "{0}को बारेमा  "
+      "detail": "संस्करण: {0}\nमिति: {1} {2}\nCLI संस्करण: {3}\n\n{4} \nWebsite: https://ambed.cc",
+      "label": "{0}को बारेमा  ",
+      "copyright": "Copyright © {0} Coombs Technologies Limited"
     },
     "account": {
       "goToCloudEditor": "क्लाउड सम्पादकमा जानुहोस् |",
@@ -77,7 +78,7 @@
       "uploadingCertificates": "प्रमाणपत्रहरू अपलोड गर्दै |"
     },
     "checkForUpdates": {
-      "checkForUpdates": "Arduino अपडेटको लागि जाँच गर्नुहोस्",
+      "checkForUpdates": "Check for Board and Library Updates",
       "installAll": "सबै स्थापना गर्नुहोस्",
       "noUpdates": "हाल कुनै अपडेटहरू उपलब्ध छैनन् |",
       "promptUpdateBoards": "तपाईंका केही बोर्डहरूको लागि अपडेटहरू उपलब्ध छन्।",
@@ -270,24 +271,24 @@
       "reference": "सन्दर्भ",
       "search": "Arduino.cc मा खोज्नुहोस्",
       "troubleshooting": "समस्या निवारण",
-      "visit": "Arduino.cc मा जानुहोस्"
+      "visit": "ambed.cc मा जानुहोस्"
     },
     "ide-updater": {
-      "checkForUpdates": "Arduino IDE अपडेटहरूको लागि जाँच गर्नुहोस्",
+      "checkForUpdates": "Check for Ambed IDE Updates",
       "closeAndInstallButton": "बन्द गरेर र स्थापना गर्नुहोस्",
       "closeToInstallNotice": "सफ्टवेयर बन्द गर्नुहोस् र आफ्नो मेसिनमा अपडेट स्थापना गर्नुहोस्।",
       "downloadButton": "डाउनलोड ",
-      "downloadingNotice": "अर्डुइनो IDE को नवीनतम संस्करण डाउनलोड हुँदैछ।",
-      "errorCheckingForUpdates": "अर्डुइनो IDE अपडेटहरूको लागि जाँच गर्दा त्रुटि भेटियो।\n{0}",
+      "downloadingNotice": "Downloading the latest version of Ambed IDE.",
+      "errorCheckingForUpdates": "Error while checking for Ambed IDE updates.\n{0}",
       "goToDownloadButton": "डाउनलोड मा जानुहोस्",
-      "goToDownloadPage": "अर्डुइनो IDE को लागि अपडेट उपलब्ध छ, तर हामी यसलाई स्वचालित रूपमा डाउनलोड र स्थापना गर्न सकेनौँ । कृपया डाउनलोड पृष्ठमा जानुहोस् र त्यहाँबाट नवीनतम संस्करण डाउनलोड गर्नुहोस्।",
+      "goToDownloadPage": "An update for Ambed IDE is available, but we're not able to download and install it automatically. Please go to the download page and download the latest version from there.",
       "ideUpdaterDialog": "सफ्टवेयर अपडेट",
-      "newVersionAvailable": "अर्डुइनो IDE ({0})को नयाँ संस्करण डाउनलोडको लागि उपलब्ध छ।",
-      "noUpdatesAvailable": "अर्डुइनो IDE को लागि कुनै हालको अपडेटहरू उपलब्ध छैनन्",
+      "newVersionAvailable": "A new version of Ambed IDE ({0}) is available for download.",
+      "noUpdatesAvailable": "There are no recent updates available for Ambed IDE",
       "notNowButton": "अहिले होइन",
       "skipVersionButton": "संस्करण छोड्नुहोस्",
       "updateAvailable": "अपडेट उपलब्ध छ",
-      "versionDownloaded": "अर्डुइनो IDE {0} डाउनलोड गरिएको छ।"
+      "versionDownloaded": "Ambed IDE {0} has been downloaded."
     },
     "installable": {
       "libraryInstallFailed": " '{0} {1}' लाईब्रेरी स्थापना गर्न असफल भयो।",
@@ -343,7 +344,7 @@
       "baudRate": "{0} बड",
       "connectionFailedError": "{0} {1} पोर्टमा जडान गर्न सकिएन।",
       "connectionFailedErrorWithDetails": "{1} {2} पोर्ट {0}मा जडान गर्न सकिएन।",
-      "connectionTimeout": "समय सकियो। सफलतापूर्वक जडान गरे पनि IDE ले मनिटरबाट 'सफलता' सन्देश प्राप्त गरेको छैन",
+      "connectionTimeout": "Timeout. The IDE has not received the 'success' message from the monitor after successfully connecting to it",
       "missingConfigurationError": "{0} {1} पोर्टमा जडान गर्न सकिएन। मनिटर कन्फिगरेसन छुटेको छ।",
       "notConnectedError": "{0} {1} पोर्टमा जोडिएको छैन।",
       "unableToCloseWebSocket": "वेबसकेट बन्द गर्न सकिएन ",
@@ -384,7 +385,7 @@
       "editorQuickSuggestions": "सम्पादकको द्रुत सुझावहरू",
       "enterAdditionalURLs": "प्रत्येक पङ्क्तिको लागि एक थप URL प्रविष्ट गर्नुहोस्",
       "files.inside.sketches": "स्केचहरू भित्र फाइलहरू देखाउनुहोस्",
-      "ide.updateBaseUrl": "अपडेटहरू डाउनलोड गर्ने आधार URL। पूर्वनिर्धारित URL 'https://downloads.arduino.cc/arduino-ide'  छ।",
+      "ide.updateBaseUrl": "अपडेटहरू डाउनलोड गर्ने आधार URL। पूर्वनिर्धारित URL 'https://ambed.cc/ambed-ide'  छ।",
       "ide.updateChannel": "अपडेट प्राप्त गर्न च्यानल जारी गर्नुहोस्। 'stable' स्थिर रिलीज हो, 'nightly' पछिल्लो विकास निर्माण हो।",
       "interfaceScale": "इन्टरफेस स्केल",
       "invalid.editorFontSize": "अवैध सम्पादक फन्ट साइज। यो सकारात्मक पूर्णांक हुनुपर्छ।",
@@ -489,7 +490,7 @@
       "newSketch": "नयाँ स्केच"
     },
     "theme": {
-      "currentThemeNotFound": "हाल चयन गरिएको विषयवस्तु फेला पार्न सकेन: {0}। अर्डुइनो IDE ले नभएको विषयवस्तु सँग मिल्दो बिल्ट-इन थिम छनोट गरेको छ।",
+      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Ambed IDE has picked a built-in theme compatible with the missing one.",
       "dark": "गाढा ",
       "deprecated": "{0} (बहिष्कृत)",
       "hc": "गाढा उच्च कन्ट्रास्ट",
@@ -529,7 +530,7 @@
     "core": {
       "cannotConnectBackend": "ब्याकइन्डमा जडान हुन सकेन ",
       "cannotConnectDaemon": "CLI डेमनमा जडान गर्न सकेन।",
-      "couldNotSave": "स्केच सुरक्षित गर्न सकेन। कृपया सुरक्षित नगरिएको काम आफ्नो मनपर्ने पाठ सम्पादकमा प्रतिलिपि गर्नुहोस्, र IDE पुन: सुरु गर्नुहोस्।",
+      "couldNotSave": "Could not save the sketch. Please copy your unsaved work into your favorite text editor, and restart the IDE.",
       "daemonOffline": "CLI डेमन अफलाइन छ",
       "offline": "अफलाइन",
       "offlineText": "अफलाइन",

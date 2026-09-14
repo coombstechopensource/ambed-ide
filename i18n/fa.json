@@ -1,8 +1,9 @@
 {
   "arduino": {
     "about": {
-      "detail": "نسخه: {0}\nتاریخ: {1}{2}\nنسخه CLI: {3}\n\n{4}",
-      "label": "درباره {0}"
+      "detail": "نسخه: {0}\nتاریخ: {1}{2}\nنسخه CLI: {3}\n\n{4}\nWebsite: https://ambed.cc",
+      "label": "درباره {0}",
+      "copyright": "Copyright © {0} Coombs Technologies Limited"
     },
     "account": {
       "goToCloudEditor": "به ویرایشگر فضای ابری برو",
@@ -77,7 +78,7 @@
       "uploadingCertificates": "در حال بارگذاری سند."
     },
     "checkForUpdates": {
-      "checkForUpdates": "بررسی به روزرسانی برای آردینو",
+      "checkForUpdates": "Check for Board and Library Updates",
       "installAll": "همه را نصب کنید",
       "noUpdates": "هیچ به روز رسانی اخیر در دسترس نیست",
       "promptUpdateBoards": "به روز رسانی برای برخی از بردها شما در دسترس است.",
@@ -270,24 +271,24 @@
       "reference": "دستورالعمل",
       "search": "جستجو در Arduino.cc",
       "troubleshooting": "عیب یابی",
-      "visit": "بازدید از Arduino.cc"
+      "visit": "بازدید از ambed.cc"
     },
     "ide-updater": {
-      "checkForUpdates": "به روز رسانی آردوینو IDE را بررسی کنید",
+      "checkForUpdates": "Check for Ambed IDE Updates",
       "closeAndInstallButton": "بستن و نصب",
       "closeToInstallNotice": "نرم افزار را ببندید و به روز رسانی را روی دستگاه خود نصب کنید.",
       "downloadButton": "دانلود",
-      "downloadingNotice": "در حال بارگیری آخرین نسخه از آردوینو",
-      "errorCheckingForUpdates": "خطا در حلقه بررسی برای وجود بروزرسانی برای آردوینو رخ داد. {0}",
+      "downloadingNotice": "Downloading the latest version of Ambed IDE.",
+      "errorCheckingForUpdates": "Error while checking for Ambed IDE updates.\n{0}",
       "goToDownloadButton": "برو به بارگیری ",
-      "goToDownloadPage": "یک به‌روزرسانی برای آردوینو در دسترس است، اما نمی‌توانیم آن را به‌طور خودکار دانلود و نصب کنیم. لطفا به صفحه دانلود بروید و آخرین نسخه را از آنجا دانلود کنید.",
+      "goToDownloadPage": "An update for Ambed IDE is available, but we're not able to download and install it automatically. Please go to the download page and download the latest version from there.",
       "ideUpdaterDialog": "به روز رسانی نرم افزار",
-      "newVersionAvailable": "ورژن جدید ای دی ای آردوینو ({0}) آماده نصب است.",
-      "noUpdatesAvailable": "هیچ به روز رسانی جدیدی برای آردوینو موجود نیست",
+      "newVersionAvailable": "A new version of Ambed IDE ({0}) is available for download.",
+      "noUpdatesAvailable": "There are no recent updates available for Ambed IDE",
       "notNowButton": "الان ممکن نیست",
       "skipVersionButton": "نسخه بعدی",
       "updateAvailable": "به روز رسانی موجود است",
-      "versionDownloaded": "آردوینو {0} دانلود شده بوده است."
+      "versionDownloaded": "Ambed IDE {0} has been downloaded."
     },
     "installable": {
       "libraryInstallFailed": "کتابخانه نصب نشد: '{0}{1}'.",
@@ -343,7 +344,7 @@
       "baudRate": "baud {0}",
       "connectionFailedError": "به پورت«{0}{1}» متصل نشد.",
       "connectionFailedErrorWithDetails": "متاسفانه، «{0}» به پورت «{1}{2}» متصل نشد.",
-      "connectionTimeout": "تایم اوت، IDE پس از اتصال موفقیت آمیز، پیام 'موفقیت' را از نظارت کننده دریافت نکرده است",
+      "connectionTimeout": "Timeout. The IDE has not received the 'success' message from the monitor after successfully connecting to it",
       "missingConfigurationError": "به پورت «{0} {1}» متصل نشد. پیکربندی مانیتور وجود ندارد.",
       "notConnectedError": "به پورت «{0} {1} » متصل نیست.",
       "unableToCloseWebSocket": "بسته شدن وب سوکت ممکن نیست",
@@ -384,7 +385,7 @@
       "editorQuickSuggestions": "پیشنهادات سریع ویرایشگر",
       "enterAdditionalURLs": "نشانی‌های وب اضافی، یکی برای هر ردیف وارد کنید",
       "files.inside.sketches": "نمایش فایل ها در داخل طرح ها",
-      "ide.updateBaseUrl": "نشانی وب سایت که از آن برای به‌روزرسانی‌ها را دانلود کنیم. پیش‌فرض «https://downloads.arduino.cc/arduino-ide» است",
+      "ide.updateBaseUrl": "نشانی وب سایت که از آن برای به‌روزرسانی‌ها را دانلود کنیم. پیش‌فرض «https://ambed.cc/ambed-ide» است",
       "ide.updateChannel": "برای به روز رسانی کانال را منتشر کنید 'stable' نسخه پایدار است، 'nightly' جدیدترین ساخت توسعه است.",
       "interfaceScale": "مقیاس رابط",
       "invalid.editorFontSize": "اندازه فونت ویرایشگر نامعتبر است. باید یک عدد صحیح مثبت باشد.",
@@ -489,7 +490,7 @@
       "newSketch": "طرح جدید"
     },
     "theme": {
-      "currentThemeNotFound": "طرح زمینه انتخابی فعلی یافت نشد:«{0}».  پس Arduino IDE یک طرح زمینه داخلی سازگار با طرح زمینه یافت نشده انتخاب کرده است.",
+      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Ambed IDE has picked a built-in theme compatible with the missing one.",
       "dark": "تاریک",
       "deprecated": "{0}(منسوخ شده)",
       "hc": "تاریک با کنتراست بالا",
@@ -529,7 +530,7 @@
     "core": {
       "cannotConnectBackend": "اتصال به سرور ناموفق بود.",
       "cannotConnectDaemon": "نمی توان به CLI پس زمینه متصل شد.",
-      "couldNotSave": "ابر طرح را ذخیره نکرد. لطفا کار ذخیره نشده خود را به ویرایشگر متن مورد علاقه خود کپی کنید، و آردوینو را دوباره راه اندازی کنید.",
+      "couldNotSave": "Could not save the sketch. Please copy your unsaved work into your favorite text editor, and restart the IDE.",
       "daemonOffline": "CLI آفلاین پس زمینه",
       "offline": "آفلاین",
       "offlineText": "آفلاین",

@@ -25,17 +25,17 @@ export namespace Daemon {
     export const START_DAEMON: Command = {
       id: 'arduino-start-daemon',
       label: nls.localize('arduino/daemon/start', 'Start Daemon'),
-      category: 'Arduino',
+      category: 'Ambed',
     };
     export const STOP_DAEMON: Command = {
       id: 'arduino-stop-daemon',
       label: nls.localize('arduino/daemon/stop', 'Stop Daemon'),
-      category: 'Arduino',
+      category: 'Ambed',
     };
     export const RESTART_DAEMON: Command = {
       id: 'arduino-restart-daemon',
       label: nls.localize('arduino/daemon/restart', 'Restart Daemon'),
-      category: 'Arduino',
+      category: 'Ambed',
     };
   }
 }

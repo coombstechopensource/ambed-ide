@@ -1,8 +1,9 @@
 {
   "arduino": {
     "about": {
-      "detail": "Version : {0}\nDate : {1}{2}\nVersion du CLI : {3}\n\n{4}",
-      "label": "A propos de {0}"
+      "detail": "Version : {0}\nDate : {1}{2}\nVersion du CLI : {3}\n\n{4}\nWebsite: https://ambed.cc",
+      "label": "A propos de {0}",
+      "copyright": "Copyright © {0} Coombs Technologies Limited"
     },
     "account": {
       "goToCloudEditor": "Aller à l'éditeur du cloud",
@@ -77,7 +78,7 @@
       "uploadingCertificates": "Transfert des certificats"
     },
     "checkForUpdates": {
-      "checkForUpdates": "Vérifier les mises à jour d’Arduino",
+      "checkForUpdates": "Check for Board and Library Updates",
       "installAll": "Tout installer",
       "noUpdates": "Il n'y a pas de mises à jour récentes disponibles.",
       "promptUpdateBoards": "Des mises à jour sont disponibles pour certaines de vos cartes.",
@@ -270,24 +271,24 @@
       "reference": "Référence",
       "search": "Rechercher sur Arduino.cc",
       "troubleshooting": "Dépannage",
-      "visit": "Visitez Arduino.cc"
+      "visit": "Visitez ambed.cc"
     },
     "ide-updater": {
-      "checkForUpdates": "Check for Arduino IDE Updates",
+      "checkForUpdates": "Check for Ambed IDE Updates",
       "closeAndInstallButton": "Fermer et installer",
       "closeToInstallNotice": "Fermez le logiciel et installez la mise à jour sur votre machine.",
       "downloadButton": "Télécharger",
-      "downloadingNotice": "Téléchargement de la dernière version de l'IDE Arduino.",
-      "errorCheckingForUpdates": "Erreur lors de la vérification de la mise à jour de l'IDE Arduino.\n{0}",
+      "downloadingNotice": "Downloading the latest version of Ambed IDE.",
+      "errorCheckingForUpdates": "Error while checking for Ambed IDE updates.\n{0}",
       "goToDownloadButton": "Aller au téléchargement",
-      "goToDownloadPage": "Une mise à jour pour l'IDE Arduino est disponible, mais nous ne sommes pas en mesure de la télécharger et de l'installer automatiquement. Veuillez vous rendre sur la page de téléchargement et télécharger la dernière version à partir de là.",
+      "goToDownloadPage": "An update for Ambed IDE is available, but we're not able to download and install it automatically. Please go to the download page and download the latest version from there.",
       "ideUpdaterDialog": "Mise à jour logicielle",
-      "newVersionAvailable": "Une nouvelle version de l'IDE Arduino ({0}) est disponible en téléchargement.",
-      "noUpdatesAvailable": "Il n'y a pas de mises à jour récentes disponibles pour l'IDE Arduino",
+      "newVersionAvailable": "A new version of Ambed IDE ({0}) is available for download.",
+      "noUpdatesAvailable": "There are no recent updates available for Ambed IDE",
       "notNowButton": "Pas maintenant",
       "skipVersionButton": "Ignorer la version",
       "updateAvailable": "Mise à jour disponible",
-      "versionDownloaded": "L'IDE Arduino {0} a été téléchargé."
+      "versionDownloaded": "Ambed IDE {0} has been downloaded."
     },
     "installable": {
       "libraryInstallFailed": "Échec de l'installation de la bibliothèque: '{0} {1}'.",
@@ -343,7 +344,7 @@
       "baudRate": "{0} baud",
       "connectionFailedError": "Impossible de se connecter au ports {0} {1}.",
       "connectionFailedErrorWithDetails": "{0} Impossible de se connecter au port {1} {2}.",
-      "connectionTimeout": "Délai d’attente dépassé. L’IDE n’a pas reçu le message de réussite du moniteur après s’être connecté avec succès",
+      "connectionTimeout": "Timeout. The IDE has not received the 'success' message from the monitor after successfully connecting to it",
       "missingConfigurationError": "Could not connect to {0} {1} port. The monitor configuration is missing.",
       "notConnectedError": "Non connecté au port {0} {1}.",
       "unableToCloseWebSocket": "Impossible de fermer le web socket",
@@ -384,7 +385,7 @@
       "editorQuickSuggestions": "Suggestion rapide pour l'éditeur",
       "enterAdditionalURLs": "Entrer des URLs additionnelles, une par colonne",
       "files.inside.sketches": "Afficher les fichiers à l’intérieur de Sketches.",
-      "ide.updateBaseUrl": "L'URL de base où sont téléchargées les mises à jour. La valeur par défaut est 'https://downloads.arduino.cc/arduino-ide'.",
+      "ide.updateBaseUrl": "L'URL de base où sont téléchargées les mises à jour. La valeur par défaut est 'https://ambed.cc/ambed-ide'.",
       "ide.updateChannel": "Canal de mise à jour à partir de 'stable' est la version stable, 'nightly' est la dernière version de développement.",
       "interfaceScale": "Échelle de l'interface",
       "invalid.editorFontSize": "Police de l'éditeur invalide. La taille doit être un entier positif.",
@@ -489,7 +490,7 @@
       "newSketch": "Nouveau croquis"
     },
     "theme": {
-      "currentThemeNotFound": "Impossible de trouver le thème actuellement sélectionné : {0}. L'IDE Arduino a choisi un thème intégré compatible avec celui qui manque.",
+      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Ambed IDE has picked a built-in theme compatible with the missing one.",
       "dark": "Sombre",
       "deprecated": "{0} (déprécié)",
       "hc": "Sombre avec contraste élevé",
@@ -529,7 +530,7 @@
     "core": {
       "cannotConnectBackend": "Impossible de se connecter au backend.",
       "cannotConnectDaemon": "Impossible de se connecter au CLI Deamon.",
-      "couldNotSave": "Impossible d'enregistrer le croquis. Veuillez copier votre travail non enregistré dans votre éditeur de texte favori et redémarrer l'IDE.",
+      "couldNotSave": "Could not save the sketch. Please copy your unsaved work into your favorite text editor, and restart the IDE.",
       "daemonOffline": "CLI Deamon hors ligne",
       "offline": "Hors-ligne",
       "offlineText": "Hors-ligne",

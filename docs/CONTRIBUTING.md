@@ -8,19 +8,18 @@ There are several ways you can get involved:
 
 | Type of contribution                      | Contribution method                                              |
 | ----------------------------------------- | ---------------------------------------------------------------- |
-| - Support<br/>- Question<br/>- Discussion | Post on the [**Arduino Forum**][forum]                           |
+| - Support<br/>- Question<br/>- Discussion | Contact [**Coombs Technologies Limited**][website]              |
 | - Bug report<br/>- Feature request        | Issue report (see the guide [**here**][issues])                  |
 | Testing                                   | Beta testing, PR review (see the guide [**here**][beta-testing]) |
 | Translation                               | See the guide [**here**][translate]                              |
 | - Bug fix<br/>- Enhancement               | Pull request (see the guide [**here**][prs])                     |
-| Monetary                                  | [Buy official products][store]                                   |
+| Monetary                                  | Visit the [**Ambed website**][website]                            |
 
-[forum]: https://forum.arduino.cc
+[website]: https://ambed.cc
 [issues]: /docs/contributor-guide/issues.md#issue-report-guide
 [beta-testing]: /docs/contributor-guide/beta-testing.md#beta-testing-guide
 [translate]: /docs/contributor-guide/translation.md#translator-guide
 [prs]: /docs/contributor-guide/pull-requests.md#pull-request-guide
-[store]: https://store.arduino.cc
 
 ## Resources
 

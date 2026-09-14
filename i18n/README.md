@@ -1,6 +1,6 @@
 # Localization Data
 
-This folder contains the [localization](https://en.wikipedia.org/wiki/Internationalization_and_localization) data for Arduino IDE.
+This folder contains the [localization](https://en.wikipedia.org/wiki/Internationalization_and_localization) data for Ambed IDE.
 
 ❗ These files are automatically generated and so can not be edited directly. If you wish to modify the contents, do it at the source:
 
@@ -8,4 +8,4 @@ This folder contains the [localization](https://en.wikipedia.org/wiki/Internatio
 - **All other files** - the localization is done on **Transifex**:<br />
   https://explore.transifex.com/arduino-1/ide2/
 
-For more information on translating Arduino IDE, see [the **Translator Guide**](../docs/contributor-guide/translation.md).
+For more information on translating Ambed IDE, see [the **Translator Guide**](../docs/contributor-guide/translation.md).

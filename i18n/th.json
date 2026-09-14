@@ -1,8 +1,9 @@
 {
   "arduino": {
     "about": {
-      "detail": "เวอร์ชัน: {0}\nวันที่: {1}{2}\nเวอร์ชัน CLI: {3}\n\n{4}",
-      "label": "เกี่ยวกับ{0}"
+      "detail": "เวอร์ชัน: {0}\nวันที่: {1}{2}\nเวอร์ชัน CLI: {3}\n\n{4}\nWebsite: https://ambed.cc",
+      "label": "เกี่ยวกับ{0}",
+      "copyright": "Copyright © {0} Coombs Technologies Limited"
     },
     "account": {
       "goToCloudEditor": "ไปยัง Cloud Editor",
@@ -77,7 +78,7 @@
       "uploadingCertificates": "กำลังอัปโหลดใบรับรอง"
     },
     "checkForUpdates": {
-      "checkForUpdates": "ตรวจสอบการอัปเดต Arduino",
+      "checkForUpdates": "Check for Board and Library Updates",
       "installAll": "ติดตั้งทั้งหมด",
       "noUpdates": "ไม่มีอัปเดต",
       "promptUpdateBoards": "ต้องการอัปเดตบอร์ดหรือไม่?",
@@ -270,24 +271,24 @@
       "reference": "Reference",
       "search": "Search on Arduino.cc",
       "troubleshooting": "Troubleshooting",
-      "visit": "Visit Arduino.cc"
+      "visit": "Visit ambed.cc"
     },
     "ide-updater": {
-      "checkForUpdates": "Check for Arduino IDE Updates",
+      "checkForUpdates": "Check for Ambed IDE Updates",
       "closeAndInstallButton": "Close and Install",
       "closeToInstallNotice": "Close the software and install the update on your machine.",
       "downloadButton": "Download",
-      "downloadingNotice": "Downloading the latest version of the Arduino IDE.",
-      "errorCheckingForUpdates": "Error while checking for Arduino IDE updates.\n{0}",
+      "downloadingNotice": "Downloading the latest version of Ambed IDE.",
+      "errorCheckingForUpdates": "Error while checking for Ambed IDE updates.\n{0}",
       "goToDownloadButton": "Go To Download",
-      "goToDownloadPage": "มีการอัปเดตสำหรับ Arduino IDE แต่เราไม่สามารถดาวน์โหลดและติดตั้งมันโดยอัตโนมัติได้ กรุณาไปที่หน้าดาวน์โหลดและดาวน์โหลดเวอร์ชันล่าสุดจากที่นั่น",
+      "goToDownloadPage": "An update for Ambed IDE is available, but we're not able to download and install it automatically. Please go to the download page and download the latest version from there.",
       "ideUpdaterDialog": "Software Update",
-      "newVersionAvailable": "A new version of Arduino IDE ({0}) is available for download.",
-      "noUpdatesAvailable": "There are no recent updates available for the Arduino IDE",
+      "newVersionAvailable": "A new version of Ambed IDE ({0}) is available for download.",
+      "noUpdatesAvailable": "There are no recent updates available for Ambed IDE",
       "notNowButton": "Not now",
       "skipVersionButton": "Skip Version",
       "updateAvailable": "Update Available",
-      "versionDownloaded": "Arduino IDE {0} has been downloaded."
+      "versionDownloaded": "Ambed IDE {0} has been downloaded."
     },
     "installable": {
       "libraryInstallFailed": "Failed to install library: '{0}{1}'.",
@@ -343,7 +344,7 @@
       "baudRate": "{0} baud",
       "connectionFailedError": "Could not connect to {0} {1} port.",
       "connectionFailedErrorWithDetails": "{0} Could not connect to {1} {2} port.",
-      "connectionTimeout": "หมดเวลา. IDE ไม่ได้รับข้อความ 'success' จากตัวมอนิเตอร์หลังจากเชื่อมต่อสำเร็จ",
+      "connectionTimeout": "Timeout. The IDE has not received the 'success' message from the monitor after successfully connecting to it",
       "missingConfigurationError": "Could not connect to {0} {1} port. The monitor configuration is missing.",
       "notConnectedError": "Not connected to {0} {1} port.",
       "unableToCloseWebSocket": "Unable to close websocket",
@@ -384,7 +385,7 @@
       "editorQuickSuggestions": "Editor Quick Suggestions",
       "enterAdditionalURLs": "Enter additional URLs, one for each row",
       "files.inside.sketches": "Show files inside Sketches",
-      "ide.updateBaseUrl": "URL หลักที่ใช้สำหรับดาวน์โหลดการอัปเดต ค่าเริ่มต้นเป็น 'https://downloads.arduino.cc/arduino-ide'",
+      "ide.updateBaseUrl": "URL หลักที่ใช้สำหรับดาวน์โหลดการอัปเดต ค่าเริ่มต้นเป็น 'https://ambed.cc/ambed-ide'",
       "ide.updateChannel": "ช่องการอัปเดตที่ใช้สำหรับดาวน์โหลดการอัปเดต 'stable' คือเวอร์ชันที่เสถียร, 'nightly' คือการพัฒนาล่าสุด",
       "interfaceScale": "Interface scale",
       "invalid.editorFontSize": "Invalid editor font size. It must be a positive integer.",
@@ -489,7 +490,7 @@
       "newSketch": "สเก็ตช์ ใหม่"
     },
     "theme": {
-      "currentThemeNotFound": " ไม่สามารถค้นหาธีมที่เลือกไว้ในปัจจุบัน: {0} Arduino IDE ได้เลือกธีมที่มีในตัวที่เข้ากันได้กับธีมที่หายไป",
+      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Ambed IDE has picked a built-in theme compatible with the missing one.",
       "dark": "มืด",
       "deprecated": "{0} (เลิกใช้แล้ว)",
       "hc": "มืด",
@@ -529,7 +530,7 @@
     "core": {
       "cannotConnectBackend": "ไม่สามารถเชื่อมต่อกับแบ็กแอนด์ได้",
       "cannotConnectDaemon": "ไม่สามารถเชื่อมต่อกับ CLI daemon",
-      "couldNotSave": "ไม่สามารถบันทึกสเก็ตช์ได้ กรุณาคัดลอกงานที่ยังไม่ถูกบันทึกไปยังโปรแกรม Text Editor อื่นที่คุณใช้งาน และรีสตาร์ท IDE",
+      "couldNotSave": "Could not save the sketch. Please copy your unsaved work into your favorite text editor, and restart the IDE.",
       "daemonOffline": "CLI Daemon ออฟไลน์",
       "offline": "ออฟไลน์",
       "offlineText": "ออฟไลน์",

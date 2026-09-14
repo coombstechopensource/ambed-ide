@@ -1,8 +1,9 @@
 {
   "arduino": {
     "about": {
-      "detail": "Phiên bản: {0}\nNgày: {1}{2}\nPhiên bản CLI: {3}\n\n{4}",
-      "label": "Về {0}"
+      "detail": "Phiên bản: {0}\nNgày: {1}{2}\nPhiên bản CLI: {3}\n\n{4}\nWebsite: https://ambed.cc",
+      "label": "Về {0}",
+      "copyright": "Copyright © {0} Coombs Technologies Limited"
     },
     "account": {
       "goToCloudEditor": "Chuyển đến Trình chỉnh sửa đám mây",
@@ -77,7 +78,7 @@
       "uploadingCertificates": "Đang nạp các chứng chỉ."
     },
     "checkForUpdates": {
-      "checkForUpdates": "Kiểm tra bản cập nhật",
+      "checkForUpdates": "Check for Board and Library Updates",
       "installAll": "Cài đặt tất cả",
       "noUpdates": "There are no recent updates available.",
       "promptUpdateBoards": "Updates are available for some of your boards.",
@@ -270,24 +271,24 @@
       "reference": "Tham khảo",
       "search": "Tìm trên Arduino.cc",
       "troubleshooting": "Xử lý sự cố",
-      "visit": "Truy cập Arduino.cc"
+      "visit": "Truy cập ambed.cc"
     },
     "ide-updater": {
-      "checkForUpdates": "Kiểm tra bản cập nhật phần mềm",
+      "checkForUpdates": "Check for Ambed IDE Updates",
       "closeAndInstallButton": "Đóng và cài đặt",
       "closeToInstallNotice": "Đóng ứng dụng và cài đặt bản cập nhật mới nhất lên máy bạn.",
       "downloadButton": "Tải về",
-      "downloadingNotice": "Đang tải về bản mới nhất của Arduino IDE.",
-      "errorCheckingForUpdates": "Có lỗi xảy ra trong quá trình kiểm tra cập nhật Arduino IDE.\n{0}",
+      "downloadingNotice": "Downloading the latest version of Ambed IDE.",
+      "errorCheckingForUpdates": "Error while checking for Ambed IDE updates.\n{0}",
       "goToDownloadButton": "Đi tới trang tải về",
-      "goToDownloadPage": "Đã có bản cập nhật cho Arduino IDE, nhưng chúng tôi không thể tự động tải về và cài đặt. Hãy truy cập trang tải về và tải bản mới nhất từ đấy.",
+      "goToDownloadPage": "An update for Ambed IDE is available, but we're not able to download and install it automatically. Please go to the download page and download the latest version from there.",
       "ideUpdaterDialog": "Cập nhật phần mềm",
-      "newVersionAvailable": "Đã có bản mới hơn của Arduino IDE ({0}) để tải xuống.",
-      "noUpdatesAvailable": "Hiện tại không có bản cập nhật mới cho Arduino IDE",
+      "newVersionAvailable": "A new version of Ambed IDE ({0}) is available for download.",
+      "noUpdatesAvailable": "There are no recent updates available for Ambed IDE",
       "notNowButton": "Không phải bây giờ",
       "skipVersionButton": "Bỏ qua",
       "updateAvailable": "Cập nhật khả dụng",
-      "versionDownloaded": "Arduino IDE {0} đã được tải về."
+      "versionDownloaded": "Ambed IDE {0} has been downloaded."
     },
     "installable": {
       "libraryInstallFailed": "Cài thư viện {0}{1} không thành công",
@@ -384,7 +385,7 @@
       "editorQuickSuggestions": "Đề xuất nhanh của trình biên dịch",
       "enterAdditionalURLs": "Nhập các URLs bổ sung, mỗi cái một dòng",
       "files.inside.sketches": "Hiển thị các tệp tin trong sketch",
-      "ide.updateBaseUrl": "The base URL where to download updates from. Defaults to 'https://downloads.arduino.cc/arduino-ide'",
+      "ide.updateBaseUrl": "The base URL where to download updates from. Defaults to 'https://ambed.cc/ambed-ide'",
       "ide.updateChannel": "Những kênh phát hành để cập nhật. 'stable' cung cấp các bản cập nhật ổn định, 'nightly' cung cấp các bản phát triển mới nhất.",
       "interfaceScale": "Độ thu phóng giao diện",
       "invalid.editorFontSize": "Cỡ chữ trình biên dịch không hợp lệ. Bắt buộc phải là số nguyên dương.",
@@ -489,7 +490,7 @@
       "newSketch": "Bản phác thảo mới"
     },
     "theme": {
-      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Arduino IDE has picked a built-in theme compatible with the missing one.",
+      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Ambed IDE has picked a built-in theme compatible with the missing one.",
       "dark": "Tối",
       "deprecated": "{0}(Không được dùng nữa)",
       "hc": "Độ tương phản tối cao",
@@ -529,7 +530,7 @@
     "core": {
       "cannotConnectBackend": "Không thể kết nối đến backend.",
       "cannotConnectDaemon": "Không thể kết nối đến trình chạy nền CLI.",
-      "couldNotSave": "Không thể lưu sketch. Hãy sao chép tất cả những phần việc chưa được lưu lại vào trình chỉnh sửa văn bản yêu thích của bạn, và khởi động lại IDE.",
+      "couldNotSave": "Could not save the sketch. Please copy your unsaved work into your favorite text editor, and restart the IDE.",
       "daemonOffline": "Trình chạy nền CLI ngoại tuyến",
       "offline": "Ngoại tuyến",
       "offlineText": "Ngoại tuyến",

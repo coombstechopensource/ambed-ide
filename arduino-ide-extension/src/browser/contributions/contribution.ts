@@ -253,7 +253,7 @@ export abstract class CoreServiceContribution extends SketchContribution {
   protected handleError(error: unknown): void {
     if (isObject(error) && UserAbortApplicationError.is(error)) {
       this.outputChannelManager
-        .getChannel('Arduino')
+        .getChannel('Ambed')
         .appendLine(userAbort, OutputChannelSeverity.Warning);
       return;
     }
@@ -291,7 +291,7 @@ export abstract class CoreServiceContribution extends SketchContribution {
       this.messageService.error(message, copyAction).then(async (action) => {
         if (action === copyAction) {
           const content = await this.outputChannelManager.contentOfChannel(
-            'Arduino'
+            'Ambed'
           );
           if (content) {
             this.clipboardService.writeText(content);
@@ -319,7 +319,7 @@ export abstract class CoreServiceContribution extends SketchContribution {
     );
     const { progressText, keepOutput, task } = options;
     this.outputChannelManager
-      .getChannel('Arduino')
+      .getChannel('Ambed')
       .show({ preserveFocus: true });
     const result = await ExecuteWithProgress.doWithProgress({
       messageService: this.messageService,

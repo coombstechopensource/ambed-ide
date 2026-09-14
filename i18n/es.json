@@ -1,8 +1,9 @@
 {
   "arduino": {
     "about": {
-      "detail": "Version: {0}\nDate: {1}{2}\nCLI Version: {3}\n\n{4}",
-      "label": "Acerca de {0}"
+      "detail": "Version: {0}\nDate: {1}{2}\nCLI Version: {3}\n\n{4}\nWebsite: https://ambed.cc",
+      "label": "Acerca de {0}",
+      "copyright": "Copyright © {0} Coombs Technologies Limited"
     },
     "account": {
       "goToCloudEditor": "Ir a Arduino Cloud",
@@ -77,7 +78,7 @@
       "uploadingCertificates": "Cargando certificados."
     },
     "checkForUpdates": {
-      "checkForUpdates": "Comprobar Actualizaciones para Arduino",
+      "checkForUpdates": "Check for Board and Library Updates",
       "installAll": "Instalar todo",
       "noUpdates": "No se han encontrado actualizaciones recientes disponibles",
       "promptUpdateBoards": "Actualizaciones disponibles para alguna de tus placas",
@@ -270,24 +271,24 @@
       "reference": "Referencia",
       "search": "Buscar en Arduino.cc",
       "troubleshooting": "Resolución de problemas",
-      "visit": "Visitar Arduino.cc"
+      "visit": "Visitar ambed.cc"
     },
     "ide-updater": {
-      "checkForUpdates": "Comprobar actualizaciones para Arduino IDE",
+      "checkForUpdates": "Check for Ambed IDE Updates",
       "closeAndInstallButton": "Cerrar e instalar",
       "closeToInstallNotice": "Cierra el programa e instala la actualización en tu máquina.",
       "downloadButton": "Descargar",
-      "downloadingNotice": "Descargando la última versión del Arduino IDE.",
-      "errorCheckingForUpdates": "Error al comprobar las actualizaciones del IDE de Arduino.\n{0}",
+      "downloadingNotice": "Downloading the latest version of Ambed IDE.",
+      "errorCheckingForUpdates": "Error while checking for Ambed IDE updates.\n{0}",
       "goToDownloadButton": "Actualización de Software",
-      "goToDownloadPage": "Una nueva versión del Arduino IDE está disponible, pero no es posible descargarla e instalarla automáticamente. Por favor, diríjase a la página de descarga y descargue la última versión desde allí.",
+      "goToDownloadPage": "An update for Ambed IDE is available, but we're not able to download and install it automatically. Please go to the download page and download the latest version from there.",
       "ideUpdaterDialog": "Actualización de Software",
-      "newVersionAvailable": "Una nueva versión del Arduino IDE ({0}) está disponible para descargar.",
-      "noUpdatesAvailable": "No hay actualizaciones recientes disponibles para el Arduino IDE",
+      "newVersionAvailable": "A new version of Ambed IDE ({0}) is available for download.",
+      "noUpdatesAvailable": "There are no recent updates available for Ambed IDE",
       "notNowButton": "Ahora no",
       "skipVersionButton": "Omitir versión",
       "updateAvailable": "Actualización disponible",
-      "versionDownloaded": "Arduino IDE {0} se ha descargado."
+      "versionDownloaded": "Ambed IDE {0} has been downloaded."
     },
     "installable": {
       "libraryInstallFailed": "Error al instalar la biblioteca: '{0}{1} '.",
@@ -384,7 +385,7 @@
       "editorQuickSuggestions": "Sugerencias rápidas del editor",
       "enterAdditionalURLs": "Introduzca otras URLs, una por fila",
       "files.inside.sketches": "Ver los ficheros dentro de los bocetos",
-      "ide.updateBaseUrl": "La URL base desde la que descargar las actualizaciones. El valor predeterminado es 'https://downloads.arduino.cc/arduino-ide'",
+      "ide.updateBaseUrl": "La URL base desde la que descargar las actualizaciones. El valor predeterminado es 'https://ambed.cc/ambed-ide'",
       "ide.updateChannel": "Canal de publicación desde el que se actualiza. 'stable' es la versión estable, 'nightly' es la última versión de desarrollo.",
       "interfaceScale": "Escala de la interfaz",
       "invalid.editorFontSize": "Tamaño de fuente del editor no válido. Debe ser un número entero positivo.",
@@ -489,7 +490,7 @@
       "newSketch": "Nuevo Sketch"
     },
     "theme": {
-      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Arduino IDE has picked a built-in theme compatible with the missing one.",
+      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Ambed IDE has picked a built-in theme compatible with the missing one.",
       "dark": "Oscuro",
       "deprecated": "{0} (obsoleto)",
       "hc": "Oscuro contraste alto",
@@ -529,7 +530,7 @@
     "core": {
       "cannotConnectBackend": "No se puede conectar al backend.",
       "cannotConnectDaemon": "No se puede conectar con el demonio del CLI.",
-      "couldNotSave": "No se ha podido guardar el sketch. Por favor, copia tu trabajo no guardado en tu editor de texto favorito y reinicia el IDE.",
+      "couldNotSave": "Could not save the sketch. Please copy your unsaved work into your favorite text editor, and restart the IDE.",
       "daemonOffline": "Demonio del CLI fuera de línea",
       "offline": "Desconectado",
       "offlineText": "Desconectado",

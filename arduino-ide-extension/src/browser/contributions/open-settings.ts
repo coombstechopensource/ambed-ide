@@ -74,7 +74,7 @@ export namespace OpenSettings {
           'vscode/preferences.contribution/openSettings2',
           'Open Preferences'
         ) + '...',
-      category: 'Arduino',
+      category: 'Ambed',
     };
   }
 }

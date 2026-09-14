@@ -14,18 +14,18 @@ body:
     attributes:
       label: Describe the current behavior
       description: |
-        What is the current behavior of the Arduino IDE in relation to your request?
+        What is the current behavior of Ambed IDE in relation to your request?
         How can we reproduce that behavior?
     validations:
       required: true
   - type: input
     id: project-version
     attributes:
-      label: Arduino IDE version
+      label: Ambed IDE version
       description: |
-        Which version of the Arduino IDE are you using?
-        See **Help > About Arduino IDE** in the Arduino IDE menus (**Arduino IDE > About Arduino IDE** on macOS).
-        This should be the latest [nightly build](https://www.arduino.cc/en/software#nightly-builds).
+        Which version of Ambed IDE are you using?
+        See **Help > About Ambed IDE** in the Ambed IDE menus (**Ambed IDE > About Ambed IDE** on macOS).
+        This should be the latest [nightly build](https://ambed.cc).
     validations:
       required: true
   - type: dropdown
@@ -61,9 +61,9 @@ body:
       label: Issue checklist
       description: Please double-check that you have done each of the following things before submitting the issue.
       options:
-        - label: I searched for previous requests in [the issue tracker](https://github.com/arduino/arduino-ide/issues?q=)
+        - label: I searched for previous requests in [the issue tracker](https://github.com/coombstechopensource/ambed-ide/issues?q=)
           required: true
-        - label: I verified the feature was still missing when using the latest [nightly build](https://www.arduino.cc/en/software#nightly-builds)
+        - label: I verified the feature was still missing when using the latest [nightly build](https://ambed.cc)
           required: true
         - label: My request contains all necessary details
           required: true

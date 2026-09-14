@@ -1,8 +1,9 @@
 {
   "arduino": {
     "about": {
-      "detail": "ဗားရှင်း - {0}\nရက်စွဲ  {1}{2}\nCLI ဗားရှင်း - {3}\n\n{4}",
-      "label": "{0} အကြောင်း"
+      "detail": "ဗားရှင်း - {0}\nရက်စွဲ  {1}{2}\nCLI ဗားရှင်း - {3}\n\n{4}\nWebsite: https://ambed.cc",
+      "label": "{0} အကြောင်း",
+      "copyright": "Copyright © {0} Coombs Technologies Limited"
     },
     "account": {
       "goToCloudEditor": "Cloudအယ်ဒီတာသို့သွားမည်",
@@ -77,7 +78,7 @@
       "uploadingCertificates": "လက်မှတ်များကို အပ်လုတ်တင်နေသည်။"
     },
     "checkForUpdates": {
-      "checkForUpdates": "အာဒီနိုအပ်ဒိတ်စစ်မည်",
+      "checkForUpdates": "Check for Board and Library Updates",
       "installAll": "အားလုံးတပ်ဆင်မည်",
       "noUpdates": "လတ်တလော အပ်ဒိတ်တင်ရန် မရှိသေးပါ။",
       "promptUpdateBoards": "ဘုတ်အချို့တွက် အပ်ဒိတ်ရရှိပါပြီ။",
@@ -270,24 +271,24 @@
       "reference": "ကိုးကားချက်",
       "search": "Arduino.cc မှာ သွားရှာမယ်",
       "troubleshooting": "ပြဿနာဖြေရှင်းခြင်း",
-      "visit": "Arduino.cc ကိုသွားကြည့်မယ်ကွာ"
+      "visit": "ambed.cc ကိုသွားကြည့်မယ်ကွာ"
     },
     "ide-updater": {
-      "checkForUpdates": "အာဒီနိုအိုင်ဒီအီးအပ်ဒိတ်များစစ်မည်",
+      "checkForUpdates": "Check for Ambed IDE Updates",
       "closeAndInstallButton": "ပိတ်ပြီးသွင်းမယ်",
       "closeToInstallNotice": "ဆော့ဖ်ဝဲလ်ပိတ်ပြီး  အသစ်ကိုသွင်းမယ်။",
       "downloadButton": "ဒေါင်းလုတ်ဆွဲမယ်",
-      "downloadingNotice": "နောက်ဆုံးပေါ် Arduino IDE ဗားရှင်းကို ဒေါင်းလုတ်ဆွဲနေတယ်။",
-      "errorCheckingForUpdates": "Arduino IDE အပ်ဒိတ်တွေအတွက် စစ်ဆေးနေတုန်း ပြဿနာတက်သွားတယ်။\n{0}",
+      "downloadingNotice": "Downloading the latest version of Ambed IDE.",
+      "errorCheckingForUpdates": "Error while checking for Ambed IDE updates.\n{0}",
       "goToDownloadButton": "ဒေါင်းလုတ်ကို သွားပါ",
-      "goToDownloadPage": "Arduino IDE အတွက် အပ်ဒိတ်အသစ်ရပါပြီ။ ဒါပေမယ့် ကျွန်ုပ်တို့တွေ အလိုအလျောက် ဒေါင်းလုတ်ဆွဲပြီး ထည့်သွင်းမပေးနိုင်ပါတော့ပါ။ ကျေးဇူးပြု၍ ဒေါင်းလုတ်စာမျက်နှာသို့သွားပြီး အဲ့ဒီကနေ နောက်ဆုံးပေါ်ဗားရှင်းကို ဒေါင်းလုတ်ဆွဲပါ။",
+      "goToDownloadPage": "An update for Ambed IDE is available, but we're not able to download and install it automatically. Please go to the download page and download the latest version from there.",
       "ideUpdaterDialog": "ဆော့ဖ်ဝဲလ် အပ်ဒိတ်",
-      "newVersionAvailable": "Arduino IDE ဗားရှင်းအသစ် ({0}) ကို ဒေါင်းလုတ်ဆွဲနိုင်ပါပြီ။",
-      "noUpdatesAvailable": "Arduino IDE အတွက် လက်တလောတွင် ဆော့ဖ်ဝဲလ်အသစ်များ မရနိုင်သေးပါ",
+      "newVersionAvailable": "A new version of Ambed IDE ({0}) is available for download.",
+      "noUpdatesAvailable": "There are no recent updates available for Ambed IDE",
       "notNowButton": "ယခုမဟုတ်ပါ",
       "skipVersionButton": "ဗားရှင်းကျော်မည်",
       "updateAvailable": "အပ်ဒိတ်ရပါပြီ",
-      "versionDownloaded": "Arduino IDE {0} ကိုဒေါင်းလုတ်ဆွဲပြီးပါပြီ။"
+      "versionDownloaded": "Ambed IDE {0} has been downloaded."
     },
     "installable": {
       "libraryInstallFailed": "Failed to install library: '{0}{1}'.",
@@ -384,7 +385,7 @@
       "editorQuickSuggestions": "အယ်ဒီတာအကြံပြုချက်များ",
       "enterAdditionalURLs": "နောက်ထပ်URLများကို တစ်ခုလျှင် တစ်တန်းဆီ ရေးသွင်းပါ",
       "files.inside.sketches": "ကုတ်ဖိုင်လ်များအတွင်း ဖိုင်လ်များပြမည်",
-      "ide.updateBaseUrl": "အပ်ဒိတ်များဒေါင်းလုတ်ဆွဲရန်အတွက် URL။ မူရင်းတန်ဖိုး - 'https://downloads.arduino.cc/arduino-ide'",
+      "ide.updateBaseUrl": "အပ်ဒိတ်များဒေါင်းလုတ်ဆွဲရန်အတွက် URL။ မူရင်းတန်ဖိုး - 'https://ambed.cc/ambed-ide'",
       "ide.updateChannel": "အပ်ဒိတ်တင်ရန်အတွက် ထုတ်ဝေမှုချန်နယ်။ 'stable'သည်  တည်ငြိမ်မှုဦးစားပေးချန်နယ်။ 'nightly'သည် နောက်ဆုံးပေါ်ထုတ်ဝေမှုချန်နယ်။",
       "interfaceScale": "အင်တာဖေ့စ်စကေး",
       "invalid.editorFontSize": "အယ်ဒီတာဖောင့်အရွယ်အစားမမှန်ကန်ပါ။ အပေါင်းကိန်းပြည့်ဖြစ်ရပါမည်။",
@@ -489,7 +490,7 @@
       "newSketch": "New Sketch"
     },
     "theme": {
-      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Arduino IDE has picked a built-in theme compatible with the missing one.",
+      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Ambed IDE has picked a built-in theme compatible with the missing one.",
       "dark": "Dark",
       "deprecated": "{0} (deprecated)",
       "hc": "Dark High Contrast",
@@ -529,7 +530,7 @@
     "core": {
       "cannotConnectBackend": "ကျောရိုးပရိုဂရမ်သို့ ချိတ်ဆက်၍မရခဲ့ပါ။",
       "cannotConnectDaemon": "CLIနောက်ကွယ်လုပ်ဆောင်ပရိုဂရမ်သို့ ဆက်သွယ်၍မရခဲ့ပါ။",
-      "couldNotSave": "ကုတ်ဖိုင်လ်ကိုမသိမ်းဆည်းနိုင်ခဲ့ပါ။ မသိမ်းဆည်းရသေးသော ကုတ်များကို သင်နှစ်သက်ရာစာသားတည်းဖြတ်ပရိုဂရမ်သို့ ကူးယူပြီး အိုင်ဒီအီး ပြန်စတင်ပါ။",
+      "couldNotSave": "Could not save the sketch. Please copy your unsaved work into your favorite text editor, and restart the IDE.",
       "daemonOffline": "CLIနောက်ကွယ်လုပ်ဆောင်ပရိုဂရမ် အော့ဖ်လိုင်းဖြစ်နေသည်",
       "offline": "အော့ဖ်လိုင်း",
       "offlineText": "အော့ဖ်လိုင်း",

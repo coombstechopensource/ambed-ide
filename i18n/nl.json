@@ -1,8 +1,9 @@
 {
   "arduino": {
     "about": {
-      "detail": "Versie: {0}\nDatum: {1}{2}\nCLI Versie: {3}\n\n{4}\n ",
-      "label": "Over {0}"
+      "detail": "Versie: {0}\nDatum: {1}{2}\nCLI Versie: {3}\n\n{4}\n \nWebsite: https://ambed.cc",
+      "label": "Over {0}",
+      "copyright": "Copyright © {0} Coombs Technologies Limited"
     },
     "account": {
       "goToCloudEditor": "Ga naar de Cloud Editor",
@@ -77,7 +78,7 @@
       "uploadingCertificates": "Certificaten uploaden."
     },
     "checkForUpdates": {
-      "checkForUpdates": "Controleren op Arduino-updates",
+      "checkForUpdates": "Check for Board and Library Updates",
       "installAll": "Alles installeren",
       "noUpdates": "Er zijn geen recente updates beschikbaar.",
       "promptUpdateBoards": "Voor sommige van je borden zijn updates beschikbaar.",
@@ -270,24 +271,24 @@
       "reference": "Naslagwerk",
       "search": "Zoek op Arduino.cc",
       "troubleshooting": "Probleem oplossen",
-      "visit": "Bezoek Arduino.cc"
+      "visit": "Bezoek ambed.cc"
     },
     "ide-updater": {
-      "checkForUpdates": "Controleren op Arduino IDE-updates",
+      "checkForUpdates": "Check for Ambed IDE Updates",
       "closeAndInstallButton": "Sluiten en installeren",
       "closeToInstallNotice": "Sluit de software en installeer de update op je machine.",
       "downloadButton": "Download",
-      "downloadingNotice": "Download de nieuwste versie van de Arduino IDE.",
-      "errorCheckingForUpdates": "Fout bij het controleren op Arduino IDE updates.\n{0}",
+      "downloadingNotice": "Downloading the latest version of Ambed IDE.",
+      "errorCheckingForUpdates": "Error while checking for Ambed IDE updates.\n{0}",
       "goToDownloadButton": "Ga naar Download",
-      "goToDownloadPage": "Er is een update voor de Arduino IDE beschikbaar, maar we zijn niet in staat om die automatisch te downloaden en te installeren. Ga naar de download pagina en download de nieuwste versie vanaf daar.",
+      "goToDownloadPage": "An update for Ambed IDE is available, but we're not able to download and install it automatically. Please go to the download page and download the latest version from there.",
       "ideUpdaterDialog": "Software bijwerken",
-      "newVersionAvailable": "Een nieuwe versie van Arduino IDE ({0}) is beschikbaar om te downloaden.",
-      "noUpdatesAvailable": "Er zijn geen recente updates beschikbaar voor de Arduino IDE",
+      "newVersionAvailable": "A new version of Ambed IDE ({0}) is available for download.",
+      "noUpdatesAvailable": "There are no recent updates available for Ambed IDE",
       "notNowButton": "Niet nu",
       "skipVersionButton": "Versie overslaan",
       "updateAvailable": "Update beschikbaar",
-      "versionDownloaded": "Arduino IDE {0} is gedownload."
+      "versionDownloaded": "Ambed IDE {0} has been downloaded."
     },
     "installable": {
       "libraryInstallFailed": "Installeren van bibliotheek mislukt: '{0} {1}'.",
@@ -343,7 +344,7 @@
       "baudRate": "{0} baud",
       "connectionFailedError": "Kan niet verbinden met {0} {1} poort.",
       "connectionFailedErrorWithDetails": "{0} Kan niet verbinden met {1} {2} poort.",
-      "connectionTimeout": "Time-out. De IDE heeft het 'succes'-bericht niet ontvangen van de monitor nadat er succesvol verbinding mee is gemaakt",
+      "connectionTimeout": "Timeout. The IDE has not received the 'success' message from the monitor after successfully connecting to it",
       "missingConfigurationError": "Kon geen verbinding maken met de {0} {1} poort. De monitorconfiguratie ontbreekt.",
       "notConnectedError": "Niet verbonden met {0}{1}poort.",
       "unableToCloseWebSocket": "Kan websocket niet sluiten",
@@ -384,7 +385,7 @@
       "editorQuickSuggestions": "Snelle suggesties in editor",
       "enterAdditionalURLs": "Voer extra URL's in, één per rij",
       "files.inside.sketches": "Toon bestanden in Schetsen",
-      "ide.updateBaseUrl": "De basis URL waar updates van gedownload moeten worden. Wordt standaard ingesteld op 'https://downloads.arduino.cc/arduino-ide'",
+      "ide.updateBaseUrl": "De basis URL waar updates van gedownload moeten worden. Wordt standaard ingesteld op 'https://ambed.cc/ambed-ide'",
       "ide.updateChannel": "Release kanaal om bijgewerkte versies van te krijgen. 'stable' is de stabiele release, 'nightly' is de laatste ontwikkel build.",
       "interfaceScale": "Interface schaal",
       "invalid.editorFontSize": "Ongeldige lettergrootte voor editor. Het moet een positief geheel getal zijn.",
@@ -489,7 +490,7 @@
       "newSketch": "Nieuwe schets"
     },
     "theme": {
-      "currentThemeNotFound": "Kan het huidig geselecteerde thema niet vinden: {0}. Arduino IDE heeft een ingebouwd thema gekozen dat compatibel is met het ontbrekende.",
+      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Ambed IDE has picked a built-in theme compatible with the missing one.",
       "dark": "Donker",
       "deprecated": "{0} (verouderd)",
       "hc": "Donker hoog contrast",
@@ -529,7 +530,7 @@
     "core": {
       "cannotConnectBackend": "Kan geen verbinding maken met het backend.",
       "cannotConnectDaemon": "Kan geen verbinding maken met de CLI daemon.",
-      "couldNotSave": "Kan de schets niet opslaan. Kopieer uw niet-opgeslagen werk naar uw favoriete teksteditor en herstart de IDE. ",
+      "couldNotSave": "Could not save the sketch. Please copy your unsaved work into your favorite text editor, and restart the IDE.",
       "daemonOffline": "CLI Daemon Offline",
       "offline": "Offline",
       "offlineText": "Offline",

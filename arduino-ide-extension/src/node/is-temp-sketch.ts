@@ -5,7 +5,7 @@ import { injectable } from '@theia/core/shared/inversify';
 import { firstToLowerCase } from '../common/utils';
 
 export const Win32DriveRegex = /^[a-zA-Z]:\\/;
-export const TempSketchPrefix = '.arduinoIDE-unsaved';
+export const TempSketchPrefix = '.ambedIDE-unsaved';
 
 @injectable()
 export class IsTempSketch {
@@ -21,10 +21,10 @@ export class IsTempSketch {
     // Consider the following paths:
     // macOS:
     // - Temp folder: /var/folders/k3/d2fkvv1j16v3_rz93k7f74180000gn/T
-    // - Sketch folder: /private/var/folders/k3/d2fkvv1j16v3_rz93k7f74180000gn/T/arduino-ide2-A0337D47F86B24A51DF3DBCF2CC17925
+    // - Sketch folder: /private/var/folders/k3/d2fkvv1j16v3_rz93k7f74180000gn/T/ambed-ide-A0337D47F86B24A51DF3DBCF2CC17925
     // Windows:
     // - Temp folder: C:\Users\KITTAA~1\AppData\Local\Temp
-    // - Sketch folder: c:\Users\kittaakos\AppData\Local\Temp\.arduinoIDE-unsaved2022431-21824-116kfaz.9ljl\sketch_may31a
+    // - Sketch folder: c:\Users\kittaakos\AppData\Local\Temp\.ambedIDE-unsaved2022431-21824-116kfaz.9ljl\sketch_may31a
     // Both sketches are valid and temp, but this function will give a false-negative result if we use the default `os.tmpdir()` logic.
     const normalizedSketchPath = maybeNormalizeDrive(sketchPath);
     const result =

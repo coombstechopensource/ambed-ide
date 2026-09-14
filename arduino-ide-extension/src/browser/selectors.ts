@@ -14,9 +14,9 @@ function selectorOf(
 }
 
 /**
- * Selector for the `monaco` resource in the Arduino _Output_ channel.
+ * Selector for the `monaco` resource in the Ambed _Output_ channel.
  */
 export const ArduinoOutputSelector: monaco.languages.LanguageSelector = {
   scheme: OutputUri.SCHEME,
-  pattern: '**/Arduino',
+  pattern: '**/Ambed',
 };

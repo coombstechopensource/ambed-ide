@@ -1,4 +1,4 @@
-name: Arduino IDE
+name: Ambed IDE
 
 on:
   create:
@@ -314,7 +314,11 @@ jobs:
         shell: cmd
         if: runner.os == 'Windows' && matrix.config.working-directory
         run: |
-          if not exist "${{ matrix.config.working-directory }}" mklink /d "${{ matrix.config.working-directory }}" "C:\actions-runner\_work\arduino-ide\arduino-ide"
+          if not exist "${{ matrix.config.working-directory }}" mklink /d "${{ matrix.config.working-directory }}" "C:\actions-runner\_work\ambed-ide\ambed-ide"
+
+      - name: Configure Ambed IDE as a safe Git directory
+        if: runner.os == 'Linux'
+        run: git config --global --add safe.directory /__w/ambed-ide/ambed-ide
 
       - name: Checkout
         uses: actions/checkout@v5
@@ -547,7 +551,7 @@ jobs:
           if [ "$IS_RELEASE" = true ]; then
             export BODY=$(echo -e "$GIT_LOG")
           else
-            export LATEST_TAG_WITH_LINK=$(echo "[$LATEST_TAG](https://github.com/arduino/arduino-ide/releases/tag/$LATEST_TAG)")
+            export LATEST_TAG_WITH_LINK=$(echo "[$LATEST_TAG](https://github.com/coombstechopensource/ambed-ide/releases/tag/$LATEST_TAG)")
             if [ -z "$GIT_LOG" ]; then
                 export BODY="There were no changes since version $LATEST_TAG_WITH_LINK."
             else
@@ -614,7 +618,7 @@ jobs:
 
       - name: Publish Nightly [S3]
         run: |
-          aws s3 sync ${{ env.ARTIFACTS_FOLDER }} s3://${{ secrets.DOWNLOADS_BUCKET }}/arduino-ide/nightly
+          aws s3 sync ${{ env.ARTIFACTS_FOLDER }} s3://${{ secrets.DOWNLOADS_BUCKET }}/ambed-ide/nightly
 
   release:
     needs:
@@ -674,7 +678,7 @@ jobs:
       - name: Publish Release [S3]
         if: needs.build-type-determination.outputs.publish-to-s3 == 'true'
         run: |
-          aws s3 sync ${{ env.ARTIFACTS_FOLDER }} s3://${{ secrets.DOWNLOADS_BUCKET }}/arduino-ide
+          aws s3 sync ${{ env.ARTIFACTS_FOLDER }} s3://${{ secrets.DOWNLOADS_BUCKET }}/ambed-ide
 
   clean:
     # This job must run after all jobs that use the transfer artifact.

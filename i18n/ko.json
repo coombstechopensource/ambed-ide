@@ -1,8 +1,9 @@
 {
   "arduino": {
     "about": {
-      "detail": "Version: {0}\nDate: {1}{2}\nCLI Version: {3}\n\n{4}",
-      "label": "프로그램 정보 {0}"
+      "detail": "Version: {0}\nDate: {1}{2}\nCLI Version: {3}\n\n{4}\nWebsite: https://ambed.cc",
+      "label": "프로그램 정보 {0}",
+      "copyright": "Copyright © {0} Coombs Technologies Limited"
     },
     "account": {
       "goToCloudEditor": "Go to Cloud Editor",
@@ -77,7 +78,7 @@
       "uploadingCertificates": "인증서를 업로드 중입니다."
     },
     "checkForUpdates": {
-      "checkForUpdates": "아두이노 업데이트 확인",
+      "checkForUpdates": "Check for Board and Library Updates",
       "installAll": "모두 설치",
       "noUpdates": "사용 가능한 최신 업데이트가 없습니다.",
       "promptUpdateBoards": "일부 보드에 대한 업데이트가 있습니다.",
@@ -270,24 +271,24 @@
       "reference": "참조",
       "search": "on Arduino.cc 에서 검색",
       "troubleshooting": "문제 해결",
-      "visit": "Arduino.cc 방문"
+      "visit": "ambed.cc 방문"
     },
     "ide-updater": {
-      "checkForUpdates": "Arduino IDE 업데이트 확인",
+      "checkForUpdates": "Check for Ambed IDE Updates",
       "closeAndInstallButton": "닫고 설치하기",
       "closeToInstallNotice": "소프트웨어를 닫고 장치에 업데이트를 설치해주세요.",
       "downloadButton": "다운로드",
-      "downloadingNotice": "최신 버전의 Arduino IDE를 다운로드하고 있습니다.",
-      "errorCheckingForUpdates": "Arduino IDE의 업데이트를 확인하던 중에 오류가 발생했어요.\n{0}",
+      "downloadingNotice": "Downloading the latest version of Ambed IDE.",
+      "errorCheckingForUpdates": "Error while checking for Ambed IDE updates.\n{0}",
       "goToDownloadButton": "다운로드하러 가기",
-      "goToDownloadPage": "Ardunio IDE에 대한 업데이트가 있지만 자동으로 다운로드하고 설치할 수 없습니다. 다운로드 페이지에서 최신 버전을 다운로드 해주세요.",
+      "goToDownloadPage": "An update for Ambed IDE is available, but we're not able to download and install it automatically. Please go to the download page and download the latest version from there.",
       "ideUpdaterDialog": "소프트웨어 업데이트",
-      "newVersionAvailable": "새로운 버전의 Arduino IDE ({0})를 다운로드할 수 있습니다.",
-      "noUpdatesAvailable": "현재 Ardunio IDE는 최신 버전입니다",
+      "newVersionAvailable": "A new version of Ambed IDE ({0}) is available for download.",
+      "noUpdatesAvailable": "There are no recent updates available for Ambed IDE",
       "notNowButton": "나중에",
       "skipVersionButton": "이 버전 건너뛰기",
       "updateAvailable": "업데이트 사용 가능",
-      "versionDownloaded": "Arduino IDE {0} 버전이 다운로드 되었습니다. "
+      "versionDownloaded": "Ambed IDE {0} has been downloaded."
     },
     "installable": {
       "libraryInstallFailed": "Failed to install library: '{0}{1}'.",
@@ -384,7 +385,7 @@
       "editorQuickSuggestions": "에디터 빠른 제안",
       "enterAdditionalURLs": "각 행에 하나씩 추가 URL을 입력하세요.",
       "files.inside.sketches": "스케치 내부에 파일 표시",
-      "ide.updateBaseUrl": "업데이트를 다운로드할 기본 URL입니다. 기본값은 \n'https://downloads.arduino.cc/arduino-ide'",
+      "ide.updateBaseUrl": "업데이트를 다운로드할 기본 URL입니다. 기본값은 \n'https://ambed.cc/ambed-ide'",
       "ide.updateChannel": "업데이트를 받을 릴리스 채널입니다. 'stable'은 안정적인 릴리스이고 'nightly'는 최신 개발 빌드입니다.",
       "interfaceScale": "인터페이스 크기조절",
       "invalid.editorFontSize": "잘못된 에디터 글꼴크기, 반드시 양의 정수를 사용해야합니다.",
@@ -489,7 +490,7 @@
       "newSketch": "New Sketch"
     },
     "theme": {
-      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Arduino IDE has picked a built-in theme compatible with the missing one.",
+      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Ambed IDE has picked a built-in theme compatible with the missing one.",
       "dark": "Dark",
       "deprecated": "{0} (deprecated)",
       "hc": "Dark High Contrast",
@@ -529,7 +530,7 @@
     "core": {
       "cannotConnectBackend": "백엔드에 연결 할 수 없습니다.",
       "cannotConnectDaemon": "CLI 데몬에 연결 할 수 없습니다.",
-      "couldNotSave": "스케치를 저장할 수 없습니다. 저장하지 않은 작업을 즐겨 사용하는 텍스트 편집기에 복사하고 IDE를 다시 시작하세요.",
+      "couldNotSave": "Could not save the sketch. Please copy your unsaved work into your favorite text editor, and restart the IDE.",
       "daemonOffline": "CLI 데몬 오프라인",
       "offline": "오프라인",
       "offlineText": "오프라인",

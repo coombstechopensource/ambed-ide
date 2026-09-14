@@ -28,9 +28,9 @@ The tester build for a PR can be downloaded by following these instructions:
    (GitHub only allows downloads of the tester builds when you are signed in.)
 1. Open the PR you are interested in.<br />
    They are listed here:<br />
-   https://github.com/arduino/arduino-ide/pulls
+   https://github.com/coombstechopensource/ambed-ide/pulls
 1. Click the "**Checks**" tab at the top of the PR's page.
-1. From the list on the left side of the page, click on "**Arduino IDE**".
+1. From the list on the left side of the page, click on "**Ambed IDE**".
 1. Scroll down to the "**Artifacts**" section of the page that opens.
 1. Click the download link for your operating system.<br />
    **ⓘ** For example, if you are using Windows, click the "**Windows_X86-64_zip**" link.
@@ -53,7 +53,7 @@ Due to this limitation, Mac users have two options for testing PRs from forks:
 
 ##### The Safe Approach
 
-Build the version of the Arduino IDE you want to test from source instead of using the automatically created tester build.
+Build the version of Ambed IDE you want to test from source instead of using the automatically created tester build.
 
 [Instructions for building the project](../development.md#build-from-source)
 
@@ -67,7 +67,7 @@ Build the version of the Arduino IDE you want to test from source instead of usi
 
 1. Start the tester build.<br />
    A warning will appear:
-   > "Arduino IDE" cannot be opened because the developer cannot be verified.
+   > "Ambed IDE" cannot be opened because the developer cannot be verified.
 1. Follow the instructions from the "**If you want to open an app that hasn't been notarized or is from an unidentified developer**" section of this page to bypass the security restriction:<br />
    [https://support.apple.com/en-us/HT202491](https://support.apple.com/en-us/HT202491#:~:text=If%20you%20want%20to%20open%20an%20app%20that%20hasn%E2%80%99t%20been%20notarized%20or%20is%20from%20an%20unidentified%20developer)
 
@@ -95,9 +95,8 @@ Builds of the project's production branch are produced daily. This build represe
 
 ### Installation
 
-1. Open Arduino's "**Software**" page:<br />
-   https://www.arduino.cc/en/software#nightly-builds
-1. Select the appropriate download link from the "**Nightly Builds**" section of the page.
+1. Open the [**Ambed website**](https://ambed.cc).
+1. Select the appropriate Ambed IDE nightly-build download link.
 1. Wait for the download to finish.
 1. Extract or install the downloaded file as usual.
 

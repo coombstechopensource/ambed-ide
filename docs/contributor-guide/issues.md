@@ -4,19 +4,18 @@
 
 ---
 
-❗ Do you need help or have a question about using this project? Support requests should be made to the [Arduino Forum](https://forum.arduino.cc).
+❗ Do you need help or have a question about using this project? Contact [Coombs Technologies Limited via the Ambed website](https://ambed.cc).
 
 ---
 
 High quality bug reports and feature requests are valuable contributions to this project. These can be made by submitting an issue report to the project's GitHub repository:
 
-https://github.com/arduino/arduino-ide/issues/new/choose
+https://github.com/coombstechopensource/ambed-ide/issues/new/choose
 
 ## Before Reporting an Issue
 
-- Give the latest development version a test drive to see if your issue was already resolved:<br />
-  https://www.arduino.cc/en/software#nightly-builds
-- Search [existing pull requests and issues](https://github.com/arduino/arduino-ide/issues?q=) to see if it was already reported.<br />
+- Test the latest development version available from the [Ambed website](https://ambed.cc) to see if your issue was already resolved.
+- Search [existing pull requests and issues](https://github.com/coombstechopensource/ambed-ide/issues?q=) to see if it was already reported.<br />
   If you have additional information to provide about an existing issue, please comment there instead of creating a duplicate. You can use [GitHub's "Reactions" feature](https://github.blog/2016-03-10-add-reactions-to-pull-requests-issues-and-comments/) if you only want to express support 👍.
 
 ## Qualities of an Excellent Report

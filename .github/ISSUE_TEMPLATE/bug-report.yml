@@ -26,11 +26,11 @@ body:
   - type: input
     id: project-version
     attributes:
-      label: Arduino IDE version
+      label: Ambed IDE version
       description: |
-        Which version of the Arduino IDE are you using?
-        See **Help > About Arduino IDE** in the Arduino IDE menus (**Arduino IDE > About Arduino IDE** on macOS).
-        This should be the latest [nightly build](https://www.arduino.cc/en/software#nightly-builds).
+        Which version of Ambed IDE are you using?
+        See **Help > About Ambed IDE** in the Ambed IDE menus (**Ambed IDE > About Ambed IDE** on macOS).
+        This should be the latest [nightly build](https://ambed.cc).
     validations:
       required: true
   - type: dropdown
@@ -66,9 +66,9 @@ body:
       label: Issue checklist
       description: Please double-check that you have done each of the following things before submitting the issue.
       options:
-        - label: I searched for previous reports in [the issue tracker](https://github.com/arduino/arduino-ide/issues?q=)
+        - label: I searched for previous reports in [the issue tracker](https://github.com/coombstechopensource/ambed-ide/issues?q=)
           required: true
-        - label: I verified the problem still occurs when using the latest [nightly build](https://www.arduino.cc/en/software#nightly-builds)
+        - label: I verified the problem still occurs when using the latest [nightly build](https://ambed.cc)
           required: true
         - label: My report contains all necessary details
           required: true

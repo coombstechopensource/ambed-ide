@@ -1,8 +1,9 @@
 {
   "arduino": {
     "about": {
-      "detail": "Έκδοση:{0}\nΗμερομηνία:{1}{2}\nCLI Έκδοση:{3}\n\n{4}",
-      "label": "Σχετικά με {0}"
+      "detail": "Έκδοση:{0}\nΗμερομηνία:{1}{2}\nCLI Έκδοση:{3}\n\n{4}\nWebsite: https://ambed.cc",
+      "label": "Σχετικά με {0}",
+      "copyright": "Copyright © {0} Coombs Technologies Limited"
     },
     "account": {
       "goToCloudEditor": "Μεταβείτε στο Cloud Editor",
@@ -77,7 +78,7 @@
       "uploadingCertificates": "Ανέβασμα πιστοποιητικών."
     },
     "checkForUpdates": {
-      "checkForUpdates": "Ελέγξτε το Arduino για ενημερώσεις ",
+      "checkForUpdates": "Check for Board and Library Updates",
       "installAll": "Εγκατάσταση όλων",
       "noUpdates": "Δεν υπάρχουν διαθέσιμες πρόσφατες ενημερώσεις.",
       "promptUpdateBoards": "Διατίθενται ενημερώσεις για ορισμένες από τις πλακέτες",
@@ -270,24 +271,24 @@
       "reference": "Αναφορά",
       "search": "Αναζήτηση στο Arduino.cc",
       "troubleshooting": "Αντιμετώπιση προβλημάτων",
-      "visit": "Επίσκεψη Arduino.cc"
+      "visit": "Επίσκεψη ambed.cc"
     },
     "ide-updater": {
-      "checkForUpdates": "Ελέγξτε για νέες ενημερώσεις Arduino IDE",
+      "checkForUpdates": "Check for Ambed IDE Updates",
       "closeAndInstallButton": "Κλείσιμο και εγκατάσταση",
       "closeToInstallNotice": "Κλείστε το πρόγραμμα και εγκαταστήστε την ενημέρωση στον υπολογιστή σας.",
       "downloadButton": "Κατεβάστε",
-      "downloadingNotice": "Λήψη της πιο πρόσφατης έκδοσης του Arduino IDE.",
-      "errorCheckingForUpdates": "Σφάλμα κατά τον έλεγχο για ενημερώσεις του Arduino IDE.\n{0}",
+      "downloadingNotice": "Downloading the latest version of Ambed IDE.",
+      "errorCheckingForUpdates": "Error while checking for Ambed IDE updates.\n{0}",
       "goToDownloadButton": "Μετάβαση στη λήψη",
-      "goToDownloadPage": "Υπάρχει διαθέσιμη ενημέρωση για το Arduino IDE, αλλά δεν μπορούμε να το κατεβάσουμε και να το εγκαταστήσουμε αυτόματα. Μεταβείτε στη σελίδα λήψης και κατεβάστε την πιο πρόσφατη έκδοση από εκεί. ",
+      "goToDownloadPage": "An update for Ambed IDE is available, but we're not able to download and install it automatically. Please go to the download page and download the latest version from there.",
       "ideUpdaterDialog": "Ενημέρωση λογισμικού",
-      "newVersionAvailable": "Μια νέα έκδοση του Arduino IDE ({0}) είναι διαθέσιμη για λήψη.",
-      "noUpdatesAvailable": "Δεν υπάρχουν διαθέσιμες πρόσφατες ενημερώσεις για το Arduino IDE",
+      "newVersionAvailable": "A new version of Ambed IDE ({0}) is available for download.",
+      "noUpdatesAvailable": "There are no recent updates available for Ambed IDE",
       "notNowButton": "Όχι τώρα",
       "skipVersionButton": "Παράλειψη έκδοσης",
       "updateAvailable": "Διαθέσιμη ενημέρωση",
-      "versionDownloaded": "Arduino IDE {0} έχει ληφθεί."
+      "versionDownloaded": "Ambed IDE {0} has been downloaded."
     },
     "installable": {
       "libraryInstallFailed": "Αποτυχία εγκατάστασης βιβλιοθήκης: '{0}{1}'.",
@@ -343,7 +344,7 @@
       "baudRate": "{0}baud",
       "connectionFailedError": "Δεν ήταν δυνατή η σύνδεση στη θύρα {0}{1}.",
       "connectionFailedErrorWithDetails": "{0}Δεν ήταν δυνατή η σύνδεση στη θύρα.{1}{2}",
-      "connectionTimeout": "Τέλος χρόνου. Το IDE δεν έχει λάβει το μήνυμα «επιτυχίας» από την οθόνη μετά την επιτυχή σύνδεση σε αυτό",
+      "connectionTimeout": "Timeout. The IDE has not received the 'success' message from the monitor after successfully connecting to it",
       "missingConfigurationError": "Δεν ήταν δυνατή η σύνδεση στη θύρα{0} {1}. Λείπει η διαμόρφωση της οθόνης.",
       "notConnectedError": "Δεν είναι συνδεδεμένο στη θύρα {0} {1}.",
       "unableToCloseWebSocket": "Δεν είναι δυνατό να κλείσει η διαδικτυακή πρίζα",
@@ -384,7 +385,7 @@
       "editorQuickSuggestions": "Επιμελιτής γρήγορων προτάσεων",
       "enterAdditionalURLs": "Τοποθετήστε πρόσθετους Συνδέσμους, ένα σε κάθε σειρά",
       "files.inside.sketches": "Εμφάνιση αρχείων μέσα σε Σχέδια",
-      "ide.updateBaseUrl": "Η βασική διεύθυνση URL από την οποία μπορείτε να πραγματοποιήσετε λήψη ενημερώσεων. Οι προεπιλογές είναι \"https://downloads.arduino.cc/arduino-ide\"",
+      "ide.updateBaseUrl": "Η βασική διεύθυνση URL από την οποία μπορείτε να πραγματοποιήσετε λήψη ενημερώσεων. Οι προεπιλογές είναι \"https://ambed.cc/ambed-ide\"",
       "ide.updateChannel": "Κυκλοφόρησε το κανάλι για να ενημέρωση. Το \"stable\" είναι η σταθερή έκδοση, το \"nightly\" είναι η τελευταία έκδοση ανάπτυξης.",
       "interfaceScale": "Κλίμακα διεπαφής",
       "invalid.editorFontSize": "Μη-έγκυρο μέγεθος γραμματοσειράς συντάκτη. Πρέπει να είναι θετικός ακέραιος.",
@@ -489,7 +490,7 @@
       "newSketch": "Νέο Σχέδιο"
     },
     "theme": {
-      "currentThemeNotFound": "Δεν ήταν δυνατή η εύρεση του τρέχοντος επιλεγμένου θέματος:{0} . Το Arduino IDE έχει επιλέξει ένα ενσωματωμένο θέμα συμβατό με αυτό που λείπει.",
+      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Ambed IDE has picked a built-in theme compatible with the missing one.",
       "dark": "Σκοτεινό",
       "deprecated": "{0}(καταργήθηκε)",
       "hc": "Σκούρο Υψηλής Αντίθεσης",
@@ -529,7 +530,7 @@
     "core": {
       "cannotConnectBackend": "Δεν είναι δυνατή η σύνδεση στο σύστημα υποστήριξης.",
       "cannotConnectDaemon": "Δεν είναι δυνατή η σύνδεση με το daemon CLI.",
-      "couldNotSave": "Δεν έγινε αποθήκευση του προγράμματος. Παρακαλώ αντιγράψτε ό,τι δεν έχει αποθηκευθεί στον αγαπημένο σας επεξεργαστή κειμένου, και επανεκινήστε το Ολοκληρωμένο Περιβάλλον Ανάπτυξης IDE.",
+      "couldNotSave": "Could not save the sketch. Please copy your unsaved work into your favorite text editor, and restart the IDE.",
       "daemonOffline": "CLI Daemon Εκτός σύνδεσης",
       "offline": "Εκτός Σύνδεσης",
       "offlineText": "Εκτός Σύνδεσης",

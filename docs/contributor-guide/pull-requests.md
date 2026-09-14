@@ -4,7 +4,7 @@
 
 A [**pull request**](https://docs.github.com/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) (PR) is the mechanism used to propose changes to the content of this project's repository.
 
-If you are looking for ideas of what to work on, check [the list of open issue reports](https://github.com/arduino/arduino-ide/issues). Pull requests addressing any of those bug reports and feature requests are welcome.
+If you are looking for ideas of what to work on, check [the list of open issue reports](https://github.com/coombstechopensource/ambed-ide/issues). Pull requests addressing any of those bug reports and feature requests are welcome.
 
 ## Contribution Workflow
 
@@ -16,14 +16,13 @@ Each contribution travels through a formal process which allows it to be efficie
 
 Start by searching the repository for existing pull requests and issues related to your planned contribution so you can see any related conversations and proposals and avoid duplicate effort:
 
-https://github.com/arduino/arduino-ide/issues?q=
+https://github.com/coombstechopensource/ambed-ide/issues?q=
 
 #### Discussion
 
 It can sometimes be useful to get feedback from others during the planning process. There are a couple good options for discussing planned development work:
 
-- Talk with the user community on the [Arduino Forum](https://forum.arduino.cc/).
-- Talk with Arduino developers on the [Arduino Developers Mailing List](https://groups.google.com/a/arduino.cc/g/developers).
+- Discuss planned development work with Coombs Technologies Limited and the Ambed user community via the [**Ambed website**](https://ambed.cc).
 
 ### 2. Fork
 
@@ -123,7 +122,7 @@ Clearly note any dependencies on other PRs in the description so that these can 
 
 ---
 
-Please check whether any changes are required to the related documentation content hosted in the separate dedicated repositories:
+For changes involving inherited Arduino documentation, check whether updates should also be proposed to these upstream repositories:
 
 - [**arduino/docs-content**](https://github.com/arduino/docs-content)
 - [**arduino/help-center-content**](https://github.com/arduino/help-center-content)
@@ -162,7 +161,7 @@ Thanks so much for your contribution!
 
 ---
 
-It is possible that the maintainers may decide a pull request doesn't align with Arduino's goals for the project and close it rather than merging. A record of the proposed changes will always be available on GitHub for future reference. If you think your modifications will be of use to others, you are welcome to maintain your own fork of the repository.
+It is possible that the maintainers may decide a pull request doesn't align with the goals of Ambed IDE and close it rather than merging. A record of the proposed changes will always be available on GitHub for future reference. If you think your modifications will be of use to others, you are welcome to maintain your own fork of the repository.
 
 ---
 

@@ -347,7 +347,7 @@ export class CompilerErrors
     const links: monaco.languages.ILink[] = [];
     if (
       model.uri.scheme === OutputUri.SCHEME &&
-      model.uri.path === '/Arduino'
+      model.uri.path === '/Ambed'
     ) {
       links.push(
         ...this.errors

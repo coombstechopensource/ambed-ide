@@ -6,13 +6,13 @@
   const path = require('path');
 
   const octokit = new Octokit({
-    userAgent: 'Arduino IDE compose-changelog.js',
+    userAgent: 'Ambed IDE compose-changelog.js',
   });
 
   const response = await octokit.rest.repos
     .listReleases({
-      owner: 'arduino',
-      repo: 'arduino-ide',
+      owner: 'coombstechopensource',
+      repo: 'ambed-ide',
     })
     .catch((err) => {
       console.error(err);
@@ -61,13 +61,13 @@
 // per line to be applied.
 const processLine = (line) => {
   // Check if a link with one of the following format exists:
-  // * [#123](https://github.com/arduino/arduino-ide/pull/123)
-  // * [#123](https://github.com/arduino/arduino-ide/issues/123)
-  // * [#123](https://github.com/arduino/arduino-ide/pull/123/)
-  // * [#123](https://github.com/arduino/arduino-ide/issues/123/)
+  // * [#123](https://github.com/coombstechopensource/ambed-ide/pull/123)
+  // * [#123](https://github.com/coombstechopensource/ambed-ide/issues/123)
+  // * [#123](https://github.com/coombstechopensource/ambed-ide/pull/123/)
+  // * [#123](https://github.com/coombstechopensource/ambed-ide/issues/123/)
   // If it does return the line as is.
   let r =
-    /(\(|\[)#\d+(\)|\])(\(|\[)https:\/\/github\.com\/arduino\/arduino-ide\/(pull|issues)\/(\d+)\/?(\)|\])/gm;
+    /(\(|\[)#\d+(\)|\])(\(|\[)https:\/\/github\.com\/coombstechopensource\/ambed-ide\/(pull|issues)\/(\d+)\/?(\)|\])/gm;
   if (r.test(line)) {
     return line;
   }
@@ -75,38 +75,38 @@ const processLine = (line) => {
   // Check if a issue or PR link with the following format exists:
   // * #123
   // If it does it's changed to:
-  // * [#123](https://github.com/arduino/arduino-ide/pull/123)
+  // * [#123](https://github.com/coombstechopensource/ambed-ide/pull/123)
   r = /(?<![\w\d\/_]{1})#((\d)+)(?![\w\d\/_]{1})/gm;
   if (r.test(line)) {
     return line.replace(
       r,
-      `[#$1](https://github.com/arduino/arduino-ide/pull/$1)`
+      `[#$1](https://github.com/coombstechopensource/ambed-ide/pull/$1)`
     );
   }
 
   // Check if a link with one of the following format exists:
-  // * https://github.com/arduino/arduino-ide/pull/123
-  // * https://github.com/arduino/arduino-ide/issues/123
-  // * https://github.com/arduino/arduino-ide/pull/123/
-  // * https://github.com/arduino/arduino-ide/issues/123/
+  // * https://github.com/coombstechopensource/ambed-ide/pull/123
+  // * https://github.com/coombstechopensource/ambed-ide/issues/123
+  // * https://github.com/coombstechopensource/ambed-ide/pull/123/
+  // * https://github.com/coombstechopensource/ambed-ide/issues/123/
   // If it does it's changed respectively to:
-  // * [#123](https://github.com/arduino/arduino-ide/pull/123)
-  // * [#123](https://github.com/arduino/arduino-ide/issues/123)
-  // * [#123](https://github.com/arduino/arduino-ide/pull/123/)
-  // * [#123](https://github.com/arduino/arduino-ide/issues/123/)
+  // * [#123](https://github.com/coombstechopensource/ambed-ide/pull/123)
+  // * [#123](https://github.com/coombstechopensource/ambed-ide/issues/123)
+  // * [#123](https://github.com/coombstechopensource/ambed-ide/pull/123/)
+  // * [#123](https://github.com/coombstechopensource/ambed-ide/issues/123/)
   r =
-    /(https:\/\/github\.com\/arduino\/arduino-ide\/(pull|issues)\/(\d+)\/?)/gm;
+    /(https:\/\/github\.com\/coombstechopensource\/ambed-ide\/(pull|issues)\/(\d+)\/?)/gm;
   if (r.test(line)) {
     return line.replace(r, `[#$3]($1)`);
   }
 
   // Check if a link with the following format exists:
-  // * https://github.com/arduino/arduino-ide/compare/2.0.0-rc2...2.0.0-rc3
-  // * https://github.com/arduino/arduino-ide/compare/2.0.0-rc2...2.0.0-rc3/
+  // * https://github.com/coombstechopensource/ambed-ide/compare/2.0.0-rc2...2.0.0-rc3
+  // * https://github.com/coombstechopensource/ambed-ide/compare/2.0.0-rc2...2.0.0-rc3/
   // If it does it's changed to:
-  // * [`2.0.0-rc2...2.0.0-rc3`](https://github.com/arduino/arduino-ide/compare/2.0.0-rc2...2.0.0-rc3)
+  // * [`2.0.0-rc2...2.0.0-rc3`](https://github.com/coombstechopensource/ambed-ide/compare/2.0.0-rc2...2.0.0-rc3)
   r =
-    /(https:\/\/github\.com\/arduino\/arduino-ide\/compare\/([^\/]*))\/?\s?/gm;
+    /(https:\/\/github\.com\/coombstechopensource\/ambed-ide\/compare\/([^\/]*))\/?\s?/gm;
   if (r.test(line)) {
     return line.replace(r, '[`$2`]($1)');
   }

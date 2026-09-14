@@ -48,7 +48,7 @@ export class ClangFormatter implements Formatter {
    *
    * Style precedence:
    *  1. in the sketch folder,
-   *  1. `~/.arduinoIDE/.clang-format`,
+   *  1. `~/.ambedIDE/.clang-format`,
    *  1. `directories#data/.clang-format`, and
    *  1. default style flag as a string.
    *

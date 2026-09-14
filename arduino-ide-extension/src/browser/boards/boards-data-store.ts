@@ -310,7 +310,7 @@ export class BoardsDataStore
   }
 
   protected getStorageKey(fqbn: string): string {
-    return `.arduinoIDE-configOptions-${fqbn}`;
+    return `.ambedIDE-configOptions-${fqbn}`;
   }
 
   async loadBoardDetails(

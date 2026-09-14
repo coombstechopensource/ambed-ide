@@ -1,8 +1,9 @@
 {
   "arduino": {
     "about": {
-      "detail": "Version: {0}\nDate: {1}{2}\nCLI Version: {3}\n\n{4}",
-      "label": "{0}ri buruz"
+      "detail": "Version: {0}\nDate: {1}{2}\nCLI Version: {3}\n\n{4}\nWebsite: https://ambed.cc",
+      "label": "{0}ri buruz",
+      "copyright": "Copyright © {0} Coombs Technologies Limited"
     },
     "account": {
       "goToCloudEditor": "Go to Cloud Editor",
@@ -77,7 +78,7 @@
       "uploadingCertificates": "Ziurtagiriak kargatzen."
     },
     "checkForUpdates": {
-      "checkForUpdates": "Check for Arduino Updates",
+      "checkForUpdates": "Check for Board and Library Updates",
       "installAll": "Install All",
       "noUpdates": "There are no recent updates available.",
       "promptUpdateBoards": "Updates are available for some of your boards.",
@@ -270,24 +271,24 @@
       "reference": "Erreferentzia",
       "search": "Bilatu Arduino.cc-n",
       "troubleshooting": "Arazoak konpontzen",
-      "visit": "Bisitatu Arduino.cc"
+      "visit": "Bisitatu ambed.cc"
     },
     "ide-updater": {
-      "checkForUpdates": "Check for Arduino IDE Updates",
+      "checkForUpdates": "Check for Ambed IDE Updates",
       "closeAndInstallButton": "Itxi eta instalatu",
       "closeToInstallNotice": "Itxi softwarea eta instalatu eguneratzea zure makinan.",
       "downloadButton": "Software eguneratzea",
-      "downloadingNotice": "Arduino IDEren azken bertsioa deskargatzen",
-      "errorCheckingForUpdates": "Errorea Arduino IDE eguneraketak egiaztatzean.\n{0}",
+      "downloadingNotice": "Downloading the latest version of Ambed IDE.",
+      "errorCheckingForUpdates": "Error while checking for Ambed IDE updates.\n{0}",
       "goToDownloadButton": "Joan Deskargak orrira",
-      "goToDownloadPage": "Arduino IDErentzako eguneraketa bat eskuragarri dago, baina ezin dugu automatikoki deskargatu eta instalatu. Mesedez joan deskargen orrira eta deskargatu azken bertsioa bertatik.",
+      "goToDownloadPage": "An update for Ambed IDE is available, but we're not able to download and install it automatically. Please go to the download page and download the latest version from there.",
       "ideUpdaterDialog": "Software eguneratzea",
-      "newVersionAvailable": "Arduino IDEren bertsio berri bat ({0}) eskuragarri dago deskargatzeko.",
-      "noUpdatesAvailable": "Ez dago eguneraketa berririk eskuragarri Arduino IDErentzat",
+      "newVersionAvailable": "A new version of Ambed IDE ({0}) is available for download.",
+      "noUpdatesAvailable": "There are no recent updates available for Ambed IDE",
       "notNowButton": "Orain ez",
       "skipVersionButton": "Saltatu bertsioa",
       "updateAvailable": "Eguneratzea eskuragarri",
-      "versionDownloaded": "Arduino IDE {0} deskargatu da."
+      "versionDownloaded": "Ambed IDE {0} has been downloaded."
     },
     "installable": {
       "libraryInstallFailed": "Failed to install library: '{0}{1}'.",
@@ -384,7 +385,7 @@
       "editorQuickSuggestions": "Editorearen iradokizun azkarrak",
       "enterAdditionalURLs": "Sartu URL gehigarriak, bat errenkadako",
       "files.inside.sketches": "Erakutsi fitxategiak programen barruan",
-      "ide.updateBaseUrl": "The base URL where to download updates from. Defaults to 'https://downloads.arduino.cc/arduino-ide'",
+      "ide.updateBaseUrl": "The base URL where to download updates from. Defaults to 'https://ambed.cc/ambed-ide'",
       "ide.updateChannel": "Eguneratzea ze argitalpen kanaletik hartu behar den. 'stable' argitalpen egonkorra da, 'nightly' garapeneko azken eraikitzea.",
       "interfaceScale": "Interfazearen eskala",
       "invalid.editorFontSize": "Editorearen letra-tamaina baliogabea. Osoko zenbaki positibo bat izan behar du.",
@@ -489,7 +490,7 @@
       "newSketch": "New Sketch"
     },
     "theme": {
-      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Arduino IDE has picked a built-in theme compatible with the missing one.",
+      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Ambed IDE has picked a built-in theme compatible with the missing one.",
       "dark": "Dark",
       "deprecated": "{0} (deprecated)",
       "hc": "Dark High Contrast",
@@ -529,7 +530,7 @@
     "core": {
       "cannotConnectBackend": "Ezin izan da atzeko aldera konektatu.",
       "cannotConnectDaemon": "Ezin izan da CLI daemon-era konektatu.",
-      "couldNotSave": "Ezin izan da programa gorde. Kopiatu gorde gabeko zure lana zure testu-editore gogokoenera eta berrabiarazi IDEa.",
+      "couldNotSave": "Could not save the sketch. Please copy your unsaved work into your favorite text editor, and restart the IDE.",
       "daemonOffline": "CLI daemon-a lineaz kanpo",
       "offline": "Lineaz kanpo",
       "offlineText": "Lineaz kanpo",

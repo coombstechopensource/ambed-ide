@@ -166,7 +166,7 @@ export class BoardListDumper implements Disposable {
   dump(boardList: BoardList): void {
     if (!this.outputChannel) {
       this.outputChannel = this.outputChannelManager.getChannel(
-        'Developer (Arduino)'
+        'Developer (Ambed)'
       );
     }
     this.outputChannel.show({ preserveFocus: true });
@@ -674,7 +674,7 @@ const USE_INHERITED_CONFIG: Command = {
 const DUMP_BOARD_LIST: Command = {
   id: 'arduino-dump-board-list',
   label: nls.localize('arduino/developer/dumpBoardList', 'Dump the Board List'),
-  category: 'Developer (Arduino)',
+  category: 'Developer (Ambed)',
 };
 
 const CLEAR_BOARD_LIST_HISTORY: Command = {
@@ -683,7 +683,7 @@ const CLEAR_BOARD_LIST_HISTORY: Command = {
     'arduino/developer/clearBoardList',
     'Clear the Board List History'
   ),
-  category: 'Developer (Arduino)',
+  category: 'Developer (Ambed)',
 };
 
 const CLEAR_BOARDS_CONFIG: Command = {
@@ -692,5 +692,5 @@ const CLEAR_BOARDS_CONFIG: Command = {
     'arduino/developer/clearBoardsConfig',
     'Clear the Board and Port Selection'
   ),
-  category: 'Developer (Arduino)',
+  category: 'Developer (Ambed)',
 };

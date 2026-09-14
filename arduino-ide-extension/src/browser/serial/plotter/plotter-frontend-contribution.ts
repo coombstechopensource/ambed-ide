@@ -18,7 +18,7 @@ export namespace SerialPlotterContribution {
       {
         id: 'serial-plotter-open',
         label: 'Serial Plotter',
-        category: 'Arduino',
+        category: 'Ambed',
       },
       'arduino/serial/openSerialPlotter'
     );

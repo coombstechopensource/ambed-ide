@@ -1,55 +1,33 @@
-<img src="https://content.arduino.cc/website/Arduino_logo_teal.svg" height="100" align="right" />
+<img src="static/ambed-logo.png" height="100" align="right" alt="Ambed by Coombs Technologies" />
 
-# Arduino IDE 2.x
+# Ambed IDE
 
-[![Build status](https://github.com/arduino/arduino-ide/actions/workflows/build.yml/badge.svg)](https://github.com/arduino/arduino-ide/actions/workflows/build.yml)
-[![Check JavaScript status](https://github.com/arduino/arduino-ide/actions/workflows/check-javascript.yml/badge.svg)](https://github.com/arduino/arduino-ide/actions/workflows/check-javascript.yml)
-[![Test JavaScript status](https://github.com/arduino/arduino-ide/actions/workflows/test-javascript.yml/badge.svg)](https://github.com/arduino/arduino-ide/actions/workflows/test-javascript.yml)
+[![Build status](https://github.com/coombstechopensource/ambed-ide/actions/workflows/build.yml/badge.svg)](https://github.com/coombstechopensource/ambed-ide/actions/workflows/build.yml)
+[![Check JavaScript status](https://github.com/coombstechopensource/ambed-ide/actions/workflows/check-javascript.yml/badge.svg)](https://github.com/coombstechopensource/ambed-ide/actions/workflows/check-javascript.yml)
+[![Test JavaScript status](https://github.com/coombstechopensource/ambed-ide/actions/workflows/test-javascript.yml/badge.svg)](https://github.com/coombstechopensource/ambed-ide/actions/workflows/test-javascript.yml)
 
-This repository contains the source code of the Arduino IDE 2.x. If you're looking for the old IDE, go to the [repository of the 1.x version](https://github.com/arduino/Arduino).
+Ambed IDE is an Arduino-compatible development environment from [Coombs Technologies Limited](https://ambed.cc). It is a fork of Arduino IDE 2.x, built on the [Eclipse Theia](https://theia-ide.org/) framework and [Electron](https://www.electronjs.org/).
 
-The Arduino IDE 2.x is a major rewrite, sharing no code with the IDE 1.x. It is based on the [Theia IDE](https://theia-ide.org/) framework and built with [Electron](https://www.electronjs.org/). The backend operations such as compilation and uploading are offloaded to an [arduino-cli](https://github.com/arduino/arduino-cli) instance running in daemon mode. This new IDE was developed with the goal of preserving the same interface and user experience of the previous major version in order to provide a frictionless upgrade.
+Compilation, board management, library management, and uploading are powered by [Arduino CLI](https://github.com/arduino/arduino-cli), preserving compatibility with the Arduino board and library ecosystem.
 
-![](static/screenshot.png)
+## Download and support
 
-## Download
+Visit [ambed.cc](https://ambed.cc) for Ambed IDE downloads, documentation, and support.
 
-You can download the latest release version and nightly builds from the [software download page on the Arduino website](https://www.arduino.cc/en/software).
+## Bugs and issues
 
-## Support
+Report Ambed IDE issues in this repository's [issue tracker](https://github.com/coombstechopensource/ambed-ide/issues). See the [issue report guide](docs/contributor-guide/issues.md#issue-report-guide) before submitting a report.
 
-If you need assistance, see the [Help Center](https://support.arduino.cc/hc/en-us/categories/360002212660-Software-and-Downloads) and browse the [forum](https://forum.arduino.cc/index.php?board=150.0).
-
-## Bugs & Issues
-
-If you want to report an issue, you can submit it to the [issue tracker](https://github.com/arduino/arduino-ide/issues) of this repository.
-
-See [**the issue report guide**](docs/contributor-guide/issues.md#issue-report-guide) for instructions.
-
-### Security
-
-If you think you found a vulnerability or other security-related bug in this project, please read our
-[security policy](https://github.com/arduino/arduino-ide/security/policy) and report the bug to our Security Team 🛡️
-Thank you!
-
-e-mail contact: security@arduino.cc
+Security vulnerabilities should be reported privately through the repository's [security advisory page](https://github.com/coombstechopensource/ambed-ide/security/advisories/new).
 
 ## Contributions and development
 
-Contributions are very welcome! There are several ways to participate in this project, including:
+Contributions are welcome. See the [contributor guide](docs/CONTRIBUTING.md#contributor-guide) and [development guide](docs/development.md) for more information.
 
-- Fixing bugs
-- Beta testing
-- Translation
+## Upstream project
 
-See [**the contributor guide**](docs/CONTRIBUTING.md#contributor-guide) for more information.
-
-See the [**development guide**](docs/development.md) for a technical overview of the application and instructions for building the code.
-
-### Support the project
-
-This open source code was written by the Arduino team and is maintained on a daily basis with the help of the community. We invest a considerable amount of time in development, testing and optimization. Please consider [buying original Arduino boards](https://store.arduino.cc/) to support our work on the project.
+Ambed IDE is derived from [Arduino IDE](https://github.com/arduino/arduino-ide). Coombs Technologies Limited maintains this fork, while upstream Arduino code and third-party components retain their original copyright and license notices. Arduino and Arduino IDE are trademarks of their respective owners; this project is not represented as the upstream Arduino IDE.
 
 ## License
 
-The code contained in this repository and the executable distributions are licensed under the terms of the GNU AGPLv3. The executable distributions contain third-party code licensed under other compatible licenses such as GPLv2, MIT and BSD-3. If you have questions about licensing please contact us at [license@arduino.cc](mailto:license@arduino.cc).
+This repository and its executable distributions are licensed under the GNU Affero General Public License v3.0 or later. Distributions also contain third-party components under compatible licenses such as GPLv2, MIT, and BSD-3-Clause. See the repository's license and bundled notices for details.

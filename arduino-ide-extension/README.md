@@ -1,6 +1,6 @@
-## Arduino IDE Extension
+## Ambed IDE Extension
 
-Arduino IDE is based on Theia, and most of its IDE features, UIs and customizations are implemented in this Theia extension.
+Ambed IDE is based on Theia, and most of its IDE features, UIs, and customizations are implemented in this Theia extension.
 
 ### IDE Services
 
@@ -70,12 +70,12 @@ The [**clangd** C++ language server](https://clangd.llvm.org/) and the [**ClangF
 
 1. If the target version is not already [available from the `arduino/clang-static-binaries` repository](https://github.com/arduino/clang-static-binaries/releases), submit [an issue there](https://github.com/arduino/clang-static-binaries/issues) requesting a build and wait for that to be completed.
 1. Validate the **ClangFormat** configuration for the target version by following the instructions [**here**](https://github.com/arduino/tooling-project-assets/tree/main/other/clang-format-configuration#clangformat-version-updates)
-1. Submit a pull request in the `arduino/arduino-ide` repository to update the version in the `arduino.clangd.version` key of [`package.json`](package.json).
+1. Submit a pull request in the `coombstechopensource/ambed-ide` repository to update the version in the `arduino.clangd.version` key of [`package.json`](package.json).
 1. Submit a pull request in [the `arduino/tooling-project-assets` repository](https://github.com/arduino/tooling-project-assets) to update the version in the `vars.DEFAULT_CLANG_FORMAT_VERSION` field of [`Taskfile.yml`](https://github.com/arduino/tooling-project-assets/blob/main/Taskfile.yml).
 
 ### Customize Icons
 
-ArduinoIde uses a customized version of FontAwesome.
+Ambed IDE uses a customized version of FontAwesome.
 In order to update/replace icons follow the following steps:
 
 - import the file `arduino-icons.json` in [Icomoon](https://icomoon.io/app/#/projects)

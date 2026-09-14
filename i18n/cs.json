@@ -1,8 +1,9 @@
 {
   "arduino": {
     "about": {
-      "detail": "Verze: {0}\nDatum: {1}[2]\nVerze CLI:  {3}{4} [{5}]\n\n{6}",
-      "label": "O {0}"
+      "detail": "Verze: {0}\nDatum: {1}[2]\nVerze CLI:  {3}{4} [{5}]\n\n{6}\nWebsite: https://ambed.cc",
+      "label": "O {0}",
+      "copyright": "Copyright © {0} Coombs Technologies Limited"
     },
     "account": {
       "goToCloudEditor": "Otevřít v cloudovém editoru",
@@ -77,7 +78,7 @@
       "uploadingCertificates": "Nahrávám certifikát."
     },
     "checkForUpdates": {
-      "checkForUpdates": "Kontrola pro aktualizace",
+      "checkForUpdates": "Check for Board and Library Updates",
       "installAll": "Instalovat vše",
       "noUpdates": "Nejsou k dispozici žádné aktualizace",
       "promptUpdateBoards": "Pro některé z vašich desek jsou k dispozici aktualizace",
@@ -270,24 +271,24 @@
       "reference": "Reference",
       "search": "Hledat na Arduino.cc",
       "troubleshooting": "Řešení problémů",
-      "visit": "Navštívit Arduino.cc"
+      "visit": "Navštívit ambed.cc"
     },
     "ide-updater": {
-      "checkForUpdates": "Zkontrolovat aktualizace",
+      "checkForUpdates": "Check for Ambed IDE Updates",
       "closeAndInstallButton": "Zavřít a nainstalovat",
       "closeToInstallNotice": "Zavřete program a nainstalujte aktualizaci.",
       "downloadButton": "Stáhnout",
-      "downloadingNotice": "Stahuji poslední verzi Arduina IDE.",
-      "errorCheckingForUpdates": "Nastala chyba při kontrole aktualizací Arduino IDE\n{0}",
+      "downloadingNotice": "Downloading the latest version of Ambed IDE.",
+      "errorCheckingForUpdates": "Error while checking for Ambed IDE updates.\n{0}",
       "goToDownloadButton": "Přejít do stažených",
-      "goToDownloadPage": "Je dostupná aktualizace pro Arduino IDE, avšak nepodařilo se ji stáhnout a nainstalovat automaticky. Prosím navštivte stránku pro stažení a stáhněte odtamtud poslední verzi. ",
+      "goToDownloadPage": "An update for Ambed IDE is available, but we're not able to download and install it automatically. Please go to the download page and download the latest version from there.",
       "ideUpdaterDialog": "Aktualizace softwaru",
-      "newVersionAvailable": "Je k dispozici nová verze Arduina IDE ({0}).",
-      "noUpdatesAvailable": "Nejsou k dispozici žádné aktualizace pro Arduino IDE",
+      "newVersionAvailable": "A new version of Ambed IDE ({0}) is available for download.",
+      "noUpdatesAvailable": "There are no recent updates available for Ambed IDE",
       "notNowButton": "Nyní ne",
       "skipVersionButton": "Přeskočit verzi",
       "updateAvailable": "Je dostupná aktualizace",
-      "versionDownloaded": "Arduino IDE {0}bylo staženo."
+      "versionDownloaded": "Ambed IDE {0} has been downloaded."
     },
     "installable": {
       "libraryInstallFailed": "Instalace knihovny '{0}{1}' se nezdařila. ",
@@ -343,7 +344,7 @@
       "baudRate": "{0} baudů",
       "connectionFailedError": "Nepovedlo se připojit k {0} {1} portu.",
       "connectionFailedErrorWithDetails": "{0} Nepovedlo se připojit k {1} {2} portu.",
-      "connectionTimeout": "Vypršel časový limit. IDE neobdrželo od sériového monitoru zprávu o úspěchu po úspěšném připojení",
+      "connectionTimeout": "Timeout. The IDE has not received the 'success' message from the monitor after successfully connecting to it",
       "missingConfigurationError": "Nepovedlo se připojit k {0} {1} portu. Chybí konfigurace sériového monitoru.",
       "notConnectedError": "Nepřipojeno k {0} {1} portu.",
       "unableToCloseWebSocket": "Nelze uzavřít websocket",
@@ -384,7 +385,7 @@
       "editorQuickSuggestions": "Rychlá nápověda v editoru",
       "enterAdditionalURLs": "Vložte další URL, jednu pro každý řádek",
       "files.inside.sketches": "Zobrazit soubory uvnitř projektů",
-      "ide.updateBaseUrl": "Základní URL, z níž se stahují aktualizace. Ve výchozím nastavení: 'https://downloads.arduino.cc/arduino-ide'.",
+      "ide.updateBaseUrl": "Základní URL, z níž se stahují aktualizace. Ve výchozím nastavení: 'https://ambed.cc/ambed-ide'.",
       "ide.updateChannel": "Výběr kanálu pro aktualizace. 'stable' pro stabilní vydání, 'nightly' pro nejnovější vývojové verze.",
       "interfaceScale": "Velikost rozhraní",
       "invalid.editorFontSize": "Neplatná velikost editoru písem: Toto číslo musí být kladné.",
@@ -489,7 +490,7 @@
       "newSketch": "Nový projekt"
     },
     "theme": {
-      "currentThemeNotFound": "Nelze najít aktuálně vybrané téma: {0}. Arduino IDE vybralo vestavěné téma kompatibilní s chybějícím tématem.",
+      "currentThemeNotFound": "Could not find the currently selected theme: {0}. Ambed IDE has picked a built-in theme compatible with the missing one.",
       "dark": "Tmavý",
       "deprecated": "{0} (zastaralé)",
       "hc": "Tmavý s vysokým kontrastem",
@@ -529,7 +530,7 @@
     "core": {
       "cannotConnectBackend": "Nebylo možné se připojit k backendu. ",
       "cannotConnectDaemon": "Nebylo možné se připojit k CLI Daemon.",
-      "couldNotSave": "Nebylo možné projekt uložit. Zkopírujte prosím neuloženou práci do vašeho oblíbeného textového editoru a restartujte IDE. ",
+      "couldNotSave": "Could not save the sketch. Please copy your unsaved work into your favorite text editor, and restart the IDE.",
       "daemonOffline": "CLI Daemon nepřipojen",
       "offline": "Nepřipojen",
       "offlineText": "Nepřipojen",

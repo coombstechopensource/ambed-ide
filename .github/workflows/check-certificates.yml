@@ -30,7 +30,7 @@ jobs:
         id: determination
         run: |
           RELEASE_BRANCH_REGEX="refs/heads/[0-9]+.[0-9]+.x"
-          REPO_SLUG="arduino/arduino-ide"
+          REPO_SLUG="coombstechopensource/ambed-ide"
           if [[
             (
               # Only run on branch creation when it is a release branch.

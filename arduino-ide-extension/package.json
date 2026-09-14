@@ -1,7 +1,9 @@
 {
   "name": "arduino-ide-extension",
   "version": "2.3.11",
-  "description": "An extension for Theia building the Arduino IDE",
+  "description": "An extension for Theia building Ambed IDE",
+  "author": "Coombs Technologies Limited",
+  "homepage": "https://ambed.cc",
   "license": "AGPL-3.0-or-later",
   "scripts": {
     "prepare": "yarn download-cli && yarn download-fwuploader && yarn download-ls && yarn copy-i18n && yarn download-examples",

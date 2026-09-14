@@ -46,7 +46,7 @@ export namespace UploadFirmware {
     export const OPEN: Command = {
       id: 'arduino-upload-firmware-open',
       label: nls.localize('arduino/firmware/updater', 'Firmware Updater'),
-      category: 'Arduino',
+      category: 'Ambed',
     };
   }
 }

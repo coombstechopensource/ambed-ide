@@ -452,7 +452,7 @@ export class SketchesServiceImpl
    * Creates a temp folder and returns with a promise that resolves with the canonicalized absolute pathname of the newly created temp folder.
    * This method ensures that the file-system path pointing to the new temp directory is fully resolved.
    * For example, on Windows, instead of getting an [8.3 filename](https://en.wikipedia.org/wiki/8.3_filename), callers will get a fully resolved path.
-   * `C:\\Users\\KITTAA~1\\AppData\\Local\\Temp\\.arduinoIDE-unsaved2022615-21100-iahybb.yyvh\\sketch_jul15a` will be `C:\\Users\\kittaakos\\AppData\\Local\\Temp\\.arduinoIDE-unsaved2022615-21100-iahybb.yyvh\\sketch_jul15a`
+   * `C:\\Users\\KITTAA~1\\AppData\\Local\\Temp\\.ambedIDE-unsaved2022615-21100-iahybb.yyvh\\sketch_jul15a` will be `C:\\Users\\kittaakos\\AppData\\Local\\Temp\\.ambedIDE-unsaved2022615-21100-iahybb.yyvh\\sketch_jul15a`
    */
   private createTempFolder(): Promise<string> {
     return new Promise<string>((resolve, reject) => {
@@ -579,7 +579,7 @@ export class SketchesServiceImpl
           .map((path) => fs.realpath(path))
       );
       filter = async (s) => {
-        // On Windows, the source path could start with a complete trash. For example, \\\\?\\c:\\Users\\kittaakos\\AppData\\Local\\Temp\\.arduinoIDE-unsaved20231024-9300-1hp64fi.g8yh\\sketch_nov24d.
+        // On Windows, the source path could start with a complete trash. For example, \\\\?\\c:\\Users\\kittaakos\\AppData\\Local\\Temp\\.ambedIDE-unsaved20231024-9300-1hp64fi.g8yh\\sketch_nov24d.
         // The path must be resolved.
         const resolvedSource = await fs.realpath(s);
         if (sketchFilePaths.includes(resolvedSource)) {
@@ -664,7 +664,7 @@ export class SketchesServiceImpl
     const suffix = crypto.createHash('md5').update(sketchPath).digest('hex');
     return path.join(
       this.isTempSketch.tempDirRealpath,
-      `arduino-ide2-${suffix}`
+      `ambed-ide-${suffix}`
     );
   }
 

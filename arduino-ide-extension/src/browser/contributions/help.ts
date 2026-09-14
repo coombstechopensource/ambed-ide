@@ -37,17 +37,15 @@ export class Help extends Contribution {
       };
     registry.registerCommand(
       Help.Commands.GETTING_STARTED,
-      createOpenHandler('https://docs.arduino.cc/learn/starting-guide/getting-started-arduino/')
+      createOpenHandler('https://ambed.cc')
     );
     registry.registerCommand(
       Help.Commands.ENVIRONMENT,
-      createOpenHandler(
-        'https://docs.arduino.cc/software/ide-v2/tutorials/getting-started-ide-v2'
-      )
+      createOpenHandler('https://ambed.cc')
     );
     registry.registerCommand(
       Help.Commands.TROUBLESHOOTING,
-      createOpenHandler('https://support.arduino.cc/hc/en-us')
+      createOpenHandler('https://ambed.cc')
     );
     registry.registerCommand(
       Help.Commands.REFERENCE,
@@ -82,15 +80,15 @@ export class Help extends Contribution {
     });
     registry.registerCommand(
       Help.Commands.FAQ,
-      createOpenHandler('https://support.arduino.cc/hc/en-us')
+      createOpenHandler('https://ambed.cc')
     );
     registry.registerCommand(
       Help.Commands.VISIT_ARDUINO,
-      createOpenHandler('https://www.arduino.cc/')
+      createOpenHandler('https://ambed.cc')
     );
     registry.registerCommand(
       Help.Commands.PRIVACY_POLICY,
-      createOpenHandler('https://www.arduino.cc/en/privacy-policy')
+      createOpenHandler('https://ambed.cc')
     );
   }
 
@@ -151,42 +149,42 @@ export namespace Help {
     export const GETTING_STARTED: Command = {
       id: 'arduino-getting-started',
       label: nls.localize('arduino/help/gettingStarted', 'Getting Started'),
-      category: 'Arduino',
+      category: 'Ambed',
     };
     export const ENVIRONMENT: Command = {
       id: 'arduino-environment',
       label: nls.localize('arduino/help/environment', 'Environment'),
-      category: 'Arduino',
+      category: 'Ambed',
     };
     export const TROUBLESHOOTING: Command = {
       id: 'arduino-troubleshooting',
       label: nls.localize('arduino/help/troubleshooting', 'Troubleshooting'),
-      category: 'Arduino',
+      category: 'Ambed',
     };
     export const REFERENCE: Command = {
       id: 'arduino-reference',
       label: nls.localize('arduino/help/reference', 'Reference'),
-      category: 'Arduino',
+      category: 'Ambed',
     };
     export const FIND_IN_REFERENCE: Command = {
       id: 'arduino-find-in-reference',
       label: nls.localize('arduino/help/findInReference', 'Find in Reference'),
-      category: 'Arduino',
+      category: 'Ambed',
     };
     export const FAQ: Command = {
       id: 'arduino-faq',
       label: nls.localize('arduino/help/faq', 'Frequently Asked Questions'),
-      category: 'Arduino',
+      category: 'Ambed',
     };
     export const VISIT_ARDUINO: Command = {
       id: 'arduino-visit-arduino',
-      label: nls.localize('arduino/help/visit', 'Visit Arduino.cc'),
-      category: 'Arduino',
+      label: nls.localize('arduino/help/visit', 'Visit ambed.cc'),
+      category: 'Ambed',
     };
     export const PRIVACY_POLICY: Command = {
       id: 'arduino-privacy-policy',
       label: nls.localize('arduino/help/privacyPolicy', 'Privacy Policy'),
-      category: 'Arduino',
+      category: 'Ambed',
     };
   }
 }
