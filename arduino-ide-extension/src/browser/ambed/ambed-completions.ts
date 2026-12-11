@@ -63,6 +63,7 @@ export class AmbedCompletions
   private cached: CachedCompletion | undefined;
   private pending = 0;
   private error: string | undefined;
+  private status = '';
 
   override onStart(): void {
     monaco.languages.registerInlineCompletionsProvider(SELECTOR, this);
@@ -127,25 +128,18 @@ export class AmbedCompletions
       return undefined;
     }
     const uri = model.uri.toString();
-    const end = model.getFullModelRange();
-    const prefix = model.getValueInRange(
-      new monaco.Range(1, 1, position.lineNumber, position.column)
-    );
-    const suffix = model.getValueInRange(
-      new monaco.Range(
-        position.lineNumber,
-        position.column,
-        end.endLineNumber,
-        end.endColumn
-      )
-    );
+    const value = model.getValue();
+    const offset = model.getOffsetAt(position);
+    const prefix = value.slice(0, offset);
+    const suffix = value.slice(offset);
     const reused = this.reuse(uri, prefix, suffix);
     if (reused) {
       return this.toCompletions(model, position, reused);
     }
     if (automatic) {
-      await new Promise((resolve) =>
-        setTimeout(resolve, this.ambedPreferences['ambed.ai.autocompleteDelay'])
+      await this.delay(
+        this.ambedPreferences['ambed.ai.autocompleteDelay'],
+        token
       );
     }
     if (token.isCancellationRequested) {
@@ -184,6 +178,22 @@ export class AmbedCompletions
 
   freeInlineCompletions(): void {
     return;
+  }
+
+  private delay(ms: number, token: monaco.CancellationToken): Promise<void> {
+    return new Promise((resolve) => {
+      if (token.isCancellationRequested) {
+        resolve();
+        return;
+      }
+      const done = () => {
+        clearTimeout(timer);
+        subscription.dispose();
+        resolve();
+      };
+      const timer = setTimeout(done, ms);
+      const subscription = token.onCancellationRequested(done);
+    });
   }
 
   private reuse(
@@ -248,12 +258,17 @@ export class AmbedCompletions
     const state = enabled
       ? nls.localize('ambed/autocompleteOn', 'AI autocompletion is on')
       : nls.localize('ambed/autocompleteOff', 'AI autocompletion is off');
+    const tooltip = this.error ? `${state}\n${this.error}` : state;
+    if (this.status === icon + tooltip) {
+      return;
+    }
+    this.status = icon + tooltip;
     this.statusBar.setElement(STATUS_ID, {
       text: `${icon} Ambed`,
       alignment: StatusBarAlignment.RIGHT,
       priority: 1,
       command: AmbedCompletionCommands.TOGGLE.id,
-      tooltip: this.error ? `${state}\n${this.error}` : state,
+      tooltip,
     });
   }
 }

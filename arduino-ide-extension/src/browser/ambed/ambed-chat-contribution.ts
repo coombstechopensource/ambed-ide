@@ -54,6 +54,13 @@ export namespace AmbedChatCommands {
 
 const EDITOR_CONTEXT_AMBED = [...EDITOR_CONTEXT_MENU, '0_ambed'];
 
+function lastLine(selection: monaco.Selection): number {
+  return selection.endColumn === 1 &&
+    selection.endLineNumber > selection.startLineNumber
+    ? selection.endLineNumber - 1
+    : selection.endLineNumber;
+}
+
 @injectable()
 export class AmbedChatContribution
   extends AbstractViewContribution<AmbedChatWidget>
@@ -181,15 +188,10 @@ export class AmbedChatContribution
     if (!editor || !model || !selection || selection.isEmpty()) {
       return undefined;
     }
-    const endLine =
-      selection.endColumn === 1 &&
-      selection.endLineNumber > selection.startLineNumber
-        ? selection.endLineNumber - 1
-        : selection.endLineNumber;
     return {
       file: this.ambedService.relativePath(editor.uri.toString()),
       startLine: selection.startLineNumber,
-      endLine,
+      endLine: lastLine(selection),
       code: model.getValueInRange(selection),
     };
   }
@@ -224,6 +226,7 @@ export class AmbedChatContribution
     if (!editor || !model) {
       return;
     }
+    const file = this.ambedService.relativePath(editor.uri.toString());
     const problems = monaco.editor
       .getModelMarkers({ resource: model.uri })
       .filter((marker) => marker.severity >= monaco.MarkerSeverity.Warning)
@@ -233,12 +236,8 @@ export class AmbedChatContribution
       );
     await this.askChat(
       problems.length
-        ? `Fix these problems in ${this.ambedService.relativePath(
-            editor.uri.toString()
-          )}:\n${problems.join('\n')}`
-        : `Find and fix bugs in ${this.ambedService.relativePath(
-            editor.uri.toString()
-          )}.`,
+        ? `Fix these problems in ${file}:\n${problems.join('\n')}`
+        : `Find and fix bugs in ${file}.`,
       this.selection()
     );
   }
@@ -278,12 +277,7 @@ export class AmbedChatContribution
     }
     const line = selection.startLineNumber;
     const blank = !model.getLineContent(line).trim();
-    const endLine =
-      !empty &&
-      selection.endColumn === 1 &&
-      selection.endLineNumber > selection.startLineNumber
-        ? selection.endLineNumber - 1
-        : selection.endLineNumber;
+    const endLine = lastLine(selection);
     const append = empty && !blank;
     const range = append
       ? new monaco.Range(

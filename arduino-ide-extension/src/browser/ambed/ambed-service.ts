@@ -33,6 +33,19 @@ export interface AskOptions {
 
 const FILES_LIMIT = 120000;
 const LIBRARIES_TTL = 60000;
+const PREFIX_LIMIT = 6000;
+const SUFFIX_LIMIT = 2000;
+
+function tail(text: string, limit: number): string {
+  const start = Math.min(text.length - limit * 2, text.lastIndexOf('\n') + 1);
+  return start > 0 ? text.slice(start) : text;
+}
+
+function head(text: string, limit: number): string {
+  const newline = text.indexOf('\n');
+  const end = Math.max(limit * 2, newline < 0 ? text.length : newline);
+  return end < text.length ? text.slice(0, end) : text;
+}
 
 @injectable()
 export class AmbedService {
@@ -50,7 +63,7 @@ export class AmbedService {
   private readonly libraryService: LibraryService;
 
   private libraries:
-    | { fqbn: string; names: string[]; time: number }
+    | { fqbn: string; names: Promise<string[]>; time: number }
     | undefined;
 
   get endpoint(): string {
@@ -85,11 +98,14 @@ export class AmbedService {
     file: string,
     signal: AbortSignal
   ): Promise<string> {
+    const before = tail(code, PREFIX_LIMIT);
+    const after = head(suffix, SUFFIX_LIMIT);
+    const windowed = !!(before + after).trim();
     const response = await this.post(
       '/autocomplete',
       {
-        code,
-        suffix,
+        code: windowed ? before : code,
+        suffix: windowed ? after : suffix,
         file,
         board: this.board,
         model: this.preferences['ambed.ai.completionModel'],
@@ -226,27 +242,31 @@ export class AmbedService {
     }
   }
 
-  private async installedLibraries(): Promise<string[]> {
+  private installedLibraries(): Promise<string[]> {
     const fqbn =
       this.boardsServiceProvider.boardsConfig.selectedBoard?.fqbn ?? '';
-    if (
-      this.libraries?.fqbn === fqbn &&
-      Date.now() - this.libraries.time < LIBRARIES_TTL
-    ) {
-      return this.libraries.names;
+    const cached = this.libraries;
+    if (cached?.fqbn === fqbn && Date.now() - cached.time < LIBRARIES_TTL) {
+      return cached.names;
     }
-    try {
-      const packages = await this.libraryService.list({
-        fqbn: fqbn || undefined,
-      });
-      const names = packages.map((pkg) =>
-        pkg.installedVersion ? `${pkg.name}@${pkg.installedVersion}` : pkg.name
+    const names: Promise<string[]> = this.libraryService
+      .list({ fqbn: fqbn || undefined })
+      .then(
+        (packages) =>
+          packages.map((pkg) =>
+            pkg.installedVersion
+              ? `${pkg.name}@${pkg.installedVersion}`
+              : pkg.name
+          ),
+        () => {
+          if (this.libraries?.names === names) {
+            this.libraries = undefined;
+          }
+          return [];
+        }
       );
-      this.libraries = { fqbn, names, time: Date.now() };
-      return names;
-    } catch {
-      return [];
-    }
+    this.libraries = { fqbn, names, time: Date.now() };
+    return names;
   }
 
   private async readFiles(uris: string[]): Promise<AmbedFile[]> {

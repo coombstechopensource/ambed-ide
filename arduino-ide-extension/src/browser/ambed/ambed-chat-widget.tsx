@@ -29,6 +29,16 @@ type Segment =
   | { kind: 'text'; value: string }
   | { kind: 'code'; language: string; value: string };
 
+type Part =
+  | { kind: 'html'; html: string }
+  | { kind: 'code'; language: string; value: string };
+
+interface Rendered {
+  content: string;
+  parts: Part[];
+  html: Map<string, string>;
+}
+
 const SUGGESTIONS = [
   nls.localize('ambed/chat/suggestExplain', 'Explain what this sketch does'),
   nls.localize('ambed/chat/suggestBugs', 'Find bugs in the current file'),
@@ -90,6 +100,7 @@ export class AmbedChatWidget extends ReactWidget implements StatefulWidget {
   private readonly shell: ApplicationShell;
 
   private readonly markdown = markdownit({ linkify: true });
+  private readonly rendered = new WeakMap<ChatEntry, Rendered>();
   private entries: ChatEntry[] = [];
   private input = '';
   private attachment: AmbedAttachment | undefined;
@@ -249,6 +260,27 @@ export class AmbedChatWidget extends ReactWidget implements StatefulWidget {
     });
   }
 
+  private parts(entry: ChatEntry): Part[] {
+    const previous = this.rendered.get(entry);
+    if (previous?.content === entry.content) {
+      return previous.parts;
+    }
+    const html = new Map<string, string>();
+    const parts = segments(entry.content).map((segment): Part => {
+      if (segment.kind === 'code') {
+        return segment;
+      }
+      const value =
+        html.get(segment.value) ??
+        previous?.html.get(segment.value) ??
+        DOMPurify.sanitize(this.markdown.render(segment.value));
+      html.set(segment.value, value);
+      return { kind: 'html', html: value };
+    });
+    this.rendered.set(entry, { content: entry.content, parts, html });
+    return parts;
+  }
+
   private scheduleUpdate(): void {
     if (this.frame === undefined) {
       this.frame = requestAnimationFrame(() => {
@@ -290,6 +322,14 @@ export class AmbedChatWidget extends ReactWidget implements StatefulWidget {
       this.shell.activateWidget(widget.id);
     }
   }
+
+  private readonly listRef = (element: HTMLDivElement | null) => {
+    this.list = element;
+  };
+
+  private readonly textareaRef = (element: HTMLTextAreaElement | null) => {
+    this.textarea = element;
+  };
 
   private readonly onListScroll = () => {
     if (this.list) {
@@ -337,7 +377,7 @@ export class AmbedChatWidget extends ReactWidget implements StatefulWidget {
       <div className="ambed-chat-container">
         <div
           className="ambed-chat-messages"
-          ref={(element) => (this.list = element)}
+          ref={this.listRef}
           onScroll={this.onListScroll}
         >
           {this.entries.length
@@ -387,19 +427,15 @@ export class AmbedChatWidget extends ReactWidget implements StatefulWidget {
         {entry.role === 'user' ? (
           <div className="ambed-chat-text">{entry.content}</div>
         ) : (
-          segments(entry.content).map((segment, key) =>
-            segment.kind === 'code' ? (
-              this.renderCode(segment.language, segment.value, key)
+          this.parts(entry).map((part, key) =>
+            part.kind === 'code' ? (
+              this.renderCode(part.language, part.value, key)
             ) : (
               <div
                 key={key}
                 className="ambed-chat-markdown"
                 onClick={this.onMarkdownClick}
-                dangerouslySetInnerHTML={{
-                  __html: DOMPurify.sanitize(
-                    this.markdown.render(segment.value)
-                  ),
-                }}
+                dangerouslySetInnerHTML={{ __html: part.html }}
               />
             )
           )
@@ -488,7 +524,7 @@ export class AmbedChatWidget extends ReactWidget implements StatefulWidget {
       <div className="ambed-chat-composer">
         {this.attachment && this.renderAttachment(this.attachment, true)}
         <textarea
-          ref={(element) => (this.textarea = element)}
+          ref={this.textareaRef}
           className="theia-input ambed-chat-input"
           rows={3}
           value={this.input}

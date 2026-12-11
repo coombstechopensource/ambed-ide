@@ -2,7 +2,8 @@
     --ambed-radius-sm: 3px;
     --ambed-radius: 5px;
     --ambed-radius-lg: 6px;
-    --ambed-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --ambed-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, sans-serif;
     --ambed-transition: 100ms ease;
     --ambed-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
     --ambed-hover: rgba(127, 127, 127, 0.1);
@@ -24,7 +25,8 @@ body .theia-button.uppercase {
     border-width: 1px;
     border-radius: var(--ambed-radius);
     padding: 0 14px;
-    transition: background-color var(--ambed-transition), border-color var(--ambed-transition);
+    transition: background-color var(--ambed-transition),
+        border-color var(--ambed-transition);
 }
 
 body .theia-button:active,
@@ -65,18 +67,14 @@ body .arduino-list-widget .search-bar {
     padding-left: 8px;
 }
 
-body .theia-input:focus,
-body textarea.theia-input:focus,
-body .arduino-list-widget .search-bar:focus {
-    outline: none;
-    border-color: var(--theia-focusBorder);
-}
-
 body .theia-select {
     border: 1px solid var(--theia-dropdown-border);
     padding-left: 6px;
 }
 
+body .theia-input:focus,
+body textarea.theia-input:focus,
+body .arduino-list-widget .search-bar:focus,
 body .theia-select:focus {
     outline: none;
     border-color: var(--theia-focusBorder);
@@ -91,11 +89,19 @@ body .theia-input.warning,
 body .theia-input.warning:focus,
 body .theia-input.warning::placeholder {
     color: var(--theia-warningBackground);
-    background-color: color-mix(in srgb, var(--theia-warningBackground) 10%, transparent);
+    background-color: color-mix(
+        in srgb,
+        var(--theia-warningBackground) 10%,
+        transparent
+    );
 }
 
 body .theia-input.warning {
-    border-color: color-mix(in srgb, var(--theia-warningBackground) 40%, transparent);
+    border-color: color-mix(
+        in srgb,
+        var(--theia-warningBackground) 40%,
+        transparent
+    );
 }
 
 #theia-top-panel {
@@ -105,9 +111,15 @@ body .theia-input.warning {
 .arduino-verify-sketch--toolbar,
 .arduino-upload-sketch--toolbar,
 .arduino-start-debug,
-.p-TabBar-toolbar .item.arduino-tool-item.enabled:hover > div.toggle-serial-monitor,
-.p-TabBar-toolbar .item.arduino-tool-item.enabled:hover > div.toggle-serial-plotter,
-.p-TabBar-toolbar .item.arduino-tool-item.enabled:hover > div.ambed-chat-toggle {
+.p-TabBar-toolbar
+    .item.arduino-tool-item.enabled:hover
+    > div.toggle-serial-monitor,
+.p-TabBar-toolbar
+    .item.arduino-tool-item.enabled:hover
+    > div.toggle-serial-plotter,
+.p-TabBar-toolbar
+    .item.arduino-tool-item.enabled:hover
+    > div.ambed-chat-toggle {
     border-radius: var(--ambed-radius);
 }
 
@@ -216,7 +228,10 @@ body .component-list-item .header .title .name {
     font-size: 11px;
     font-weight: 600;
     letter-spacing: 0.04em;
-    color: var(--theia-sideBarTitle-foreground, var(--theia-descriptionForeground));
+    color: var(
+        --theia-sideBarTitle-foreground,
+        var(--theia-descriptionForeground)
+    );
 }
 
 .theia-sidepanel-toolbar .p-TabBar-toolbar .item > div {
@@ -254,10 +269,13 @@ body .component-list-item .header .title .name {
     font-weight: 600;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-    box-shadow: inset 0 1px 0 var(--theia-sideBarSectionHeader-border, var(--theia-panel-border));
+    box-shadow: inset 0 1px 0
+        var(--theia-sideBarSectionHeader-border, var(--theia-panel-border));
 }
 
-#theia-left-content-panel .part.p-first-visible > .theia-header.theia-view-container-part-header {
+#theia-left-content-panel
+    .part.p-first-visible
+    > .theia-header.theia-view-container-part-header {
     box-shadow: none;
 }
 
@@ -285,12 +303,19 @@ body .filterable-list-container .separator .line {
 }
 
 .component-list-item:hover {
-    background-color: color-mix(in srgb, var(--theia-list-hoverBackground) 60%, transparent);
+    background-color: color-mix(
+        in srgb,
+        var(--theia-list-hoverBackground) 60%,
+        transparent
+    );
 }
 
 body .component-list-item .header .author,
 body .component-list-item .header .version {
-    color: var(--theia-descriptionForeground, var(--theia-panelTitle-inactiveForeground));
+    color: var(
+        --theia-descriptionForeground,
+        var(--theia-panelTitle-inactiveForeground)
+    );
 }
 
 body ::-webkit-scrollbar-thumb,
@@ -313,7 +338,8 @@ body ::-webkit-scrollbar-thumb:active {
 }
 
 #theia-statusBar {
-    box-shadow: inset 0 1px 0 var(--theia-statusBar-border, var(--theia-panel-border));
+    box-shadow: inset 0 1px 0
+        var(--theia-statusBar-border, var(--theia-panel-border));
 }
 
 #theia-statusBar .area .element.hasCommand:hover {
@@ -334,7 +360,8 @@ body .component-list-item .content {
 
 .p-Widget.dialogOverlay .dialogBlock {
     border-radius: 8px;
-    border: 1px solid var(--theia-editorWidget-border, var(--theia-panel-border));
+    border: 1px solid
+        var(--theia-editorWidget-border, var(--theia-panel-border));
     box-shadow: var(--ambed-shadow);
 }
 
@@ -382,13 +409,15 @@ body .component-list-item .content {
 }
 
 .theia-notification-toasts .theia-notification-list-item-container {
-    border: 1px solid var(--theia-notifications-border, var(--theia-panel-border));
+    border: 1px solid
+        var(--theia-notifications-border, var(--theia-panel-border));
     box-shadow: var(--ambed-shadow);
 }
 
 .quick-input-widget {
     border-radius: var(--ambed-radius-lg);
-    border: 1px solid var(--theia-editorWidget-border, var(--theia-panel-border));
+    border: 1px solid
+        var(--theia-editorWidget-border, var(--theia-panel-border));
     overflow: hidden;
 }
 
@@ -423,15 +452,4 @@ body .component-list-item .content {
 .arduino-select__menu {
     border-radius: var(--ambed-radius);
     overflow: hidden;
-}
-
-.ambed-chat-composer .ambed-chat-input,
-.ambed-chat-code,
-.ambed-chat-error,
-.ambed-chat-suggestion {
-    border-radius: var(--ambed-radius-lg);
-}
-
-.ambed-chat-suggestion:hover {
-    border-color: var(--theia-focusBorder);
 }
