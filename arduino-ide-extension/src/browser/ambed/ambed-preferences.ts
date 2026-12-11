@@ -13,7 +13,7 @@ export const AmbedConfigSchema: PreferenceSchema = {
   properties: {
     'ambed.ai.endpoint': {
       type: 'string',
-      default: 'http://127.0.0.1:8000',
+      default: 'https://inference.ambed.cc',
       description: nls.localize(
         'ambed/preferences/endpoint',
         'URL of the Ambed inference API used for autocompletion and chat.'
