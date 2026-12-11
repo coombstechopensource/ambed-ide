@@ -48,7 +48,7 @@
     "prebuild:dev": "yarn prebuild",
     "build:dev": "theia build --config webpack.dev.js --mode development",
     "test": "mocha \"./test/**/*.test.js\"",
-    "start": "theia start --plugins=local-dir:../plugins",
+    "start": "theia start --plugins=local-dir:./plugins",
     "watch": "theia build --config webpack.dev.js --mode development --watch",
     "prepackage": "rimraf dist",
     "package": "node ./scripts/package.js",
@@ -60,15 +60,15 @@
     "frontend": {
       "config": {
         "applicationName": "Ambed IDE",
-        "defaultTheme": {
-          "light": "arduino-theme",
-          "dark": "arduino-theme-dark"
-        },
+        "defaultTheme": "arduino-theme-dark",
         "defaultIconTheme": "none",
         "validatePreferencesSchema": false,
         "electron": {
           "showWindowEarly": true,
-          "uriScheme": "ambed-ide"
+          "uriScheme": "ambed-ide",
+          "windowOptions": {
+            "darkTheme": true
+          }
         },
         "reloadOnReconnect": true,
         "preferences": {
@@ -102,13 +102,16 @@
       }
     }
   },
-  "author": "Coombs Technologies Limited",
-  "description": "Ambed IDE",
+  "author": {
+    "name": "Coombs Technologies Limited",
+    "url": "https://coombstech.com"
+  },
+  "description": "Ambed IDE by Coombs Technologies Limited",
   "homepage": "https://ambed.cc",
   "build": {
     "appId": "cc.ambed.IDE",
     "productName": "Ambed IDE",
-    "copyright": "Copyright © Coombs Technologies Limited",
+    "copyright": "Copyright © Coombs Technologies Limited. Portions copyright © Arduino s.r.l.",
     "asar": false,
     "detectUpdateChannel": false,
     "generateUpdatesFilesForAllChannels": true,

@@ -19,6 +19,8 @@
 @import "./custom-codicon.css";
 @import "./progress-bar.css";
 @import "./settings-step-input.css";
+@import "./ambed.css";
+@import "./modern.css";
 
 :root {
     --arduino-button-height: 28px;

@@ -1,7 +1,7 @@
 {
   "arduino": {
     "about": {
-      "detail": "Versi:{0}\nTanggal:{1}{2}\nVersi CLI{3}\n\n{4}\nWebsite: https://ambed.cc",
+      "detail": "Versi:{0}\nTanggal:{1}{2}\nVersi CLI{3}\n\n{4}",
       "label": "Tentang {0}",
       "copyright": "Copyright © {0} Coombs Technologies Limited"
     },

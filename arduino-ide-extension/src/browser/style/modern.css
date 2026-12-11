@@ -1,0 +1,437 @@
+:root {
+    --ambed-radius-sm: 3px;
+    --ambed-radius: 5px;
+    --ambed-radius-lg: 6px;
+    --ambed-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --ambed-transition: 100ms ease;
+    --ambed-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+    --ambed-hover: rgba(127, 127, 127, 0.1);
+}
+
+body {
+    --theia-ui-font-family: var(--ambed-font);
+    -webkit-font-smoothing: antialiased;
+}
+
+body button.theia-button,
+body .theia-button,
+body .theia-button.uppercase {
+    font-family: var(--ambed-font);
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0;
+    text-transform: none;
+    border-width: 1px;
+    border-radius: var(--ambed-radius);
+    padding: 0 14px;
+    transition: background-color var(--ambed-transition), border-color var(--ambed-transition);
+}
+
+body .theia-button:active,
+body .theia-button:focus {
+    box-shadow: none;
+}
+
+body .theia-button:focus-visible {
+    outline: 1px solid var(--theia-focusBorder);
+    outline-offset: 1px;
+}
+
+body .theia-button:focus:not(:focus-visible) {
+    outline: none;
+}
+
+body button.theia-button.secondary,
+body .theia-button.secondary {
+    border: 1px solid var(--theia-dropdown-border);
+}
+
+body button.theia-button.secondary:hover,
+body .theia-button.secondary:hover {
+    background-color: var(--theia-secondaryButton-hoverBackground);
+}
+
+body .theia-input,
+body .theia-select,
+body textarea.theia-input,
+body .arduino-list-widget .search-bar {
+    border-radius: var(--ambed-radius);
+}
+
+body .theia-input,
+body textarea.theia-input,
+body .arduino-list-widget .search-bar {
+    border: 1px solid var(--theia-input-border, var(--theia-dropdown-border));
+    padding-left: 8px;
+}
+
+body .theia-input:focus,
+body textarea.theia-input:focus,
+body .arduino-list-widget .search-bar:focus {
+    outline: none;
+    border-color: var(--theia-focusBorder);
+}
+
+body .theia-select {
+    border: 1px solid var(--theia-dropdown-border);
+    padding-left: 6px;
+}
+
+body .theia-select:focus {
+    outline: none;
+    border-color: var(--theia-focusBorder);
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: var(--theia-button-background);
+}
+
+body .theia-input.warning,
+body .theia-input.warning:focus,
+body .theia-input.warning::placeholder {
+    color: var(--theia-warningBackground);
+    background-color: color-mix(in srgb, var(--theia-warningBackground) 10%, transparent);
+}
+
+body .theia-input.warning {
+    border-color: color-mix(in srgb, var(--theia-warningBackground) 40%, transparent);
+}
+
+#theia-top-panel {
+    box-shadow: inset 0 -1px 0 var(--theia-titleBar-border, var(--theia-panel-border));
+}
+
+.arduino-verify-sketch--toolbar,
+.arduino-upload-sketch--toolbar,
+.arduino-start-debug,
+.p-TabBar-toolbar .item.arduino-tool-item.enabled:hover > div.toggle-serial-monitor,
+.p-TabBar-toolbar .item.arduino-tool-item.enabled:hover > div.toggle-serial-plotter,
+.p-TabBar-toolbar .item.arduino-tool-item.enabled:hover > div.ambed-chat-toggle {
+    border-radius: var(--ambed-radius);
+}
+
+.p-TabBar-toolbar .item.arduino-tool-item > div {
+    transition: background-color var(--ambed-transition);
+}
+
+.arduino-boards-toolbar-item-container {
+    border-radius: var(--ambed-radius);
+}
+
+.arduino-boards-toolbar-item-container:hover {
+    border-color: var(--theia-arduino-toolbar-dropdown-borderActive);
+}
+
+body .arduino-boards-toolbar-item--label-connected,
+body .arduino-boards-dropdown-list,
+body .component-list-item .header .title .name,
+body .component-list-item .content,
+body #select-board-dialog .selectBoardContainer .container .content .title {
+    font-family: var(--ambed-font);
+}
+
+body .arduino-boards-toolbar-item--label-connected,
+body .component-list-item .header .title .name {
+    font-weight: 600;
+}
+
+.arduino-boards-dropdown-list {
+    border-radius: var(--ambed-radius);
+    border-color: var(--theia-dropdown-border);
+    box-shadow: var(--ambed-shadow);
+    overflow: hidden;
+}
+
+#theia-left-content-panel > .theia-app-sidebar-container::after,
+#theia-left-content-panel::after,
+#theia-right-content-panel > .theia-app-sidebar-container::after,
+#theia-right-content-panel::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: var(--theia-sideBar-border, var(--theia-panel-border));
+    pointer-events: none;
+    z-index: 10;
+}
+
+#theia-left-content-panel > .theia-app-sidebar-container::after,
+#theia-left-content-panel::after {
+    right: 0;
+}
+
+#theia-right-content-panel > .theia-app-sidebar-container::after,
+#theia-right-content-panel::after {
+    left: 0;
+}
+
+.p-TabBar.theia-app-sides .p-TabBar-tab {
+    transition: color var(--ambed-transition);
+}
+
+.p-TabBar.theia-app-sides .p-TabBar-tab:not(.p-mod-current) {
+    color: var(--theia-activityBar-inactiveForeground);
+}
+
+.p-TabBar.theia-app-sides .p-TabBar-tab:hover {
+    color: var(--theia-activityBar-foreground);
+}
+
+.p-TabBar.theia-app-left .p-TabBar-tab.p-mod-current,
+.p-TabBar.theia-app-right .p-TabBar-tab.p-mod-current {
+    box-shadow: none;
+}
+
+.p-TabBar.theia-app-sides .p-TabBar-tab.p-mod-current::before {
+    content: "";
+    position: absolute;
+    top: 12px;
+    bottom: 12px;
+    width: 3px;
+    background: var(--theia-activityBar-activeBorder);
+    pointer-events: none;
+}
+
+.p-TabBar.theia-app-left .p-TabBar-tab.p-mod-current::before {
+    left: 0;
+    border-radius: 0 3px 3px 0;
+}
+
+.p-TabBar.theia-app-right .p-TabBar-tab.p-mod-current::before {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+.theia-sidebar-menu > i {
+    transition: color var(--ambed-transition);
+}
+
+.theia-sidebar-menu > i:hover {
+    color: var(--theia-activityBar-foreground);
+}
+
+.theia-sidepanel-toolbar .theia-sidepanel-title {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--theia-sideBarTitle-foreground, var(--theia-descriptionForeground));
+}
+
+.theia-sidepanel-toolbar .p-TabBar-toolbar .item > div {
+    border-radius: var(--ambed-radius-sm);
+}
+
+.theia-sidepanel-toolbar .p-TabBar-toolbar .item:hover > div {
+    background-color: var(--ambed-hover);
+}
+
+.sketchbook-trees-container .p-TabBar.p-DockPanel-tabBar {
+    box-shadow: inset 0 -1px 0 var(--theia-sideBar-border, var(--theia-panel-border));
+}
+
+.sketchbook-trees-container .p-TabBar-tab {
+    color: var(--theia-activityBar-inactiveForeground);
+}
+
+.sketchbook-trees-container .p-TabBar-tab:hover,
+.sketchbook-trees-container .p-TabBar-tab.p-mod-current {
+    color: var(--theia-foreground);
+}
+
+.sketchbook-trees-container .p-TabBar-tab .p-TabBar-tabIcon {
+    background-color: currentColor;
+}
+
+#theia-left-content-panel .theia-TreeNode,
+#theia-right-content-panel .theia-TreeNode {
+    border-radius: var(--ambed-radius-sm);
+}
+
+#theia-left-content-panel .theia-header.theia-view-container-part-header {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    box-shadow: inset 0 1px 0 var(--theia-sideBarSectionHeader-border, var(--theia-panel-border));
+}
+
+#theia-left-content-panel .part.p-first-visible > .theia-header.theia-view-container-part-header {
+    box-shadow: none;
+}
+
+.theia-debug-container .status-message {
+    padding: 10px 15px;
+    color: var(--theia-descriptionForeground, var(--theia-foreground));
+}
+
+body .filterable-list-container .separator {
+    opacity: 1;
+}
+
+body .filterable-list-container .separator :first-child,
+body .filterable-list-container .separator :last-child {
+    min-width: 15px;
+    max-width: 15px;
+}
+
+body .filterable-list-container .separator .line {
+    background-color: var(--theia-sideBar-border, var(--theia-panel-border));
+}
+
+.component-list-item {
+    transition: background-color var(--ambed-transition);
+}
+
+.component-list-item:hover {
+    background-color: color-mix(in srgb, var(--theia-list-hoverBackground) 60%, transparent);
+}
+
+body .component-list-item .header .author,
+body .component-list-item .header .version {
+    color: var(--theia-descriptionForeground, var(--theia-panelTitle-inactiveForeground));
+}
+
+body ::-webkit-scrollbar-thumb,
+body ::-webkit-scrollbar-thumb:hover,
+body ::-webkit-scrollbar-thumb:active {
+    border: 2px solid transparent;
+    background-clip: padding-box;
+}
+
+#theia-main-content-panel .p-TabBar {
+    box-shadow: inset 0 -1px 0 var(--theia-editorGroupHeader-tabsBorder, var(--theia-panel-border));
+}
+
+#theia-main-content-panel .p-TabBar .p-TabBar-tab:not(.p-mod-current):hover {
+    background-color: var(--ambed-hover);
+}
+
+#theia-bottom-content-panel {
+    box-shadow: inset 0 1px 0 var(--theia-panel-border);
+}
+
+#theia-statusBar {
+    box-shadow: inset 0 1px 0 var(--theia-statusBar-border, var(--theia-panel-border));
+}
+
+#theia-statusBar .area .element.hasCommand:hover {
+    background-color: var(--ambed-hover);
+}
+
+body .component-list-item .content {
+    color: var(--theia-descriptionForeground, var(--theia-foreground));
+}
+
+.component-list-item .header .installed-version:before {
+    border-radius: var(--ambed-radius-sm);
+}
+
+.component-list-item .header .installed-version:hover:before {
+    text-transform: none;
+}
+
+.p-Widget.dialogOverlay .dialogBlock {
+    border-radius: 8px;
+    border: 1px solid var(--theia-editorWidget-border, var(--theia-panel-border));
+    box-shadow: var(--ambed-shadow);
+}
+
+.p-Widget.dialogOverlay .dialogBlock .dialogTitle {
+    font-weight: 600;
+}
+
+.arduino-settings-dialog .react-tabs__tab-list {
+    border-bottom: 1px solid var(--theia-panel-border);
+}
+
+.arduino-settings-dialog .react-tabs__tab {
+    border: none;
+    border-bottom: 2px solid transparent;
+    border-radius: 0;
+    bottom: -1px;
+    padding: 6px 14px;
+    color: var(--theia-descriptionForeground, var(--theia-foreground));
+}
+
+.arduino-settings-dialog .react-tabs__tab--selected {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid var(--theia-focusBorder);
+    border-radius: 0;
+    color: var(--theia-foreground);
+}
+
+.arduino-settings-dialog .react-tabs__tab:focus:after {
+    display: none;
+}
+
+#select-board-dialog .selectBoardContainer .list .item {
+    border-radius: var(--ambed-radius-sm);
+}
+
+#select-board-dialog .selectBoardContainer .search input {
+    border-radius: var(--ambed-radius);
+}
+
+.theia-notification-list-item-container,
+.theia-notification-center {
+    border-radius: var(--ambed-radius-lg);
+    overflow: hidden;
+}
+
+.theia-notification-toasts .theia-notification-list-item-container {
+    border: 1px solid var(--theia-notifications-border, var(--theia-panel-border));
+    box-shadow: var(--ambed-shadow);
+}
+
+.quick-input-widget {
+    border-radius: var(--ambed-radius-lg);
+    border: 1px solid var(--theia-editorWidget-border, var(--theia-panel-border));
+    overflow: hidden;
+}
+
+.monaco-editor .suggest-widget,
+.monaco-editor .monaco-hover,
+.monaco-editor .find-widget {
+    border-radius: var(--ambed-radius);
+}
+
+.p-Menu,
+.lm-Menu {
+    border-radius: var(--ambed-radius);
+}
+
+::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+}
+
+.serial-monitor .head {
+    background-color: transparent;
+}
+
+.serial-monitor .head .send > label > input,
+.serial-monitor .head .send > input {
+    border-radius: var(--ambed-radius);
+}
+
+.arduino-select__control {
+    border-radius: var(--ambed-radius) !important;
+}
+
+.arduino-select__menu {
+    border-radius: var(--ambed-radius);
+    overflow: hidden;
+}
+
+.ambed-chat-composer .ambed-chat-input,
+.ambed-chat-code,
+.ambed-chat-error,
+.ambed-chat-suggestion {
+    border-radius: var(--ambed-radius-lg);
+}
+
+.ambed-chat-suggestion:hover {
+    border-color: var(--theia-focusBorder);
+}

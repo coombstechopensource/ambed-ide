@@ -662,10 +662,7 @@ export class SketchesServiceImpl
     const sketchPath = FileUri.fsPath(sketch.uri);
     await fs.readdir(sketchPath); // Validates the sketch folder and rejects if not accessible.
     const suffix = crypto.createHash('md5').update(sketchPath).digest('hex');
-    return path.join(
-      this.isTempSketch.tempDirRealpath,
-      `ambed-ide-${suffix}`
-    );
+    return path.join(this.isTempSketch.tempDirRealpath, `ambed-ide-${suffix}`);
   }
 
   async getBuildPath(sketch: Sketch): Promise<string[]> {

@@ -1,7 +1,7 @@
 {
   "arduino": {
     "about": {
-      "detail": "Versie: {0}\nDatum: {1}{2}\nCLI Versie: {3}\n\n{4}\n \nWebsite: https://ambed.cc",
+      "detail": "Versie: {0}\nDatum: {1}{2}\nCLI Versie: {3}\n\n{4}",
       "label": "Over {0}",
       "copyright": "Copyright © {0} Coombs Technologies Limited"
     },

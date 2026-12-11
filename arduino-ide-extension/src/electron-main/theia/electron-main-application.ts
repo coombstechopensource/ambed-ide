@@ -894,16 +894,14 @@ async function updateFrontendApplicationConfigFromPackageJson(
 
 const fallbackFrontendAppConfig: FrontendApplicationConfig = {
   applicationName: 'Ambed IDE',
-  defaultTheme: {
-    light: 'arduino-theme',
-    dark: 'arduino-theme-dark',
-  },
+  defaultTheme: 'arduino-theme-dark',
   defaultIconTheme: 'none',
   validatePreferencesSchema: false,
   defaultLocale: '',
   electron: {
     showWindowEarly: true,
     uriScheme: 'ambed-ide',
+    windowOptions: { darkTheme: true },
   },
   reloadOnReconnect: true,
 };

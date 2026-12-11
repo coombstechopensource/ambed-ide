@@ -165,9 +165,8 @@ export class BoardListDumper implements Disposable {
 
   dump(boardList: BoardList): void {
     if (!this.outputChannel) {
-      this.outputChannel = this.outputChannelManager.getChannel(
-        'Developer (Ambed)'
-      );
+      this.outputChannel =
+        this.outputChannelManager.getChannel('Developer (Ambed)');
     }
     this.outputChannel.show({ preserveFocus: true });
     this.outputChannel.append(boardList.toString() + '\n');
