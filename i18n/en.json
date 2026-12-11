@@ -1,7 +1,57 @@
 {
+  "ambed": {
+    "about": {
+      "madeBy": "Ambed ({0}) is made by Coombs Technologies Limited ({1}).",
+      "upstream": "Based on Arduino IDE. Portions copyright © Arduino s.r.l. and/or its affiliated companies, used under the GNU AGPL v3.0."
+    },
+    "autocompleteOff": "AI autocompletion is off",
+    "autocompleteOn": "AI autocompletion is on",
+    "chat": {
+      "busy": "Ambed is still answering.",
+      "copy": "Copy",
+      "includeFiles": "Include sketch files",
+      "insert": "Insert at cursor or replace selection",
+      "new": "New Chat",
+      "noEditor": "Open a file to insert code into.",
+      "open": "Ask Ambed",
+      "placeholder": "Ask about your sketch…",
+      "send": "Send",
+      "stop": "Stop",
+      "stopped": "Stopped.",
+      "suggestBlink": "Write a sketch that fades an LED with PWM",
+      "suggestBugs": "Find bugs in the current file",
+      "suggestExplain": "Explain what this sketch does",
+      "thinking": "Thinking…",
+      "title": "Ambed Chat",
+      "toggle": "Toggle Ambed Chat",
+      "welcome": "Ask Ambed anything",
+      "welcomeDetail": "Ambed knows your sketch, board and installed libraries. Select code and press {0} to ask about it, or {1} to edit it in place.",
+      "you": "You"
+    },
+    "edit": "Edit with Ambed",
+    "editor": {
+      "change": "Describe how to change the selected code",
+      "changed": "The file changed while Ambed was working, so the edit was not applied.",
+      "generate": "Describe the code to generate at the cursor",
+      "progress": "Ambed is editing {0}…"
+    },
+    "explain": "Explain with Ambed",
+    "explainPrompt": "Explain what this code does, step by step.",
+    "fix": "Fix Problems with Ambed",
+    "preferences": {
+      "autocomplete": "Show AI inline completions while typing.",
+      "autocompleteDelay": "Milliseconds to wait after typing stops before requesting a completion.",
+      "chatModel": "OpenRouter model ID used for chat. Leave empty to use the server default.",
+      "completionModel": "OpenRouter model ID used for completions. Leave empty to use the server default.",
+      "endpoint": "URL of the Ambed inference API used for autocompletion and chat."
+    },
+    "readOnly": "This file is read-only, so Ambed cannot change it.",
+    "toggleAutocomplete": "Toggle AI Autocompletion",
+    "triggerAutocomplete": "Trigger AI Completion"
+  },
   "arduino": {
     "about": {
-      "detail": "Version: {0}\nDate: {1}{2}\nCLI Version: {3}\n\n{4}\nWebsite: https://ambed.cc",
+      "detail": "Version: {0}\nDate: {1}{2}\nCLI Version: {3}\n\n{4}",
       "label": "About {0}",
       "copyright": "Copyright © {0} Coombs Technologies Limited"
     },

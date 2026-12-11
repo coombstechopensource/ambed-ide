@@ -2,7 +2,10 @@
   "name": "arduino-ide-extension",
   "version": "2.3.11",
   "description": "An extension for Theia building Ambed IDE",
-  "author": "Coombs Technologies Limited",
+  "author": {
+    "name": "Coombs Technologies Limited",
+    "url": "https://coombstech.com"
+  },
   "homepage": "https://ambed.cc",
   "license": "AGPL-3.0-or-later",
   "scripts": {

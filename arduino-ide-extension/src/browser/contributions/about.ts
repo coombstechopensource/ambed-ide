@@ -13,6 +13,9 @@ import {
   MenuModelRegistry,
 } from './contribution';
 
+export const AMBED_WEBSITE = 'https://ambed.cc';
+export const COMPANY_WEBSITE = 'https://coombstech.com';
+
 @injectable()
 export class About extends Contribution {
   @inject(ClipboardService)
@@ -42,19 +45,30 @@ export class About extends Contribution {
     const appInfo = await this.appService.info();
     const { appVersion, cliVersion, buildDate } = appInfo;
 
+    const madeBy = nls.localize(
+      'ambed/about/madeBy',
+      'Ambed ({0}) is made by Coombs Technologies Limited ({1}).',
+      AMBED_WEBSITE,
+      COMPANY_WEBSITE
+    );
+    const copyright = nls.localize(
+      'arduino/about/copyright',
+      'Copyright © {0} Coombs Technologies Limited',
+      new Date().getFullYear().toString()
+    );
+    const upstream = nls.localize(
+      'ambed/about/upstream',
+      'Based on Arduino IDE. Portions copyright © Arduino s.r.l. and/or its affiliated companies, used under the GNU AGPL v3.0.'
+    );
     const detail = (showAll: boolean) =>
       nls.localize(
         'arduino/about/detail',
-        'Version: {0}\nDate: {1}{2}\nCLI Version: {3}\n\n{4}\nWebsite: https://ambed.cc',
+        'Version: {0}\nDate: {1}{2}\nCLI Version: {3}\n\n{4}',
         appVersion,
         buildDate ? buildDate : nls.localize('', 'dev build'),
         buildDate && showAll ? ` (${this.ago(buildDate)})` : '',
         cliVersion,
-        nls.localize(
-          'arduino/about/copyright',
-          'Copyright © {0} Coombs Technologies Limited',
-          new Date().getFullYear().toString()
-        )
+        [madeBy, copyright, '', upstream].join('\n')
       );
     const ok = nls.localize('vscode/issueMainService/ok', 'OK');
     const copy = nls.localize('vscode/textInputActions/copy', 'Copy');

@@ -345,10 +345,7 @@ export class CompilerErrors
     _token: monaco.CancellationToken
   ): Promise<monaco.languages.ILinksList> {
     const links: monaco.languages.ILink[] = [];
-    if (
-      model.uri.scheme === OutputUri.SCHEME &&
-      model.uri.path === '/Ambed'
-    ) {
+    if (model.uri.scheme === OutputUri.SCHEME && model.uri.path === '/Ambed') {
       links.push(
         ...this.errors
           .filter((decoration) => !!decoration.rangesInOutput.length)

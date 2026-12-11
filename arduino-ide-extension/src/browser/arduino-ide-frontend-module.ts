@@ -187,6 +187,11 @@ import { BoardSelection } from './contributions/board-selection';
 import { OpenRecentSketch } from './contributions/open-recent-sketch';
 import { Help } from './contributions/help';
 import { bindArduinoPreferences } from './arduino-preferences';
+import { bindAmbedPreferences } from './ambed/ambed-preferences';
+import { AmbedService } from './ambed/ambed-service';
+import { AmbedCompletions } from './ambed/ambed-completions';
+import { AmbedChatWidget } from './ambed/ambed-chat-widget';
+import { AmbedChatContribution } from './ambed/ambed-chat-contribution';
 import { SettingsService } from './dialogs/settings/settings';
 import {
   SettingsDialog,
@@ -1070,4 +1075,15 @@ export default new ContainerModule((bind, unbind, isBound, rebind) => {
   // Hides the Test Explorer from the side-bar
   bind(TestViewContribution).toSelf().inSingletonScope();
   rebind(TheiaTestViewContribution).toService(TestViewContribution);
+
+  bindAmbedPreferences(bind);
+  bind(AmbedService).toSelf().inSingletonScope();
+  Contribution.configure(bind, AmbedCompletions);
+  bind(AmbedChatWidget).toSelf();
+  bind(WidgetFactory).toDynamicValue((ctx) => ({
+    id: AmbedChatWidget.ID,
+    createWidget: () => ctx.container.get(AmbedChatWidget),
+  }));
+  bindViewContribution(bind, AmbedChatContribution);
+  bind(TabBarToolbarContribution).toService(AmbedChatContribution);
 });

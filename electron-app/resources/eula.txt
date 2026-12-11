@@ -2,4 +2,6 @@ Terms of Service
 
 Ambed IDE is provided to you "as is" by Coombs Technologies Limited, without express or implied warranties regarding its functionality, operability, or use, including, without limitation, any implied warranties of merchantability, fitness for a particular purpose, or non-infringement. To the maximum extent permitted by law, Coombs Technologies Limited disclaims liability for direct, indirect, consequential, incidental, or special damages, including lost revenue, lost profits, business interruption, or loss of data, regardless of the form of action or legal theory under which liability may be asserted, even if advised of the possibility or likelihood of such damages.
 
-Project website: https://ambed.cc
+Ambed (https://ambed.cc) is made by Coombs Technologies Limited (https://coombstech.com).
+
+Ambed IDE is based on Arduino IDE. Portions copyright © Arduino s.r.l. and/or its affiliated companies, used under the GNU Affero General Public License v3.0 or later.

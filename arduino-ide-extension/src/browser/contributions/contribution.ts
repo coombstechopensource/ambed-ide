@@ -318,9 +318,7 @@ export abstract class CoreServiceContribution extends SketchContribution {
       this.maybeActivateMonitorWidget()
     );
     const { progressText, keepOutput, task } = options;
-    this.outputChannelManager
-      .getChannel('Ambed')
-      .show({ preserveFocus: true });
+    this.outputChannelManager.getChannel('Ambed').show({ preserveFocus: true });
     const result = await ExecuteWithProgress.doWithProgress({
       messageService: this.messageService,
       responseService: this.responseService,
